@@ -1,0 +1,1039 @@
+{
+  "metadata": {
+    "grade": 7,
+    "unit": 1,
+    "title": "School Life",
+    "total_questions": 53,
+    "sources": {
+      "student_book": 26,
+      "activity_book": 27
+    },
+    "question_types": {
+      "grammar": 42,
+      "vocabulary": 4,
+      "pronunciation": 7
+    },
+    "methodology": {
+      "description": "تم استخراج الأسئلة من جميع مصادر الدرس (النص، التمارين، Key Words، النطق) بناءً على القواعد النحوية الموجودة في كل مصدر.",
+      "search_sources": [
+        "النص الرئيسي (Reading Text)",
+        "تمارين القواعد (Grammar A, B, C)",
+        "تمارين ما بعد القراءة (After Reading)",
+        "تمارين حروف الجر (Prepositions)",
+        "قائمة Key Words (المفردات)",
+        "جدول النطق (Pronunciation)",
+        "أي تمرين آخر يحتوي على قاعدة نحوية"
+      ],
+      "note": "⚠️ هذه المنهجية قابلة للتطبيق على أي درس. في الدروس الأخرى، قد تختلف القواعد النحوية. سيتم تطبيق نفس المنهجية مع تغيير القواعد حسب محتوى كل وحدة."
+    }
+  },
+  "questions": [
+    {
+      "id": "SB_G7_U1_G1",
+      "unique_id": "SB_G7_U1_GrammarA_Q1",
+      "q": "TEST - The level of Japanese education ...... high.",
+      "o": [
+        "are",
+        "is",
+        "am",
+        "be"
+      ],
+      "c": 1,
+      "cat": "Grammar",
+      "sub": "Simple Present",
+      "exp": "✅ الإجابة الصحيحة: is\n📝 الترجمة: مستوى التعليم الياباني مرتفع.\n💡 الشرح: مع الفاعل المفرد (The level) نستخدم 'is' في المضارع البسيط.",
+      "src": "Student Book - Grammar A - Q1",
+      "text_group": "G7_U1_A_Window_on_the_World",
+      "part": 1,
+      "is_from_text": true
+    },
+    {
+      "id": "SB_G7_U1_G2",
+      "unique_id": "SB_G7_U1_GrammarA_Q2",
+      "q": "Public schools in Japan ...... classes five days a week.",
+      "o": [
+        "have",
+        "has",
+        "is having",
+        "had"
+      ],
+      "c": 0,
+      "cat": "Grammar",
+      "sub": "Simple Present",
+      "exp": "✅ الإجابة الصحيحة: have\n📝 الترجمة: المدارس العامة في اليابان لديها فصول دراسية خمسة أيام في الأسبوع.\n💡 الشرح: مع الفاعل الجمع (Public schools) نستخدم 'have' في المضارع البسيط.",
+      "src": "Student Book - Grammar A - Q2",
+      "text_group": "G7_U1_A_Window_on_the_World",
+      "part": 1,
+      "is_from_text": true
+    },
+    {
+      "id": "SB_G7_U1_G3",
+      "unique_id": "SB_G7_U1_GrammarA_Q3",
+      "q": "The school year ....... in April.",
+      "o": [
+        "begin",
+        "begins",
+        "beginning",
+        "began"
+      ],
+      "c": 1,
+      "cat": "Grammar",
+      "sub": "Simple Present",
+      "exp": "✅ الإجابة الصحيحة: begins\n📝 الترجمة: السنة الدراسية تبدأ في أبريل.\n💡 الشرح: مع الفاعل المفرد (The school year) نضيف 's' للفعل في المضارع البسيط.",
+      "src": "Student Book - Grammar A - Q3",
+      "text_group": "G7_U1_A_Window_on_the_World",
+      "part": 1,
+      "is_from_text": true
+    },
+    {
+      "id": "SB_G7_U1_G4",
+      "unique_id": "SB_G7_U1_GrammarA_Q4",
+      "q": "Students in Japan ........ their hands before entering the classroom.",
+      "o": [
+        "wash",
+        "washes",
+        "washed",
+        "washing"
+      ],
+      "c": 0,
+      "cat": "Grammar",
+      "sub": "Simple Present",
+      "exp": "✅ الإجابة الصحيحة: wash\n📝 الترجمة: الطلاب في اليابان يغسلون أيديهم قبل دخول الفصل.\n💡 الشرح: مع الفاعل الجمع (Students) نستخدم الفعل في المصدر 'wash'.",
+      "src": "Student Book - Grammar A - Q4",
+      "text_group": "G7_U1_A_Window_on_the_World",
+      "part": 1,
+      "is_from_text": true
+    },
+    {
+      "id": "SB_G7_U1_G5",
+      "unique_id": "SB_G7_U1_AfterReading_C3",
+      "q": "Students participate ....... cleaning their classrooms.",
+      "o": [
+        "in",
+        "of",
+        "from",
+        "on"
+      ],
+      "c": 0,
+      "cat": "Grammar",
+      "sub": "Prepositions",
+      "exp": "✅ الإجابة الصحيحة: in\n📝 الترجمة: يشارك الطلاب في تنظيف فصولهم الدراسية.\n💡 الشرح: 'participate in' تعني 'يشارك في'. نستخدم 'in' مع 'participate'.",
+      "src": "Student Book - After Reading C - Q3",
+      "text_group": null,
+      "part": null,
+      "is_from_text": false
+    },
+    {
+      "id": "SB_G7_U1_G6",
+      "unique_id": "SB_G7_U1_GrammarA_Q5",
+      "q": "Most children ....... litter on surfaces.",
+      "o": [
+        "don't drop",
+        "doesn't drop",
+        "not drop",
+        "isn't drop"
+      ],
+      "c": 0,
+      "cat": "Grammar",
+      "sub": "Simple Present",
+      "exp": "✅ الإجابة الصحيحة: don't drop\n📝 الترجمة: معظم الأطفال لا يلقون النفايات على الأسطح.\n💡 الشرح: النفي مع الجمع (Most children) نستخدم 'don't' + المصدر.",
+      "src": "Student Book - Grammar A - Q5",
+      "text_group": "G7_U1_A_Window_on_the_World",
+      "part": 1,
+      "is_from_text": true
+    },
+    {
+      "id": "SB_G7_U1_G7",
+      "unique_id": "SB_G7_U1_ReadingText",
+      "q": "Japanese teach people to be aware ....... their surroundings.",
+      "o": [
+        "of",
+        "from",
+        "in",
+        "on"
+      ],
+      "c": 0,
+      "cat": "Grammar",
+      "sub": "Prepositions",
+      "exp": "✅ الإجابة الصحيحة: of\n📝 الترجمة: اليابانيون يعلمون الناس أن يكونوا على دراية بمحيطهم.\n💡 الشرح: 'aware of' تعني 'على دراية بـ' أو 'واعٍ لـ'. نستخدم 'of' مع 'aware'.",
+      "src": "Student Book - Reading Text",
+      "text_group": "G7_U1_A_Window_on_the_World",
+      "part": 1,
+      "is_from_text": true
+    },
+    {
+      "id": "SB_G7_U1_G8",
+      "unique_id": "SB_G7_U1_AfterReading_C1",
+      "q": "My family consists ........ five members.",
+      "o": [
+        "of",
+        "from",
+        "in",
+        "on"
+      ],
+      "c": 0,
+      "cat": "Grammar",
+      "sub": "Prepositions",
+      "exp": "✅ الإجابة الصحيحة: of\n📝 الترجمة: عائلتي تتكون من خمسة أفراد.\n💡 الشرح: 'consists of' تعني 'يتكون من'. نستخدم 'of' مع 'consists'.",
+      "src": "Student Book - After Reading C - Q1",
+      "text_group": null,
+      "part": null,
+      "is_from_text": false
+    },
+    {
+      "id": "SB_G7_U1_G9",
+      "unique_id": "SB_G7_U1_AfterReading_C2",
+      "q": "French differs ........ English.",
+      "o": [
+        "from",
+        "of",
+        "in",
+        "on"
+      ],
+      "c": 0,
+      "cat": "Grammar",
+      "sub": "Prepositions",
+      "exp": "✅ الإجابة الصحيحة: from\n📝 الترجمة: اللغة الفرنسية تختلف عن اللغة الإنجليزية.\n💡 الشرح: 'differs from' تعني 'يختلف عن'. نستخدم 'from' مع 'differs'.",
+      "src": "Student Book - After Reading C - Q2",
+      "text_group": null,
+      "part": null,
+      "is_from_text": false
+    },
+    {
+      "id": "SB_G7_U1_G10",
+      "unique_id": "SB_G7_U1_AfterReading_C3_2",
+      "q": "Mothers try to get their kids to participate ........ the housework.",
+      "o": [
+        "in",
+        "of",
+        "from",
+        "on"
+      ],
+      "c": 0,
+      "cat": "Grammar",
+      "sub": "Prepositions",
+      "exp": "✅ الإجابة الصحيحة: in\n📝 الترجمة: الأمهات يحاولن جعل أطفالهن يشاركون في الأعمال المنزلية.\n💡 الشرح: 'participate in' تعني 'يشارك في'. نستخدم 'in' مع 'participate'.",
+      "src": "Student Book - After Reading C - Q3",
+      "text_group": null,
+      "part": null,
+      "is_from_text": false
+    },
+    {
+      "id": "SB_G7_U1_G11",
+      "unique_id": "SB_G7_U1_AfterReading_C4",
+      "q": "The school year in Syria begins ........ September.",
+      "o": [
+        "in",
+        "on",
+        "at",
+        "from"
+      ],
+      "c": 0,
+      "cat": "Grammar",
+      "sub": "Prepositions",
+      "exp": "✅ الإجابة الصحيحة: in\n📝 الترجمة: السنة الدراسية في سوريا تبدأ في سبتمبر.\n💡 الشرح: مع الأشهر (September) نستخدم حرف الجر 'in'.",
+      "src": "Student Book - After Reading C - Q4",
+      "text_group": null,
+      "part": null,
+      "is_from_text": false
+    },
+    {
+      "id": "SB_G7_U1_G12",
+      "unique_id": "SB_G7_U1_GrammarC_Q1",
+      "q": "Carol ........ her teeth twice a day.",
+      "o": [
+        "brushes",
+        "brushed",
+        "brush",
+        "brushing"
+      ],
+      "c": 0,
+      "cat": "Grammar",
+      "sub": "Simple Present",
+      "exp": "✅ الإجابة الصحيحة: brushes\n📝 الترجمة: كارول تنظف أسنانها مرتين في اليوم.\n💡 الشرح: مع الفاعل المفرد (Carol) نضيف 'es' للفعل 'brush' في المضارع البسيط.",
+      "src": "Student Book - Grammar C - Q1",
+      "text_group": null,
+      "part": null,
+      "is_from_text": false
+    },
+    {
+      "id": "SB_G7_U1_G13",
+      "unique_id": "SB_G7_U1_GrammarC_Q2",
+      "q": "A dog ........ four legs.",
+      "o": [
+        "has",
+        "is having",
+        "have",
+        "had"
+      ],
+      "c": 0,
+      "cat": "Grammar",
+      "sub": "Simple Present",
+      "exp": "✅ الإجابة الصحيحة: has\n📝 الترجمة: الكلب له أربع أرجل.\n💡 الشرح: مع الفاعل المفرد (A dog) نستخدم 'has' للملكية في المضارع البسيط.",
+      "src": "Student Book - Grammar C - Q2",
+      "text_group": null,
+      "part": null,
+      "is_from_text": false
+    },
+    {
+      "id": "SB_G7_U1_G14",
+      "unique_id": "SB_G7_U1_GrammarC_Q3",
+      "q": "I often ........ on time.",
+      "o": [
+        "arrive",
+        "arrived",
+        "arrives",
+        "arriving"
+      ],
+      "c": 0,
+      "cat": "Grammar",
+      "sub": "Simple Present",
+      "exp": "✅ الإجابة الصحيحة: arrive\n📝 الترجمة: أنا غالباً أصل في الوقت المحدد.\n💡 الشرح: مع الفاعل 'I' نستخدم الفعل في المصدر 'arrive' في المضارع البسيط.",
+      "src": "Student Book - Grammar C - Q3",
+      "text_group": null,
+      "part": null,
+      "is_from_text": false
+    },
+    {
+      "id": "SB_G7_U1_G15",
+      "unique_id": "SB_G7_U1_GrammarC_Q4",
+      "q": "Jack ........ the bus to the office every day.",
+      "o": [
+        "takes",
+        "took",
+        "take",
+        "taking"
+      ],
+      "c": 0,
+      "cat": "Grammar",
+      "sub": "Simple Present",
+      "exp": "✅ الإجابة الصحيحة: takes\n📝 الترجمة: جاك يستقل الحافلة إلى المكتب كل يوم.\n💡 الشرح: مع الفاعل المفرد (Jack) نضيف 's' للفعل 'take' في المضارع البسيط.",
+      "src": "Student Book - Grammar C - Q4",
+      "text_group": null,
+      "part": null,
+      "is_from_text": false
+    },
+    {
+      "id": "SB_G7_U1_G16",
+      "unique_id": "SB_G7_U1_GrammarC_Q5",
+      "q": "My friends and I usually ........ to the cinema at the weekends.",
+      "o": [
+        "go",
+        "are going",
+        "goes",
+        "went"
+      ],
+      "c": 0,
+      "cat": "Grammar",
+      "sub": "Simple Present",
+      "exp": "✅ الإجابة الصحيحة: go\n📝 الترجمة: أصدقائي وأنا عادة نذهب إلى السينما في عطلات نهاية الأسبوع.\n💡 الشرح: مع الفاعل الجمع (My friends and I) نستخدم الفعل في المصدر 'go'.",
+      "src": "Student Book - Grammar C - Q5",
+      "text_group": null,
+      "part": null,
+      "is_from_text": false
+    },
+    {
+      "id": "SB_G7_U1_G17",
+      "unique_id": "SB_G7_U1_GrammarA_Q5_2",
+      "q": "Most children ........ litters or put their gums on surfaces randomly.",
+      "o": [
+        "don't drop",
+        "doesn't drop",
+        "not drop",
+        "isn't drop"
+      ],
+      "c": 0,
+      "cat": "Grammar",
+      "sub": "Simple Present",
+      "exp": "✅ الإجابة الصحيحة: don't drop\n📝 الترجمة: معظم الأطفال لا يلقون النفايات ولا يضعون علكتهم على الأسطح بشكل عشوائي.\n💡 الشرح: النفي مع الجمع (Most children) نستخدم 'don't' + المصدر.",
+      "src": "Student Book - Grammar A - Q5",
+      "text_group": "G7_U1_A_Window_on_the_World",
+      "part": 1,
+      "is_from_text": true
+    },
+    {
+      "id": "SB_G7_U1_G18",
+      "unique_id": "SB_G7_U1_ReadingText_G18",
+      "q": "The uniform in Japan ...... from one school to another.",
+      "o": [
+        "differ",
+        "differs",
+        "differing",
+        "differed"
+      ],
+      "c": 1,
+      "cat": "Grammar",
+      "sub": "Simple Present",
+      "exp": "✅ الإجابة الصحيحة: differs\n📝 الترجمة: الزي المدرسي في اليابان يختلف من مدرسة إلى أخرى.\n💡 الشرح: مع الفاعل المفرد (The uniform) نضيف 's' للفعل 'differ' في المضارع البسيط.",
+      "src": "Student Book - Reading Text",
+      "text_group": "G7_U1_A_Window_on_the_World",
+      "part": 1,
+      "is_from_text": true
+    },
+    {
+      "id": "SB_G7_U1_G19",
+      "unique_id": "SB_G7_U1_GrammarA_Q1_2",
+      "q": "The level of Japanese education ...... high.",
+      "o": [
+        "are",
+        "is",
+        "am",
+        "be"
+      ],
+      "c": 1,
+      "cat": "Grammar",
+      "sub": "Simple Present",
+      "exp": "✅ الإجابة الصحيحة: is\n📝 الترجمة: مستوى التعليم الياباني مرتفع.\n💡 الشرح: مع الفاعل المفرد (The level) نستخدم 'is' في المضارع البسيط.",
+      "src": "Student Book - Grammar A - Q1",
+      "text_group": null,
+      "part": null,
+      "is_from_text": false
+    },
+    {
+      "id": "SB_G7_U1_P1",
+      "unique_id": "SB_G7_U1_Pronunciation_P1",
+      "q": "Which word has the /s/ sound?",
+      "o": [
+        "speaks",
+        "plays",
+        "watches",
+        "cleans"
+      ],
+      "c": 0,
+      "cat": "Pronunciation",
+      "sub": "Final 's' - /s/ sound",
+      "exp": "✅ الإجابة الصحيحة: speaks\n📝 الترجمة: أي كلمة لها صوت /s/؟\n💡 الشرح: 'speaks' تنتهي بصوت /s/ لأن الحرف الأخير 's' يلفظ /s/ بعد الأصوات الصامتة.",
+      "src": "Student Book - Pronunciation Table",
+      "text_group": null,
+      "part": null,
+      "is_from_text": false
+    },
+    {
+      "id": "SB_G7_U1_P2",
+      "unique_id": "SB_G7_U1_Pronunciation_P2",
+      "q": "Which word has the /z/ sound?",
+      "o": [
+        "plays",
+        "speaks",
+        "watches",
+        "talks"
+      ],
+      "c": 0,
+      "cat": "Pronunciation",
+      "sub": "Final 's' - /z/ sound",
+      "exp": "✅ الإجابة الصحيحة: plays\n📝 الترجمة: أي كلمة لها صوت /z/؟\n💡 الشرح: 'plays' تنتهي بصوت /z/ لأن الحرف الأخير 's' يلفظ /z/ بعد الأصوات المجهورة.",
+      "src": "Student Book - Pronunciation Table",
+      "text_group": null,
+      "part": null,
+      "is_from_text": false
+    },
+    {
+      "id": "SB_G7_U1_P3",
+      "unique_id": "SB_G7_U1_Pronunciation_P3",
+      "q": "Which word has the /ɪz/ sound?",
+      "o": [
+        "watches",
+        "speaks",
+        "plays",
+        "cleans"
+      ],
+      "c": 0,
+      "cat": "Pronunciation",
+      "sub": "Final 's' - /ɪz/ sound",
+      "exp": "✅ الإجابة الصحيحة: watches\n📝 الترجمة: أي كلمة لها صوت /ɪz/؟\n💡 الشرح: 'watches' تنتهي بصوت /ɪz/ لأن الحرف الأخير 's' يلفظ /ɪz/ بعد الأصوات الصفيرية (ch, sh, s, x, z).",
+      "src": "Student Book - Pronunciation Table",
+      "text_group": null,
+      "part": null,
+      "is_from_text": false
+    },
+    {
+      "id": "SB_G7_U1_P4",
+      "unique_id": "SB_G7_U1_Pronunciation_P4",
+      "q": "Which word has the /s/ sound?",
+      "o": [
+        "talks",
+        "plays",
+        "watches",
+        "changes"
+      ],
+      "c": 0,
+      "cat": "Pronunciation",
+      "sub": "Final 's' - /s/ sound",
+      "exp": "✅ الإجابة الصحيحة: talks\n📝 الترجمة: أي كلمة لها صوت /s/؟\n💡 الشرح: 'talks' تنتهي بصوت /s/ لأن الحرف الأخير 's' يلفظ /s/ بعد الأصوات الصامتة.",
+      "src": "Student Book - Pronunciation Table",
+      "text_group": null,
+      "part": null,
+      "is_from_text": false
+    },
+    {
+      "id": "SB_G7_U1_P5",
+      "unique_id": "SB_G7_U1_Pronunciation_P5",
+      "q": "Which word has the /z/ sound?",
+      "o": [
+        "cleans",
+        "speaks",
+        "watches",
+        "talks"
+      ],
+      "c": 0,
+      "cat": "Pronunciation",
+      "sub": "Final 's' - /z/ sound",
+      "exp": "✅ الإجابة الصحيحة: cleans\n📝 الترجمة: أي كلمة لها صوت /z/؟\n💡 الشرح: 'cleans' تنتهي بصوت /z/ لأن الحرف الأخير 's' يلفظ /z/ بعد الأصوات المجهورة.",
+      "src": "Student Book - Pronunciation Table",
+      "text_group": null,
+      "part": null,
+      "is_from_text": false
+    },
+    {
+      "id": "SB_G7_U1_P6",
+      "unique_id": "SB_G7_U1_Pronunciation_P6",
+      "q": "Which word has the /ɪz/ sound?",
+      "o": [
+        "changes",
+        "speaks",
+        "plays",
+        "talks"
+      ],
+      "c": 0,
+      "cat": "Pronunciation",
+      "sub": "Final 's' - /ɪz/ sound",
+      "exp": "✅ الإجابة الصحيحة: changes\n📝 الترجمة: أي كلمة لها صوت /ɪz/؟\n💡 الشرح: 'changes' تنتهي بصوت /ɪz/ لأن الحرف الأخير 's' يلفظ /ɪz/ بعد الأصوات الصفيرية (ch, sh, s, x, z).",
+      "src": "Student Book - Pronunciation Table",
+      "text_group": null,
+      "part": null,
+      "is_from_text": false
+    },
+    {
+      "id": "SB_G7_U1_P7",
+      "unique_id": "SB_G7_U1_Pronunciation_P7",
+      "q": "Which word has the /z/ sound?",
+      "o": [
+        "differs",
+        "speaks",
+        "watches",
+        "talks"
+      ],
+      "c": 0,
+      "cat": "Pronunciation",
+      "sub": "Final 's' - /z/ sound",
+      "exp": "✅ الإجابة الصحيحة: differs\n📝 الترجمة: أي كلمة لها صوت /z/؟\n💡 الشرح: 'differs' تنتهي بصوت /z/ لأن الحرف الأخير 's' يلفظ /z/ بعد الأصوات المجهورة.",
+      "src": "Student Book - Pronunciation Table",
+      "text_group": null,
+      "part": null,
+      "is_from_text": false
+    },
+    {
+      "id": "AB_G7_U1_G1",
+      "unique_id": "AB_G7_U1_Reading_G1",
+      "q": "Learning is one of the ....... needs of every individual.",
+      "o": [
+        "more important",
+        "most important",
+        "important",
+        "as important"
+      ],
+      "c": 1,
+      "cat": "Grammar",
+      "sub": "Comparatives",
+      "exp": "✅ الإجابة الصحيحة: most important\n📝 الترجمة: التعلم هو أحد أهم احتياجات كل فرد.\n💡 الشرح: نستخدم 'most important' لأنها صيغة التفضيل (الأهم) مع 'one of the'.",
+      "src": "Activity Book - Reading Text - Line 1",
+      "text_group": "G7_U1_Imagine_If",
+      "part": 1,
+      "is_from_text": true
+    },
+    {
+      "id": "AB_G7_U1_G2",
+      "unique_id": "AB_G7_U1_Reading_G2",
+      "q": "Without learning, we will be ........ and undeveloped.",
+      "o": [
+        "ignorant",
+        "illiterate",
+        "compulsory",
+        "transportation"
+      ],
+      "c": 0,
+      "cat": "Grammar",
+      "sub": "Vocabulary in Context",
+      "exp": "✅ الإجابة الصحيحة: ignorant\n📝 الترجمة: بدون التعلم، سنكون جاهلين ومتخلفين.\n💡 الشرح: 'ignorant' تعني جاهل (غير مثقف)، وتناسب السياق مع 'undeveloped'.",
+      "src": "Activity Book - Reading Text - Line 2",
+      "text_group": "G7_U1_Imagine_If",
+      "part": 1,
+      "is_from_text": true
+    },
+    {
+      "id": "AB_G7_U1_G3",
+      "unique_id": "AB_G7_U1_Reading_G3",
+      "q": "Learning in the past ........ not as easy as it is today.",
+      "o": [
+        "was",
+        "were",
+        "is",
+        "are"
+      ],
+      "c": 0,
+      "cat": "Grammar",
+      "sub": "Simple Past",
+      "exp": "✅ الإجابة الصحيحة: was\n📝 الترجمة: التعلم في الماضي لم يكن سهلاً كما هو اليوم.\n💡 الشرح: 'in the past' تدل على الماضي، والفاعل 'Learning' مفرد لذلك نستخدم 'was'.",
+      "src": "Activity Book - Reading Text - Line 4",
+      "text_group": "G7_U1_Imagine_If",
+      "part": 1,
+      "is_from_text": true
+    },
+    {
+      "id": "AB_G7_U1_G4",
+      "unique_id": "AB_G7_U1_Reading_G4",
+      "q": "They had few opportunities to continue ....... education to higher levels.",
+      "o": [
+        "They",
+        "Their",
+        "Theirs",
+        "Them"
+      ],
+      "c": 1,
+      "cat": "Grammar",
+      "sub": "Possessive Adjectives",
+      "exp": "✅ الإجابة الصحيحة: Their\n📝 الترجمة: كانت لديهم فرص قليلة لمواصلة تعليمهم إلى مستويات أعلى.\n💡 الشرح: 'Their' صفة ملكية تعود على 'They'، وتأتي قبل الاسم 'education'.",
+      "src": "Activity Book - Reading Text - Line 5",
+      "text_group": "G7_U1_Imagine_If",
+      "part": 1,
+      "is_from_text": true
+    },
+    {
+      "id": "AB_G7_U1_G5",
+      "unique_id": "AB_G7_U1_Reading_G5",
+      "q": "They had to go ....... foot because of the lack of transportation.",
+      "o": [
+        "by",
+        "on",
+        "with",
+        "at"
+      ],
+      "c": 1,
+      "cat": "Grammar",
+      "sub": "Prepositions",
+      "exp": "✅ الإجابة الصحيحة: on\n📝 الترجمة: كان عليهم الذهاب سيراً على الأقدام بسبب نقص وسائل النقل.\n💡 الشرح: 'on foot' تعني سيراً على الأقدام، وهي تعبير ثابت نستخدم فيه 'on'.",
+      "src": "Activity Book - Reading Text - Line 6",
+      "text_group": "G7_U1_Imagine_If",
+      "part": 1,
+      "is_from_text": true
+    },
+    {
+      "id": "AB_G7_U1_G6",
+      "unique_id": "AB_G7_U1_Reading_G6",
+      "q": "The teacher was the only one ......... provided information and knowledge to the public.",
+      "o": [
+        "which",
+        "who",
+        "whom",
+        "whose"
+      ],
+      "c": 1,
+      "cat": "Grammar",
+      "sub": "Relative Pronouns",
+      "exp": "✅ الإجابة الصحيحة: who\n📝 الترجمة: كان المعلم هو الوحيد الذي قدم المعلومات والمعرفة للعامة.\n💡 الشرح: نستخدم 'who' للعاقل (المعلم) كفاعل في جملة الوصل.",
+      "src": "Activity Book - Reading Text - Line 7",
+      "text_group": "G7_U1_Imagine_If",
+      "part": 1,
+      "is_from_text": true
+    },
+    {
+      "id": "AB_G7_U1_G7",
+      "unique_id": "AB_G7_U1_Reading_G7",
+      "q": "Students relied heavily ........ their teachers.",
+      "o": [
+        "on",
+        "in",
+        "at",
+        "from"
+      ],
+      "c": 0,
+      "cat": "Grammar",
+      "sub": "Prepositions",
+      "exp": "✅ الإجابة الصحيحة: on\n📝 الترجمة: اعتمد الطلاب بشكل كبير على معلميهم.\n💡 الشرح: 'rely on' تعني يعتمد على، وهي تعبير ثابت نستخدم فيه 'on'.",
+      "src": "Activity Book - Reading Text - Line 8",
+      "text_group": "G7_U1_Imagine_If",
+      "part": 1,
+      "is_from_text": true
+    },
+    {
+      "id": "AB_G7_U1_G8",
+      "unique_id": "AB_G7_U1_Reading_G8",
+      "q": "Now most students, teachers and parents ...... mobile phones.",
+      "o": [
+        "have",
+        "has",
+        "are having",
+        "had"
+      ],
+      "c": 0,
+      "cat": "Grammar",
+      "sub": "Simple Present",
+      "exp": "✅ الإجابة الصحيحة: have\n📝 الترجمة: الآن معظم الطلاب والمعلمين والآباء لديهم هواتف محمولة.\n💡 الشرح: الفاعل جمع (most students, teachers and parents) لذلك نستخدم 'have'.",
+      "src": "Activity Book - Reading Text - Line 10",
+      "text_group": "G7_U1_Imagine_If",
+      "part": 1,
+      "is_from_text": true
+    },
+    {
+      "id": "AB_G7_U1_G9",
+      "unique_id": "AB_G7_U1_Reading_G9",
+      "q": "Schools today still have the same ..... as that of the previous decades.",
+      "o": [
+        "structure",
+        "schedule",
+        "transportation",
+        "decade"
+      ],
+      "c": 0,
+      "cat": "Grammar",
+      "sub": "Vocabulary in Context",
+      "exp": "✅ الإجابة الصحيحة: structure\n📝 الترجمة: المدارس اليوم لا تزال لها نفس الهيكل كما في العقود السابقة.\n💡 الشرح: 'structure' تعني هيكل أو تنظيم، وهي الكلمة المناسبة للسياق.",
+      "src": "Activity Book - Reading Text - Line 11",
+      "text_group": "G7_U1_Imagine_If",
+      "part": 1,
+      "is_from_text": true
+    },
+    {
+      "id": "AB_G7_U1_G10",
+      "unique_id": "AB_G7_U1_Time_G10",
+      "q": "Schools start in the morning ....... half past seven.",
+      "o": [
+        "at",
+        "on",
+        "in",
+        "by"
+      ],
+      "c": 0,
+      "cat": "Grammar",
+      "sub": "Prepositions",
+      "exp": "✅ الإجابة الصحيحة: at\n📝 الترجمة: تبدأ المدارس في الصباح الساعة السابعة والنصف.\n💡 الشرح: مع الساعة (half past seven) نستخدم حرف الجر 'at'.",
+      "src": "Activity Book - Time Exercise",
+      "text_group": null,
+      "part": null,
+      "is_from_text": false
+    },
+    {
+      "id": "AB_G7_U1_G11",
+      "unique_id": "AB_G7_U1_Time_G11",
+      "q": "Norman ........ at six o'clock.",
+      "o": [
+        "gets up",
+        "get up",
+        "got up",
+        "getting up"
+      ],
+      "c": 0,
+      "cat": "Grammar",
+      "sub": "Simple Present",
+      "exp": "✅ الإجابة الصحيحة: gets up\n📝 الترجمة: نورمان يستيقظ الساعة السادسة.\n💡 الشرح: مع الفاعل المفرد (Norman) نضيف 's' للفعل 'get up' في المضارع البسيط.",
+      "src": "Activity Book - Time Exercise",
+      "text_group": null,
+      "part": null,
+      "is_from_text": false
+    },
+    {
+      "id": "AB_G7_U1_G12",
+      "unique_id": "AB_G7_U1_Grammar_G12",
+      "q": "I ........ to school every day.",
+      "o": [
+        "go",
+        "goes",
+        "going",
+        "went"
+      ],
+      "c": 0,
+      "cat": "Grammar",
+      "sub": "Simple Present",
+      "exp": "✅ الإجابة الصحيحة: go\n📝 الترجمة: أنا أذهب إلى المدرسة كل يوم.\n💡 الشرح: مع الفاعل 'I' نستخدم الفعل في المصدر 'go' في المضارع البسيط.",
+      "src": "Activity Book - Grammar - Examples",
+      "text_group": null,
+      "part": null,
+      "is_from_text": false
+    },
+    {
+      "id": "AB_G7_U1_G13",
+      "unique_id": "AB_G7_U1_Grammar_G13",
+      "q": "Every Monday they ........ spaghetti for dinner.",
+      "o": [
+        "eat",
+        "eats",
+        "eating",
+        "ate"
+      ],
+      "c": 0,
+      "cat": "Grammar",
+      "sub": "Simple Present",
+      "exp": "✅ الإجابة الصحيحة: eat\n📝 الترجمة: كل يوم اثنين يأكلون الإسباغيتي على العشاء.\n💡 الشرح: مع الفاعل الجمع (they) نستخدم الفعل في المصدر 'eat' في المضارع البسيط.",
+      "src": "Activity Book - Grammar - Examples",
+      "text_group": null,
+      "part": null,
+      "is_from_text": false
+    },
+    {
+      "id": "AB_G7_U1_G14",
+      "unique_id": "AB_G7_U1_Grammar_G14",
+      "q": "The sky ........ blue.",
+      "o": [
+        "is",
+        "are",
+        "am",
+        "be"
+      ],
+      "c": 0,
+      "cat": "Grammar",
+      "sub": "Simple Present",
+      "exp": "✅ الإجابة الصحيحة: is\n📝 الترجمة: السماء زرقاء.\n💡 الشرح: مع الفاعل المفرد (The sky) نستخدم 'is' في المضارع البسيط.",
+      "src": "Activity Book - Grammar - Examples",
+      "text_group": null,
+      "part": null,
+      "is_from_text": false
+    },
+    {
+      "id": "AB_G7_U1_G15",
+      "unique_id": "AB_G7_U1_Grammar_G15",
+      "q": "Water ........ of hydrogen and oxygen.",
+      "o": [
+        "consists",
+        "consist",
+        "consisting",
+        "consisted"
+      ],
+      "c": 0,
+      "cat": "Grammar",
+      "sub": "Simple Present",
+      "exp": "✅ الإجابة الصحيحة: consists\n📝 الترجمة: الماء يتكون من الهيدروجين والأكسجين.\n💡 الشرح: مع الفاعل المفرد (Water) نضيف 's' للفعل 'consist' في المضارع البسيط.",
+      "src": "Activity Book - Grammar - Examples",
+      "text_group": null,
+      "part": null,
+      "is_from_text": false
+    },
+    {
+      "id": "AB_G7_U1_G16",
+      "unique_id": "AB_G7_U1_Grammar_G16",
+      "q": "They ...... to Damascus every year.",
+      "o": [
+        "go",
+        "goes",
+        "going",
+        "went"
+      ],
+      "c": 0,
+      "cat": "Grammar",
+      "sub": "Simple Present",
+      "exp": "✅ الإجابة الصحيحة: go\n📝 الترجمة: هم يذهبون إلى دمشق كل عام.\n💡 الشرح: مع الفاعل الجمع (They) نستخدم الفعل في المصدر 'go' في المضارع البسيط.",
+      "src": "Activity Book - Grammar - Examples",
+      "text_group": null,
+      "part": null,
+      "is_from_text": false
+    },
+    {
+      "id": "AB_G7_U1_G17",
+      "unique_id": "AB_G7_U1_Grammar_G17",
+      "q": "Sami doesn't ........ sweets.",
+      "o": [
+        "eat",
+        "eats",
+        "eating",
+        "ate"
+      ],
+      "c": 0,
+      "cat": "Grammar",
+      "sub": "Simple Present",
+      "exp": "✅ الإجابة الصحيحة: eat\n📝 الترجمة: سامي لا يأكل الحلويات.\n💡 الشرح: النفي مع 'doesn't' نستخدم المصدر 'eat' (بدون s) في المضارع البسيط.",
+      "src": "Activity Book - Grammar - Examples",
+      "text_group": null,
+      "part": null,
+      "is_from_text": false
+    },
+    {
+      "id": "AB_G7_U1_G18",
+      "unique_id": "AB_G7_U1_GrammarA_G18",
+      "q": "We usually ........ to San Diego.",
+      "o": [
+        "travel",
+        "travels",
+        "traveling",
+        "traveled"
+      ],
+      "c": 0,
+      "cat": "Grammar",
+      "sub": "Simple Present",
+      "exp": "✅ الإجابة الصحيحة: travel\n📝 الترجمة: نحن عادة نسافر إلى سان دييغو.\n💡 الشرح: مع الفاعل الجمع (We) نستخدم الفعل في المصدر 'travel' في المضارع البسيط.",
+      "src": "Activity Book - Grammar A - Q1",
+      "text_group": null,
+      "part": null,
+      "is_from_text": false
+    },
+    {
+      "id": "AB_G7_U1_G19",
+      "unique_id": "AB_G7_U1_GrammarA_G19",
+      "q": "Lucy and her mom ........ on the phone every day.",
+      "o": [
+        "talk",
+        "talks",
+        "talking",
+        "talked"
+      ],
+      "c": 0,
+      "cat": "Grammar",
+      "sub": "Simple Present",
+      "exp": "✅ الإجابة الصحيحة: talk\n📝 الترجمة: لوسي ووالدتها يتحدثان على الهاتف كل يوم.\n💡 الشرح: الفاعل جمع (Lucy and her mom) لذلك نستخدم 'talk' في المضارع البسيط.",
+      "src": "Activity Book - Grammar A - Q2",
+      "text_group": null,
+      "part": null,
+      "is_from_text": false
+    },
+    {
+      "id": "AB_G7_U1_G20",
+      "unique_id": "AB_G7_U1_GrammarA_G20",
+      "q": "The boy ........ excited about his new toy.",
+      "o": [
+        "is",
+        "are",
+        "am",
+        "be"
+      ],
+      "c": 0,
+      "cat": "Grammar",
+      "sub": "Simple Present",
+      "exp": "✅ الإجابة الصحيحة: is\n📝 الترجمة: الولد متحمس للعبته الجديدة.\n💡 الشرح: مع الفاعل المفرد (The boy) نستخدم 'is' في المضارع البسيط.",
+      "src": "Activity Book - Grammar A - Q3",
+      "text_group": null,
+      "part": null,
+      "is_from_text": false
+    },
+    {
+      "id": "AB_G7_U1_G21",
+      "unique_id": "AB_G7_U1_GrammarA_G21",
+      "q": "The bank ........ on Fridays.",
+      "o": [
+        "doesn't open",
+        "don't open",
+        "not open",
+        "isn't open"
+      ],
+      "c": 0,
+      "cat": "Grammar",
+      "sub": "Simple Present",
+      "exp": "✅ الإجابة الصحيحة: doesn't open\n📝 الترجمة: البنك لا يفتح يوم الجمعة.\n💡 الشرح: النفي مع الفاعل المفرد (The bank) نستخدم 'doesn't' + المصدر 'open'.",
+      "src": "Activity Book - Grammar A - Q4",
+      "text_group": null,
+      "part": null,
+      "is_from_text": false
+    },
+    {
+      "id": "AB_G7_U1_G22",
+      "unique_id": "AB_G7_U1_GrammarA_G22",
+      "q": "Sami's father ........ to the coffee shop every morning.",
+      "o": [
+        "goes",
+        "go",
+        "going",
+        "went"
+      ],
+      "c": 0,
+      "cat": "Grammar",
+      "sub": "Simple Present",
+      "exp": "✅ الإجابة الصحيحة: goes\n📝 الترجمة: والد سامي يذهب إلى المقهى كل صباح.\n💡 الشرح: مع الفاعل المفرد (Sami's father) نضيف 'es' للفعل 'go' في المضارع البسيط.",
+      "src": "Activity Book - Grammar A - Q5",
+      "text_group": null,
+      "part": null,
+      "is_from_text": false
+    },
+    {
+      "id": "AB_G7_U1_G23",
+      "unique_id": "AB_G7_U1_GrammarA_G23",
+      "q": "Jerry ........ a movie with friends at the weekends.",
+      "o": [
+        "watches",
+        "watch",
+        "watching",
+        "watched"
+      ],
+      "c": 0,
+      "cat": "Grammar",
+      "sub": "Simple Present",
+      "exp": "✅ الإجابة الصحيحة: watches\n📝 الترجمة: جيري يشاهد فيلماً مع الأصدقاء في عطلات نهاية الأسبوع.\n💡 الشرح: مع الفاعل المفرد (Jerry) نضيف 'es' للفعل 'watch' في المضارع البسيط.",
+      "src": "Activity Book - Grammar A - Q6",
+      "text_group": null,
+      "part": null,
+      "is_from_text": false
+    },
+    {
+      "id": "AB_G7_U1_V1",
+      "unique_id": "AB_G7_U1_Vocab_V1",
+      "q": "His mother is __________ . She is unable to read or write.",
+      "o": [
+        "illiterate",
+        "ignorant",
+        "transportation",
+        "imagine"
+      ],
+      "c": 0,
+      "cat": "Vocabulary",
+      "sub": "Definitions - Key Words",
+      "exp": "✅ الإجابة الصحيحة: illiterate\n📝 الترجمة: أمه أمية. هي لا تستطيع القراءة أو الكتابة.\n💡 الشرح: 'illiterate' تعني أمي (لا يعرف القراءة والكتابة).",
+      "src": "Activity Book - Vocabulary Exercise - Q1",
+      "text_group": null,
+      "part": null,
+      "is_from_text": false
+    },
+    {
+      "id": "AB_G7_U1_V2",
+      "unique_id": "AB_G7_U1_Vocab_V2",
+      "q": "Can you __________ how difficult it is to solve this problem?",
+      "o": [
+        "imagine",
+        "ignorant",
+        "illiterate",
+        "transportation"
+      ],
+      "c": 0,
+      "cat": "Vocabulary",
+      "sub": "Definitions - Key Words",
+      "exp": "✅ الإجابة الصحيحة: imagine\n📝 الترجمة: هل يمكنك أن تتخيل كم هو صعب حل هذه المشكلة؟\n💡 الشرح: 'imagine' تعني يتخيل أو يتصور.",
+      "src": "Activity Book - Vocabulary Exercise - Q2",
+      "text_group": null,
+      "part": null,
+      "is_from_text": false
+    },
+    {
+      "id": "AB_G7_U1_V3",
+      "unique_id": "AB_G7_U1_Vocab_V3",
+      "q": "They were completely __________ of what was happening.",
+      "o": [
+        "ignorant",
+        "illiterate",
+        "transportation",
+        "imagine"
+      ],
+      "c": 0,
+      "cat": "Vocabulary",
+      "sub": "Definitions - Key Words",
+      "exp": "✅ الإجابة الصحيحة: ignorant\n📝 الترجمة: كانوا جاهلين تماماً بما كان يحدث.\n💡 الشرح: 'ignorant' تعني جاهل أو غير مدرك.",
+      "src": "Activity Book - Vocabulary Exercise - Q3",
+      "text_group": null,
+      "part": null,
+      "is_from_text": false
+    },
+    {
+      "id": "AB_G7_U1_V4",
+      "unique_id": "AB_G7_U1_Vocab_V4",
+      "q": "His bike is his only means of __________ .",
+      "o": [
+        "transportation",
+        "ignorant",
+        "illiterate",
+        "imagine"
+      ],
+      "c": 0,
+      "cat": "Vocabulary",
+      "sub": "Definitions - Key Words",
+      "exp": "✅ الإجابة الصحيحة: transportation\n📝 الترجمة: دراجته هي وسيلة النقل الوحيدة لديه.\n💡 الشرح: 'transportation' تعني وسيلة نقل أو مواصلات.",
+      "src": "Activity Book - Vocabulary Exercise - Q4",
+      "text_group": null,
+      "part": null,
+      "is_from_text": false
+    }
+  ]
+}
