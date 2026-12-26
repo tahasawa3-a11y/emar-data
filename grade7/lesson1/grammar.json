@@ -31,7 +31,7 @@
     {
       "id": "SB_G7_U1_G1",
       "unique_id": "SB_G7_U1_GrammarA_Q1",
-      "q": "TEST - The level of Japanese education ...... high.",
+      "q": "- The level of Japanese education ...... high.",
       "o": [
         "are",
         "is",
