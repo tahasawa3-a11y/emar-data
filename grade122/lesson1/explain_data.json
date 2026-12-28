@@ -1,0 +1,3585 @@
+{
+ "vocabulary": [
+  {
+   "word": "aptitude",
+   "translation": "الاستعداد الفطري / الموهبة",
+   "level": "C2"
+  },
+  {
+   "word": "vanity",
+   "translation": "الغرور / الزهو بالنفس",
+   "level": "C2"
+  },
+  {
+   "word": "monotonous",
+   "translation": "رتيب / ممل",
+   "level": "C2"
+  },
+  {
+   "word": "remuneration",
+   "translation": "الأجر / المكافأة المالية",
+   "level": "C2"
+  },
+  {
+   "word": "demotivation",
+   "translation": "فقدان الحافز",
+   "level": "C2"
+  },
+  {
+   "word": "aspire",
+   "translation": "يطمح",
+   "level": "C2"
+  },
+  {
+   "word": "trivial",
+   "translation": "تافه / غير مهم",
+   "level": "C2"
+  },
+  {
+   "word": "humility",
+   "translation": "التواضع",
+   "level": "C2"
+  },
+  {
+   "word": "prosperous",
+   "translation": "مزدهر",
+   "level": "C2"
+  },
+  {
+   "word": "endeavor",
+   "translation": "يسعى / يبذل جهداً",
+   "level": "C2"
+  },
+  {
+   "word": "tolerance",
+   "translation": "التسامح",
+   "level": "C2"
+  },
+  {
+   "word": "unpredictable",
+   "translation": "غير قابل للتنبؤ",
+   "level": "C2"
+  },
+  {
+   "word": "accomplishment",
+   "translation": "إنجاز",
+   "level": "C2"
+  },
+  {
+   "word": "monotonousness",
+   "translation": "الرتابة",
+   "level": "C2"
+  },
+  {
+   "word": "misguided",
+   "translation": "مضلَّل / موجَّه بطريقة خاطئة",
+   "level": "C1"
+  },
+  {
+   "word": "aspiration",
+   "translation": "طموح",
+   "level": "C1"
+  },
+  {
+   "word": "self-reflection",
+   "translation": "التأمل الذاتي",
+   "level": "C1"
+  },
+  {
+   "word": "professional",
+   "translation": "مهني / متخصص",
+   "level": "C1"
+  },
+  {
+   "word": "confidence",
+   "translation": "الثقة",
+   "level": "C1"
+  },
+  {
+   "word": "clarity",
+   "translation": "الوضوح",
+   "level": "C1"
+  },
+  {
+   "word": "expectation",
+   "translation": "توقّع",
+   "level": "C1"
+  },
+  {
+   "word": "motivation",
+   "translation": "الدافع / التحفيز",
+   "level": "C1"
+  },
+  {
+   "word": "priority",
+   "translation": "أولوية",
+   "level": "C1"
+  },
+  {
+   "word": "generous",
+   "translation": "كريم / سخي",
+   "level": "C1"
+  },
+  {
+   "word": "tolerant",
+   "translation": "متسامح",
+   "level": "C1"
+  },
+  {
+   "word": "envy",
+   "translation": "الحسد",
+   "level": "C1"
+  },
+  {
+   "word": "acquire",
+   "translation": "يكتسب",
+   "level": "C1"
+  },
+  {
+   "word": "contribute",
+   "translation": "يساهم",
+   "level": "C1"
+  },
+  {
+   "word": "accomplish",
+   "translation": "ينجز",
+   "level": "C1"
+  },
+  {
+   "word": "reflect",
+   "translation": "يتأمل / يعكس",
+   "level": "C1"
+  },
+  {
+   "word": "guidance",
+   "translation": "الإرشاد / التوجيه",
+   "level": "C1"
+  },
+  {
+   "word": "aptitude test",
+   "translation": "اختبار القدرات",
+   "level": "C1"
+  },
+  {
+   "word": "challenging",
+   "translation": "مليء بالتحديات",
+   "level": "B2"
+  },
+  {
+   "word": "responsibility",
+   "translation": "المسؤولية",
+   "level": "B2"
+  },
+  {
+   "word": "status",
+   "translation": "المكانة الاجتماعية",
+   "level": "B2"
+  },
+  {
+   "word": "position",
+   "translation": "منصب",
+   "level": "B2"
+  },
+  {
+   "word": "attractive",
+   "translation": "جذاب",
+   "level": "B2"
+  },
+  {
+   "word": "graduate",
+   "translation": "خريج",
+   "level": "B2"
+  },
+  {
+   "word": "career",
+   "translation": "مسيرة مهنية",
+   "level": "B2"
+  },
+  {
+   "word": "development",
+   "translation": "التطور",
+   "level": "B2"
+  },
+  {
+   "word": "selection",
+   "translation": "الاختيار",
+   "level": "B2"
+  },
+  {
+   "word": "process",
+   "translation": "عملية",
+   "level": "B2"
+  },
+  {
+   "word": "factor",
+   "translation": "عامل",
+   "level": "B2"
+  },
+  {
+   "word": "personality",
+   "translation": "الشخصية",
+   "level": "B2"
+  },
+  {
+   "word": "strength",
+   "translation": "نقطة قوة",
+   "level": "B2"
+  },
+  {
+   "word": "weakness",
+   "translation": "نقطة ضعف",
+   "level": "B2"
+  },
+  {
+   "word": "reveal",
+   "translation": "يكشف",
+   "level": "B2"
+  },
+  {
+   "word": "information",
+   "translation": "معلومات",
+   "level": "B2"
+  },
+  {
+   "word": "suitable",
+   "translation": "مناسب",
+   "level": "B2"
+  },
+  {
+   "word": "influence",
+   "translation": "يؤثر / تأثير",
+   "level": "B2"
+  },
+  {
+   "word": "pressure",
+   "translation": "ضغط",
+   "level": "B2"
+  },
+  {
+   "word": "majority",
+   "translation": "الأغلبية",
+   "level": "B2"
+  },
+  {
+   "word": "peer",
+   "translation": "قرين / زميل",
+   "level": "B2"
+  },
+  {
+   "word": "profession",
+   "translation": "مهنة",
+   "level": "B2"
+  },
+  {
+   "word": "utility",
+   "translation": "خدمات / منفعة",
+   "level": "B2"
+  },
+  {
+   "word": "impact",
+   "translation": "تأثير",
+   "level": "B2"
+  },
+  {
+   "word": "mental",
+   "translation": "عقلي / نفسي",
+   "level": "B2"
+  },
+  {
+   "word": "reject",
+   "translation": "يرفض",
+   "level": "B2"
+  },
+  {
+   "word": "researcher",
+   "translation": "باحث",
+   "level": "B2"
+  },
+  {
+   "word": "core",
+   "translation": "أساسي / جوهري",
+   "level": "B2"
+  },
+  {
+   "word": "value",
+   "translation": "قيمة",
+   "level": "B2"
+  },
+  {
+   "word": "confident",
+   "translation": "واثق",
+   "level": "B2"
+  },
+  {
+   "word": "benefit",
+   "translation": "يستفيد",
+   "level": "B2"
+  },
+  {
+   "word": "experience",
+   "translation": "تجربة / خبرة",
+   "level": "B2"
+  },
+  {
+   "word": "alternative",
+   "translation": "بديل",
+   "level": "B2"
+  },
+  {
+   "word": "memorable",
+   "translation": "لا يُنسى",
+   "level": "B2"
+  },
+  {
+   "word": "honest",
+   "translation": "صادق",
+   "level": "B2"
+  },
+  {
+   "word": "trustful",
+   "translation": "جدير بالثقة",
+   "level": "B2"
+  },
+  {
+   "word": "modesty",
+   "translation": "التواضع",
+   "level": "B2"
+  },
+  {
+   "word": "jealous",
+   "translation": "غيور / حاسد",
+   "level": "B2"
+  },
+  {
+   "word": "course",
+   "translation": "مسار / دورة",
+   "level": "B2"
+  },
+  {
+   "word": "succeed",
+   "translation": "ينجح",
+   "level": "B2"
+  },
+  {
+   "word": "failure",
+   "translation": "فشل",
+   "level": "B2"
+  },
+  {
+   "word": "achieve",
+   "translation": "يحقق",
+   "level": "B2"
+  },
+  {
+   "word": "avoid",
+   "translation": "يتجنب",
+   "level": "B2"
+  },
+  {
+   "word": "require",
+   "translation": "يتطلب",
+   "level": "B2"
+  },
+  {
+   "word": "requirement",
+   "translation": "متطلب",
+   "level": "B2"
+  },
+  {
+   "word": "decision",
+   "translation": "قرار",
+   "level": "B2"
+  },
+  {
+   "word": "decide",
+   "translation": "يقرر",
+   "level": "B2"
+  },
+  {
+   "word": "relaxation",
+   "translation": "استرخاء",
+   "level": "B2"
+  },
+  {
+   "word": "technique",
+   "translation": "تقنية / أسلوب",
+   "level": "B2"
+  },
+  {
+   "word": "existence",
+   "translation": "وجود",
+   "level": "B2"
+  },
+  {
+   "word": "relationship",
+   "translation": "علاقة",
+   "level": "B2"
+  },
+  {
+   "word": "apology",
+   "translation": "اعتذار",
+   "level": "B2"
+  },
+  {
+   "word": "prediction",
+   "translation": "تنبؤ",
+   "level": "B2"
+  },
+  {
+   "word": "uncertain",
+   "translation": "غير مؤكد",
+   "level": "B2"
+  },
+  {
+   "word": "economic",
+   "translation": "اقتصادي",
+   "level": "B2"
+  },
+  {
+   "word": "economic prosperity",
+   "translation": "الازدهار الاقتصادي",
+   "level": "B2"
+  },
+  {
+   "word": "pursue",
+   "translation": "يسعى وراء",
+   "level": "B2"
+  },
+  {
+   "word": "pursuit",
+   "translation": "السعي",
+   "level": "B2"
+  },
+  {
+   "word": "positive",
+   "translation": "إيجابي",
+   "level": "B2"
+  },
+  {
+   "word": "optimism",
+   "translation": "التفاؤل",
+   "level": "B2"
+  },
+  {
+   "word": "dream",
+   "translation": "حلم",
+   "level": "B1"
+  },
+  {
+   "word": "attract",
+   "translation": "يجذب",
+   "level": "B1"
+  },
+  {
+   "word": "inspire",
+   "translation": "يُلهم",
+   "level": "B1"
+  },
+  {
+   "word": "choose",
+   "translation": "يختار",
+   "level": "B1"
+  },
+  {
+   "word": "choice",
+   "translation": "اختيار",
+   "level": "B1"
+  },
+  {
+   "word": "future",
+   "translation": "المستقبل",
+   "level": "B1"
+  },
+  {
+   "word": "job",
+   "translation": "وظيفة",
+   "level": "B1"
+  },
+  {
+   "word": "company",
+   "translation": "شركة",
+   "level": "B1"
+  },
+  {
+   "word": "workmate",
+   "translation": "زميل العمل",
+   "level": "B1"
+  },
+  {
+   "word": "alone",
+   "translation": "بمفرده",
+   "level": "B1"
+  },
+  {
+   "word": "regular",
+   "translation": "منتظم",
+   "level": "B1"
+  },
+  {
+   "word": "power",
+   "translation": "سلطة / قوة",
+   "level": "B1"
+  },
+  {
+   "word": "society",
+   "translation": "المجتمع",
+   "level": "B1"
+  },
+  {
+   "word": "earn",
+   "translation": "يكسب",
+   "level": "B1"
+  },
+  {
+   "word": "money",
+   "translation": "المال",
+   "level": "B1"
+  },
+  {
+   "word": "full-time",
+   "translation": "بدوام كامل",
+   "level": "B1"
+  },
+  {
+   "word": "part-time",
+   "translation": "بدوام جزئي",
+   "level": "B1"
+  },
+  {
+   "word": "parent",
+   "translation": "أحد الوالدين",
+   "level": "B1"
+  },
+  {
+   "word": "child",
+   "translation": "طفل",
+   "level": "B1"
+  },
+  {
+   "word": "active",
+   "translation": "نشيط",
+   "level": "B1"
+  },
+  {
+   "word": "agent",
+   "translation": "عامل / جهة فاعلة",
+   "level": "B1"
+  },
+  {
+   "word": "guide",
+   "translation": "يرشد",
+   "level": "B1"
+  },
+  {
+   "word": "field",
+   "translation": "مجال",
+   "level": "B1"
+  },
+  {
+   "word": "interested",
+   "translation": "مهتم",
+   "level": "B1"
+  },
+  {
+   "word": "easily",
+   "translation": "بسهولة",
+   "level": "B1"
+  },
+  {
+   "word": "psychologist",
+   "translation": "عالم نفس",
+   "level": "B1"
+  },
+  {
+   "word": "swayed",
+   "translation": "متأثر",
+   "level": "B1"
+  },
+  {
+   "word": "peer pressure",
+   "translation": "ضغط الأقران",
+   "level": "B1"
+  },
+  {
+   "word": "comfortable",
+   "translation": "مريح",
+   "level": "B1"
+  },
+  {
+   "word": "collector",
+   "translation": "جامع",
+   "level": "B1"
+  },
+  {
+   "word": "farmer",
+   "translation": "مزارع",
+   "level": "B1"
+  },
+  {
+   "word": "nurse",
+   "translation": "ممرض",
+   "level": "B1"
+  },
+  {
+   "word": "doctor",
+   "translation": "طبيب",
+   "level": "B1"
+  },
+  {
+   "word": "engineer",
+   "translation": "مهندس",
+   "level": "B1"
+  },
+  {
+   "word": "teacher",
+   "translation": "معلم",
+   "level": "B1"
+  },
+  {
+   "word": "professor",
+   "translation": "أستاذ جامعي",
+   "level": "B1"
+  },
+  {
+   "word": "idea",
+   "translation": "فكرة",
+   "level": "B1"
+  },
+  {
+   "word": "mental health",
+   "translation": "الصحة النفسية",
+   "level": "B1"
+  },
+  {
+   "word": "absolutely",
+   "translation": "بالتأكيد / تماماً",
+   "level": "B1"
+  },
+  {
+   "word": "certain",
+   "translation": "متأكد",
+   "level": "B1"
+  },
+  {
+   "word": "path",
+   "translation": "طريق / مسار",
+   "level": "B1"
+  },
+  {
+   "word": "lesson",
+   "translation": "درس",
+   "level": "B1"
+  },
+  {
+   "word": "journey",
+   "translation": "رحلة",
+   "level": "B1"
+  },
+  {
+   "word": "important",
+   "translation": "مهم",
+   "level": "B1"
+  },
+  {
+   "word": "learn",
+   "translation": "يتعلم",
+   "level": "B1"
+  },
+  {
+   "word": "school",
+   "translation": "مدرسة",
+   "level": "B1"
+  },
+  {
+   "word": "painful",
+   "translation": "مؤلم",
+   "level": "B1"
+  },
+  {
+   "word": "attention",
+   "translation": "اهتمام",
+   "level": "B1"
+  },
+  {
+   "word": "waste",
+   "translation": "يهدر",
+   "level": "B1"
+  },
+  {
+   "word": "effort",
+   "translation": "جهد",
+   "level": "B1"
+  },
+  {
+   "word": "optimistic",
+   "translation": "متفائل",
+   "level": "B1"
+  },
+  {
+   "word": "thinking",
+   "translation": "تفكير",
+   "level": "B1"
+  },
+  {
+   "word": "support",
+   "translation": "دعم",
+   "level": "B1"
+  },
+  {
+   "word": "family",
+   "translation": "عائلة",
+   "level": "B1"
+  },
+  {
+   "word": "friend",
+   "translation": "صديق",
+   "level": "B1"
+  },
+  {
+   "word": "happy",
+   "translation": "سعيد",
+   "level": "B1"
+  },
+  {
+   "word": "mistake",
+   "translation": "خطأ",
+   "level": "B1"
+  },
+  {
+   "word": "nature",
+   "translation": "طبيعة",
+   "level": "B1"
+  },
+  {
+   "word": "excuse",
+   "translation": "عذر",
+   "level": "B1"
+  },
+  {
+   "word": "health",
+   "translation": "صحة",
+   "level": "B1"
+  },
+  {
+   "word": "exercise",
+   "translation": "تمرين",
+   "level": "B1"
+  },
+  {
+   "word": "fresh",
+   "translation": "طازج",
+   "level": "B1"
+  },
+  {
+   "word": "sunshine",
+   "translation": "أشعة الشمس",
+   "level": "B1"
+  },
+  {
+   "word": "success",
+   "translation": "نجاح",
+   "level": "B1"
+  },
+  {
+   "word": "period",
+   "translation": "فترة",
+   "level": "B1"
+  },
+  {
+   "word": "try",
+   "translation": "يحاول",
+   "level": "B1"
+  },
+  {
+   "word": "correct",
+   "translation": "يصحح",
+   "level": "B1"
+  },
+  {
+   "word": "fail",
+   "translation": "يفشل",
+   "level": "B1"
+  },
+  {
+   "word": "give up",
+   "translation": "يستسلم",
+   "level": "B1"
+  },
+  {
+   "word": "result",
+   "translation": "نتيجة",
+   "level": "B1"
+  },
+  {
+   "word": "golden",
+   "translation": "ذهبي",
+   "level": "B1"
+  },
+  {
+   "word": "rule",
+   "translation": "قاعدة",
+   "level": "B1"
+  },
+  {
+   "word": "useful",
+   "translation": "مفيد",
+   "level": "B1"
+  },
+  {
+   "word": "trace",
+   "translation": "أثر",
+   "level": "B1"
+  },
+  {
+   "word": "mark",
+   "translation": "علامة",
+   "level": "B1"
+  },
+  {
+   "word": "valuable",
+   "translation": "ذو قيمة",
+   "level": "B1"
+  },
+  {
+   "word": "jealousy",
+   "translation": "غيرة / حسد",
+   "level": "B1"
+  },
+  {
+   "word": "education",
+   "translation": "تعليم",
+   "level": "B1"
+  },
+  {
+   "word": "educate",
+   "translation": "يعلّم",
+   "level": "B1"
+  },
+  {
+   "word": "diet",
+   "translation": "نظام غذائي",
+   "level": "B1"
+  },
+  {
+   "word": "airline",
+   "translation": "شركة طيران",
+   "level": "B1"
+  },
+  {
+   "word": "passenger",
+   "translation": "مسافر",
+   "level": "B1"
+  },
+  {
+   "word": "delay",
+   "translation": "تأخير",
+   "level": "B1"
+  },
+  {
+   "word": "recent",
+   "translation": "حديث",
+   "level": "B1"
+  },
+  {
+   "word": "generation",
+   "translation": "جيل",
+   "level": "B1"
+  },
+  {
+   "word": "predict",
+   "translation": "يتنبأ",
+   "level": "B1"
+  },
+  {
+   "word": "apologise",
+   "translation": "يعتذر",
+   "level": "B1"
+  },
+  {
+   "word": "arrange",
+   "translation": "يرتب",
+   "level": "B1"
+  },
+  {
+   "word": "describe",
+   "translation": "يصف",
+   "level": "B1"
+  },
+  {
+   "word": "conversation",
+   "translation": "محادثة",
+   "level": "B1"
+  },
+  {
+   "word": "advice",
+   "translation": "نصيحة",
+   "level": "B1"
+  },
+  {
+   "word": "advise",
+   "translation": "ينصح",
+   "level": "B1"
+  },
+  {
+   "word": "accept",
+   "translation": "يقبل",
+   "level": "B1"
+  },
+  {
+   "word": "hesitate",
+   "translation": "يتردد",
+   "level": "B1"
+  },
+  {
+   "word": "improve",
+   "translation": "يحسن",
+   "level": "B1"
+  },
+  {
+   "word": "travel",
+   "translation": "يسافر",
+   "level": "B1"
+  },
+  {
+   "word": "study",
+   "translation": "يدرس",
+   "level": "B1"
+  },
+  {
+   "word": "problem",
+   "translation": "مشكلة",
+   "level": "B1"
+  },
+  {
+   "word": "solution",
+   "translation": "حل",
+   "level": "B1"
+  },
+  {
+   "word": "stress",
+   "translation": "ضغط نفسي",
+   "level": "B1"
+  },
+  {
+   "word": "interview",
+   "translation": "مقابلة",
+   "level": "B1"
+  },
+  {
+   "word": "dangerous",
+   "translation": "خطير",
+   "level": "B1"
+  },
+  {
+   "word": "boring",
+   "translation": "ممل",
+   "level": "B1"
+  },
+  {
+   "word": "interesting",
+   "translation": "ممتع / مثير للاهتمام",
+   "level": "B1"
+  },
+  {
+   "word": "belief",
+   "translation": "اعتقاد",
+   "level": "B1"
+  },
+  {
+   "word": "knowledge",
+   "translation": "معرفة",
+   "level": "B1"
+  },
+  {
+   "word": "challenge",
+   "translation": "تحدٍّ",
+   "level": "B1"
+  },
+  {
+   "word": "prepare",
+   "translation": "يستعد",
+   "level": "B1"
+  },
+  {
+   "word": "properly",
+   "translation": "بشكل صحيح",
+   "level": "B1"
+  },
+  {
+   "word": "score",
+   "translation": "علامة",
+   "level": "B1"
+  },
+  {
+   "word": "angry",
+   "translation": "غاضب",
+   "level": "B1"
+  },
+  {
+   "word": "personal",
+   "translation": "شخصي",
+   "level": "B1"
+  },
+  {
+   "word": "event",
+   "translation": "حدث",
+   "level": "B1"
+  },
+  {
+   "word": "introduction",
+   "translation": "مقدمة",
+   "level": "B1"
+  },
+  {
+   "word": "conclusion",
+   "translation": "خاتمة",
+   "level": "B1"
+  },
+  {
+   "word": "paragraph",
+   "translation": "فقرة",
+   "level": "B1"
+  },
+  {
+   "word": "composition",
+   "translation": "موضوع إنشائي",
+   "level": "B1"
+  },
+  {
+   "word": "exchange",
+   "translation": "يتبادل",
+   "level": "B1"
+  },
+  {
+   "word": "thought",
+   "translation": "فكرة",
+   "level": "B1"
+  },
+  {
+   "word": "detail",
+   "translation": "تفصيل",
+   "level": "B1"
+  },
+  {
+   "word": "order",
+   "translation": "ترتيب",
+   "level": "B1"
+  },
+  {
+   "word": "main",
+   "translation": "رئيسي",
+   "level": "B1"
+  },
+  {
+   "word": "action",
+   "translation": "فعل / تصرف",
+   "level": "B1"
+  },
+  {
+   "word": "feeling",
+   "translation": "شعور",
+   "level": "B1"
+  },
+  {
+   "word": "interest",
+   "translation": "اهتمام",
+   "level": "B1"
+  },
+  {
+   "word": "advantage",
+   "translation": "ميزة",
+   "level": "B1"
+  },
+  {
+   "word": "difficulty",
+   "translation": "صعوبة",
+   "level": "B1"
+  },
+  {
+   "word": "role",
+   "translation": "دور",
+   "level": "B1"
+  },
+  {
+   "word": "colleague",
+   "translation": "زميل",
+   "level": "B1"
+  },
+  {
+   "word": "elderly",
+   "translation": "مسن",
+   "level": "B1"
+  },
+  {
+   "word": "plumber",
+   "translation": "سباك",
+   "level": "B1"
+  },
+  {
+   "word": "house-husband",
+   "translation": "زوج يتولى أعمال المنزل",
+   "level": "B1"
+  },
+  {
+   "word": "joke",
+   "translation": "يمزح",
+   "level": "B1"
+  },
+  {
+   "word": "partner",
+   "translation": "شريك",
+   "level": "A2"
+  },
+  {
+   "word": "question",
+   "translation": "سؤال",
+   "level": "A2"
+  },
+  {
+   "word": "answer",
+   "translation": "إجابة",
+   "level": "A2"
+  },
+  {
+   "word": "hope",
+   "translation": "يأمل",
+   "level": "A2"
+  },
+  {
+   "word": "work",
+   "translation": "يعمل / عمل",
+   "level": "A2"
+  },
+  {
+   "word": "people",
+   "translation": "الناس",
+   "level": "A2"
+  },
+  {
+   "word": "prefer",
+   "translation": "يفضل",
+   "level": "A2"
+  },
+  {
+   "word": "other",
+   "translation": "آخر",
+   "level": "A2"
+  },
+  {
+   "word": "like",
+   "translation": "يحب",
+   "level": "A2"
+  },
+  {
+   "word": "want",
+   "translation": "يريد",
+   "level": "A2"
+  },
+  {
+   "word": "make",
+   "translation": "يصنع / يجعل",
+   "level": "A2"
+  },
+  {
+   "word": "help",
+   "translation": "يساعد",
+   "level": "A2"
+  },
+  {
+   "word": "play",
+   "translation": "يلعب",
+   "level": "A2"
+  },
+  {
+   "word": "life",
+   "translation": "حياة",
+   "level": "A2"
+  },
+  {
+   "word": "day",
+   "translation": "يوم",
+   "level": "A2"
+  },
+  {
+   "word": "time",
+   "translation": "وقت",
+   "level": "A2"
+  },
+  {
+   "word": "year",
+   "translation": "سنة",
+   "level": "A2"
+  },
+  {
+   "word": "month",
+   "translation": "شهر",
+   "level": "A2"
+  },
+  {
+   "word": "week",
+   "translation": "أسبوع",
+   "level": "A2"
+  },
+  {
+   "word": "hour",
+   "translation": "ساعة",
+   "level": "A2"
+  },
+  {
+   "word": "morning",
+   "translation": "صباح",
+   "level": "A2"
+  },
+  {
+   "word": "night",
+   "translation": "ليل",
+   "level": "A2"
+  },
+  {
+   "word": "country",
+   "translation": "بلد",
+   "level": "A2"
+  },
+  {
+   "word": "world",
+   "translation": "عالم",
+   "level": "A2"
+  },
+  {
+   "word": "mother",
+   "translation": "أم",
+   "level": "A2"
+  },
+  {
+   "word": "father",
+   "translation": "أب",
+   "level": "A2"
+  },
+  {
+   "word": "sister",
+   "translation": "أخت",
+   "level": "A2"
+  },
+  {
+   "word": "brother",
+   "translation": "أخ",
+   "level": "A2"
+  },
+  {
+   "word": "student",
+   "translation": "طالب",
+   "level": "A2"
+  },
+  {
+   "word": "university",
+   "translation": "جامعة",
+   "level": "A2"
+  },
+  {
+   "word": "class",
+   "translation": "صف",
+   "level": "A2"
+  },
+  {
+   "word": "book",
+   "translation": "كتاب",
+   "level": "A2"
+  },
+  {
+   "word": "test",
+   "translation": "اختبار",
+   "level": "A2"
+  },
+  {
+   "word": "exam",
+   "translation": "امتحان",
+   "level": "A2"
+  },
+  {
+   "word": "read",
+   "translation": "يقرأ",
+   "level": "A2"
+  },
+  {
+   "word": "write",
+   "translation": "يكتب",
+   "level": "A2"
+  },
+  {
+   "word": "listen",
+   "translation": "يستمع",
+   "level": "A2"
+  },
+  {
+   "word": "speak",
+   "translation": "يتحدث",
+   "level": "A2"
+  },
+  {
+   "word": "talk",
+   "translation": "يتحدث",
+   "level": "A2"
+  },
+  {
+   "word": "say",
+   "translation": "يقول",
+   "level": "A2"
+  },
+  {
+   "word": "tell",
+   "translation": "يخبر",
+   "level": "A2"
+  },
+  {
+   "word": "ask",
+   "translation": "يسأل",
+   "level": "A2"
+  },
+  {
+   "word": "know",
+   "translation": "يعرف",
+   "level": "A2"
+  },
+  {
+   "word": "think",
+   "translation": "يفكر",
+   "level": "A2"
+  },
+  {
+   "word": "feel",
+   "translation": "يشعر",
+   "level": "A2"
+  },
+  {
+   "word": "find",
+   "translation": "يجد",
+   "level": "A2"
+  },
+  {
+   "word": "get",
+   "translation": "يحصل على",
+   "level": "A2"
+  },
+  {
+   "word": "give",
+   "translation": "يعطي",
+   "level": "A2"
+  },
+  {
+   "word": "take",
+   "translation": "يأخذ",
+   "level": "A2"
+  },
+  {
+   "word": "bring",
+   "translation": "يحضر",
+   "level": "A2"
+  },
+  {
+   "word": "leave",
+   "translation": "يغادر",
+   "level": "A2"
+  },
+  {
+   "word": "arrive",
+   "translation": "يصل",
+   "level": "A2"
+  },
+  {
+   "word": "go",
+   "translation": "يذهب",
+   "level": "A2"
+  },
+  {
+   "word": "come",
+   "translation": "يأتي",
+   "level": "A2"
+  },
+  {
+   "word": "meet",
+   "translation": "يقابل",
+   "level": "A2"
+  },
+  {
+   "word": "visit",
+   "translation": "يزور",
+   "level": "A2"
+  },
+  {
+   "word": "live",
+   "translation": "يعيش",
+   "level": "A2"
+  },
+  {
+   "word": "stay",
+   "translation": "يبقى",
+   "level": "A2"
+  },
+  {
+   "word": "start",
+   "translation": "يبدأ",
+   "level": "A2"
+  },
+  {
+   "word": "stop",
+   "translation": "يتوقف",
+   "level": "A2"
+  },
+  {
+   "word": "finish",
+   "translation": "ينهي",
+   "level": "A2"
+  },
+  {
+   "word": "continue",
+   "translation": "يستمر",
+   "level": "A2"
+  },
+  {
+   "word": "change",
+   "translation": "يغير",
+   "level": "A2"
+  },
+  {
+   "word": "become",
+   "translation": "يصبح",
+   "level": "A2"
+  },
+  {
+   "word": "teach",
+   "translation": "يعلّم",
+   "level": "A2"
+  },
+  {
+   "word": "enjoy",
+   "translation": "يستمتع",
+   "level": "A2"
+  },
+  {
+   "word": "love",
+   "translation": "يحب",
+   "level": "A2"
+  },
+  {
+   "word": "hate",
+   "translation": "يكره",
+   "level": "A2"
+  },
+  {
+   "word": "need",
+   "translation": "يحتاج",
+   "level": "A2"
+  },
+  {
+   "word": "use",
+   "translation": "يستخدم",
+   "level": "A2"
+  },
+  {
+   "word": "spend",
+   "translation": "يقضي / ينفق",
+   "level": "A2"
+  },
+  {
+   "word": "pay",
+   "translation": "يدفع",
+   "level": "A2"
+  },
+  {
+   "word": "buy",
+   "translation": "يشتري",
+   "level": "A2"
+  },
+  {
+   "word": "sell",
+   "translation": "يبيع",
+   "level": "A2"
+  },
+  {
+   "word": "win",
+   "translation": "يفوز",
+   "level": "A2"
+  },
+  {
+   "word": "lose",
+   "translation": "يخسر",
+   "level": "A2"
+  },
+  {
+   "word": "pass",
+   "translation": "ينجح / يجتاز",
+   "level": "A2"
+  },
+  {
+   "word": "rain",
+   "translation": "تمطر",
+   "level": "A2"
+  },
+  {
+   "word": "shine",
+   "translation": "يشرق",
+   "level": "A2"
+  },
+  {
+   "word": "swim",
+   "translation": "يسبح",
+   "level": "A2"
+  },
+  {
+   "word": "lie",
+   "translation": "يستلقي",
+   "level": "A2"
+  },
+  {
+   "word": "shop",
+   "translation": "يتسوق",
+   "level": "A2"
+  },
+  {
+   "word": "relax",
+   "translation": "يسترخي",
+   "level": "A2"
+  },
+  {
+   "word": "sweep",
+   "translation": "يكنس",
+   "level": "A2"
+  },
+  {
+   "word": "cut",
+   "translation": "يقطع",
+   "level": "A2"
+  },
+  {
+   "word": "peel",
+   "translation": "يقشر",
+   "level": "A2"
+  },
+  {
+   "word": "wash",
+   "translation": "يغسل",
+   "level": "A2"
+  },
+  {
+   "word": "clean",
+   "translation": "ينظف",
+   "level": "A2"
+  },
+  {
+   "word": "open",
+   "translation": "يفتح",
+   "level": "A2"
+  },
+  {
+   "word": "close",
+   "translation": "يغلق",
+   "level": "A2"
+  },
+  {
+   "word": "sit",
+   "translation": "يجلس",
+   "level": "A2"
+  },
+  {
+   "word": "stand",
+   "translation": "يقف",
+   "level": "A2"
+  },
+  {
+   "word": "queue",
+   "translation": "يصطف",
+   "level": "A2"
+  },
+  {
+   "word": "cry",
+   "translation": "يبكي",
+   "level": "A2"
+  },
+  {
+   "word": "smile",
+   "translation": "يبتسم",
+   "level": "A2"
+  },
+  {
+   "word": "laugh",
+   "translation": "يضحك",
+   "level": "A2"
+  },
+  {
+   "word": "worry",
+   "translation": "يقلق",
+   "level": "A2"
+  },
+  {
+   "word": "past",
+   "translation": "ماضٍ",
+   "level": "A2"
+  },
+  {
+   "word": "present",
+   "translation": "حاضر",
+   "level": "A2"
+  },
+  {
+   "word": "new",
+   "translation": "جديد",
+   "level": "A2"
+  },
+  {
+   "word": "old",
+   "translation": "قديم",
+   "level": "A2"
+  },
+  {
+   "word": "young",
+   "translation": "شاب / صغير",
+   "level": "A2"
+  },
+  {
+   "word": "modern",
+   "translation": "حديث",
+   "level": "A2"
+  },
+  {
+   "word": "difficult",
+   "translation": "صعب",
+   "level": "A2"
+  },
+  {
+   "word": "easy",
+   "translation": "سهل",
+   "level": "A2"
+  },
+  {
+   "word": "hard",
+   "translation": "صعب / شاق",
+   "level": "A2"
+  },
+  {
+   "word": "good",
+   "translation": "جيد",
+   "level": "A2"
+  },
+  {
+   "word": "bad",
+   "translation": "سيئ",
+   "level": "A2"
+  },
+  {
+   "word": "right",
+   "translation": "صحيح",
+   "level": "A2"
+  },
+  {
+   "word": "wrong",
+   "translation": "خاطئ",
+   "level": "A2"
+  },
+  {
+   "word": "great",
+   "translation": "عظيم",
+   "level": "A2"
+  },
+  {
+   "word": "big",
+   "translation": "كبير",
+   "level": "A2"
+  },
+  {
+   "word": "small",
+   "translation": "صغير",
+   "level": "A2"
+  },
+  {
+   "word": "little",
+   "translation": "قليل",
+   "level": "A2"
+  },
+  {
+   "word": "much",
+   "translation": "كثير",
+   "level": "A2"
+  },
+  {
+   "word": "many",
+   "translation": "كثير",
+   "level": "A2"
+  },
+  {
+   "word": "more",
+   "translation": "أكثر",
+   "level": "A2"
+  },
+  {
+   "word": "most",
+   "translation": "معظم",
+   "level": "A2"
+  },
+  {
+   "word": "less",
+   "translation": "أقل",
+   "level": "A2"
+  },
+  {
+   "word": "special",
+   "translation": "مميز",
+   "level": "A2"
+  },
+  {
+   "word": "different",
+   "translation": "مختلف",
+   "level": "A2"
+  },
+  {
+   "word": "same",
+   "translation": "نفسه",
+   "level": "A2"
+  },
+  {
+   "word": "enough",
+   "translation": "كافٍ",
+   "level": "A2"
+  },
+  {
+   "word": "very",
+   "translation": "جداً",
+   "level": "A2"
+  },
+  {
+   "word": "really",
+   "translation": "حقاً",
+   "level": "A2"
+  },
+  {
+   "word": "quite",
+   "translation": "إلى حد ما",
+   "level": "A2"
+  },
+  {
+   "word": "always",
+   "translation": "دائماً",
+   "level": "A2"
+  },
+  {
+   "word": "usually",
+   "translation": "عادة",
+   "level": "A2"
+  },
+  {
+   "word": "sometimes",
+   "translation": "أحياناً",
+   "level": "A2"
+  },
+  {
+   "word": "never",
+   "translation": "أبداً",
+   "level": "A2"
+  },
+  {
+   "word": "often",
+   "translation": "غالباً",
+   "level": "A2"
+  },
+  {
+   "word": "already",
+   "translation": "مسبقاً",
+   "level": "A2"
+  },
+  {
+   "word": "yet",
+   "translation": "بعد",
+   "level": "A2"
+  },
+  {
+   "word": "just",
+   "translation": "للتو",
+   "level": "A2"
+  },
+  {
+   "word": "recently",
+   "translation": "مؤخراً",
+   "level": "A2"
+  },
+  {
+   "word": "soon",
+   "translation": "قريباً",
+   "level": "A2"
+  },
+  {
+   "word": "quickly",
+   "translation": "بسرعة",
+   "level": "A2"
+  },
+  {
+   "word": "slowly",
+   "translation": "ببطء",
+   "level": "A2"
+  },
+  {
+   "word": "carefully",
+   "translation": "بعناية",
+   "level": "A2"
+  },
+  {
+   "word": "well",
+   "translation": "جيداً",
+   "level": "A2"
+  },
+  {
+   "word": "together",
+   "translation": "معاً",
+   "level": "A2"
+  },
+  {
+   "word": "here",
+   "translation": "هنا",
+   "level": "A2"
+  },
+  {
+   "word": "there",
+   "translation": "هناك",
+   "level": "A2"
+  },
+  {
+   "word": "outside",
+   "translation": "في الخارج",
+   "level": "A2"
+  },
+  {
+   "word": "inside",
+   "translation": "في الداخل",
+   "level": "A2"
+  },
+  {
+   "word": "before",
+   "translation": "قبل",
+   "level": "A2"
+  },
+  {
+   "word": "after",
+   "translation": "بعد",
+   "level": "A2"
+  },
+  {
+   "word": "during",
+   "translation": "أثناء",
+   "level": "A2"
+  },
+  {
+   "word": "until",
+   "translation": "حتى",
+   "level": "A2"
+  },
+  {
+   "word": "because",
+   "translation": "لأن",
+   "level": "A2"
+  },
+  {
+   "word": "although",
+   "translation": "بالرغم من",
+   "level": "A2"
+  },
+  {
+   "word": "however",
+   "translation": "ومع ذلك",
+   "level": "A2"
+  },
+  {
+   "word": "therefore",
+   "translation": "لذلك",
+   "level": "A2"
+  },
+  {
+   "word": "maybe",
+   "translation": "ربما",
+   "level": "A2"
+  },
+  {
+   "word": "perhaps",
+   "translation": "ربما",
+   "level": "A2"
+  },
+  {
+   "word": "sure",
+   "translation": "متأكد",
+   "level": "A2"
+  },
+  {
+   "word": "true",
+   "translation": "صحيح",
+   "level": "A2"
+  },
+  {
+   "word": "false",
+   "translation": "خطأ",
+   "level": "A2"
+  },
+  {
+   "word": "ready",
+   "translation": "جاهز",
+   "level": "A2"
+  },
+  {
+   "word": "tired",
+   "translation": "متعب",
+   "level": "A2"
+  },
+  {
+   "word": "cold",
+   "translation": "بارد",
+   "level": "A2"
+  },
+  {
+   "word": "hot",
+   "translation": "حار",
+   "level": "A2"
+  },
+  {
+   "word": "soft",
+   "translation": "ناعم",
+   "level": "A2"
+  },
+  {
+   "word": "red",
+   "translation": "أحمر",
+   "level": "A2"
+  },
+  {
+   "word": "free",
+   "translation": "حر / مجاني",
+   "level": "A2"
+  },
+  {
+   "word": "rich",
+   "translation": "غني",
+   "level": "A2"
+  },
+  {
+   "word": "poor",
+   "translation": "فقير",
+   "level": "A2"
+  },
+  {
+   "word": "popular",
+   "translation": "شائع",
+   "level": "A2"
+  },
+  {
+   "word": "famous",
+   "translation": "مشهور",
+   "level": "A2"
+  },
+  {
+   "word": "common",
+   "translation": "شائع",
+   "level": "A2"
+  },
+  {
+   "word": "safe",
+   "translation": "آمن",
+   "level": "A2"
+  },
+  {
+   "word": "healthy",
+   "translation": "صحي",
+   "level": "A2"
+  },
+  {
+   "word": "beautiful",
+   "translation": "جميل",
+   "level": "A2"
+  },
+  {
+   "word": "short",
+   "translation": "قصير",
+   "level": "A2"
+  },
+  {
+   "word": "long",
+   "translation": "طويل",
+   "level": "A2"
+  },
+  {
+   "word": "full",
+   "translation": "ممتلئ",
+   "level": "A2"
+  },
+  {
+   "word": "empty",
+   "translation": "فارغ",
+   "level": "A2"
+  },
+  {
+   "word": "part",
+   "translation": "جزء",
+   "level": "A2"
+  },
+  {
+   "word": "point",
+   "translation": "نقطة",
+   "level": "A2"
+  },
+  {
+   "word": "kind",
+   "translation": "نوع / لطيف",
+   "level": "A2"
+  },
+  {
+   "word": "way",
+   "translation": "طريقة / طريق",
+   "level": "A2"
+  },
+  {
+   "word": "place",
+   "translation": "مكان",
+   "level": "A2"
+  },
+  {
+   "word": "area",
+   "translation": "منطقة",
+   "level": "A2"
+  },
+  {
+   "word": "side",
+   "translation": "جانب",
+   "level": "A2"
+  },
+  {
+   "word": "thing",
+   "translation": "شيء",
+   "level": "A2"
+  },
+  {
+   "word": "person",
+   "translation": "شخص",
+   "level": "A2"
+  },
+  {
+   "word": "man",
+   "translation": "رجل",
+   "level": "A2"
+  },
+  {
+   "word": "woman",
+   "translation": "امرأة",
+   "level": "A2"
+  },
+  {
+   "word": "number",
+   "translation": "رقم",
+   "level": "A2"
+  },
+  {
+   "word": "name",
+   "translation": "اسم",
+   "level": "A2"
+  },
+  {
+   "word": "word",
+   "translation": "كلمة",
+   "level": "A2"
+  },
+  {
+   "word": "meaning",
+   "translation": "معنى",
+   "level": "A2"
+  },
+  {
+   "word": "language",
+   "translation": "لغة",
+   "level": "A2"
+  },
+  {
+   "word": "Arabic",
+   "translation": "اللغة العربية",
+   "level": "A2"
+  },
+  {
+   "word": "English",
+   "translation": "اللغة الإنجليزية",
+   "level": "A2"
+  },
+  {
+   "word": "food",
+   "translation": "طعام",
+   "level": "A2"
+  },
+  {
+   "word": "coffee",
+   "translation": "قهوة",
+   "level": "A2"
+  },
+  {
+   "word": "water",
+   "translation": "ماء",
+   "level": "A2"
+  },
+  {
+   "word": "air",
+   "translation": "هواء",
+   "level": "A2"
+  },
+  {
+   "word": "sun",
+   "translation": "شمس",
+   "level": "A2"
+  },
+  {
+   "word": "beach",
+   "translation": "شاطئ",
+   "level": "A2"
+  },
+  {
+   "word": "garden",
+   "translation": "حديقة",
+   "level": "A2"
+  },
+  {
+   "word": "hotel",
+   "translation": "فندق",
+   "level": "A2"
+  },
+  {
+   "word": "office",
+   "translation": "مكتب",
+   "level": "A2"
+  },
+  {
+   "word": "hospital",
+   "translation": "مستشفى",
+   "level": "A2"
+  },
+  {
+   "word": "road",
+   "translation": "طريق",
+   "level": "A2"
+  },
+  {
+   "word": "car",
+   "translation": "سيارة",
+   "level": "A2"
+  },
+  {
+   "word": "bike",
+   "translation": "دراجة",
+   "level": "A2"
+  },
+  {
+   "word": "computer",
+   "translation": "حاسوب",
+   "level": "A2"
+  },
+  {
+   "word": "phone",
+   "translation": "هاتف",
+   "level": "A2"
+  },
+  {
+   "word": "ticket",
+   "translation": "تذكرة",
+   "level": "A2"
+  },
+  {
+   "word": "holiday",
+   "translation": "عطلة",
+   "level": "A2"
+  },
+  {
+   "word": "film",
+   "translation": "فيلم",
+   "level": "A2"
+  },
+  {
+   "word": "music",
+   "translation": "موسيقى",
+   "level": "A2"
+  },
+  {
+   "word": "dance",
+   "translation": "رقص",
+   "level": "A2"
+  },
+  {
+   "word": "game",
+   "translation": "لعبة",
+   "level": "A2"
+  },
+  {
+   "word": "sport",
+   "translation": "رياضة",
+   "level": "A2"
+  },
+  {
+   "word": "research",
+   "translation": "بحث",
+   "level": "A2"
+  },
+  {
+   "word": "news",
+   "translation": "أخبار",
+   "level": "A2"
+  },
+  {
+   "word": "internet",
+   "translation": "الإنترنت",
+   "level": "A2"
+  },
+  {
+   "word": "technology",
+   "translation": "تكنولوجيا",
+   "level": "A2"
+  },
+  {
+   "word": "medical",
+   "translation": "طبي",
+   "level": "A2"
+  },
+  {
+   "word": "physical",
+   "translation": "جسدي",
+   "level": "A2"
+  },
+  {
+   "word": "social",
+   "translation": "اجتماعي",
+   "level": "A2"
+  },
+  {
+   "word": "natural",
+   "translation": "طبيعي",
+   "level": "A2"
+  },
+  {
+   "word": "negative",
+   "translation": "سلبي",
+   "level": "A2"
+  },
+  {
+   "word": "final",
+   "translation": "نهائي",
+   "level": "A2"
+  },
+  {
+   "word": "whole",
+   "translation": "كامل",
+   "level": "A2"
+  },
+  {
+   "word": "half",
+   "translation": "نصف",
+   "level": "A2"
+  },
+  {
+   "word": "first",
+   "translation": "الأول",
+   "level": "A2"
+  },
+  {
+   "word": "second",
+   "translation": "الثاني",
+   "level": "A2"
+  },
+  {
+   "word": "last",
+   "translation": "الأخير",
+   "level": "A2"
+  },
+  {
+   "word": "next",
+   "translation": "التالي",
+   "level": "A2"
+  },
+  {
+   "word": "another",
+   "translation": "آخر",
+   "level": "A2"
+  },
+  {
+   "word": "each",
+   "translation": "كل",
+   "level": "A2"
+  },
+  {
+   "word": "every",
+   "translation": "كل",
+   "level": "A2"
+  },
+  {
+   "word": "both",
+   "translation": "كلاهما",
+   "level": "A2"
+  },
+  {
+   "word": "all",
+   "translation": "جميع",
+   "level": "A2"
+  },
+  {
+   "word": "any",
+   "translation": "أي",
+   "level": "A2"
+  },
+  {
+   "word": "some",
+   "translation": "بعض",
+   "level": "A2"
+  },
+  {
+   "word": "own",
+   "translation": "خاص",
+   "level": "A2"
+  },
+  {
+   "word": "such",
+   "translation": "مثل هذا",
+   "level": "A2"
+  },
+  {
+   "word": "several",
+   "translation": "عدة",
+   "level": "A2"
+  },
+  {
+   "word": "few",
+   "translation": "قليل",
+   "level": "A2"
+  },
+  {
+   "word": "plenty",
+   "translation": "وفرة",
+   "level": "A2"
+  },
+  {
+   "word": "a / an",
+   "translation": "أداة نكرة",
+   "level": "A1"
+  },
+  {
+   "word": "the",
+   "translation": "أداة التعريف",
+   "level": "A1"
+  },
+  {
+   "word": "I",
+   "translation": "أنا",
+   "level": "A1"
+  },
+  {
+   "word": "you",
+   "translation": "أنت",
+   "level": "A1"
+  },
+  {
+   "word": "he",
+   "translation": "هو",
+   "level": "A1"
+  },
+  {
+   "word": "she",
+   "translation": "هي",
+   "level": "A1"
+  },
+  {
+   "word": "it",
+   "translation": "هو / هي لغير العاقل",
+   "level": "A1"
+  },
+  {
+   "word": "we",
+   "translation": "نحن",
+   "level": "A1"
+  },
+  {
+   "word": "they",
+   "translation": "هم",
+   "level": "A1"
+  },
+  {
+   "word": "my",
+   "translation": "لي / خاصتي",
+   "level": "A1"
+  },
+  {
+   "word": "your",
+   "translation": "لك",
+   "level": "A1"
+  },
+  {
+   "word": "his",
+   "translation": "له",
+   "level": "A1"
+  },
+  {
+   "word": "her",
+   "translation": "لها",
+   "level": "A1"
+  },
+  {
+   "word": "our",
+   "translation": "لنا",
+   "level": "A1"
+  },
+  {
+   "word": "their",
+   "translation": "لهم",
+   "level": "A1"
+  },
+  {
+   "word": "this",
+   "translation": "هذا",
+   "level": "A1"
+  },
+  {
+   "word": "that",
+   "translation": "ذلك",
+   "level": "A1"
+  },
+  {
+   "word": "these",
+   "translation": "هؤلاء",
+   "level": "A1"
+  },
+  {
+   "word": "those",
+   "translation": "أولئك",
+   "level": "A1"
+  },
+  {
+   "word": "who",
+   "translation": "من",
+   "level": "A1"
+  },
+  {
+   "word": "what",
+   "translation": "ماذا",
+   "level": "A1"
+  },
+  {
+   "word": "where",
+   "translation": "أين",
+   "level": "A1"
+  },
+  {
+   "word": "when",
+   "translation": "متى",
+   "level": "A1"
+  },
+  {
+   "word": "why",
+   "translation": "لماذا",
+   "level": "A1"
+  },
+  {
+   "word": "how",
+   "translation": "كيف",
+   "level": "A1"
+  },
+  {
+   "word": "which",
+   "translation": "أي",
+   "level": "A1"
+  },
+  {
+   "word": "and",
+   "translation": "و",
+   "level": "A1"
+  },
+  {
+   "word": "but",
+   "translation": "لكن",
+   "level": "A1"
+  },
+  {
+   "word": "or",
+   "translation": "أو",
+   "level": "A1"
+  },
+  {
+   "word": "so",
+   "translation": "لذلك",
+   "level": "A1"
+  },
+  {
+   "word": "if",
+   "translation": "إذا",
+   "level": "A1"
+  },
+  {
+   "word": "as",
+   "translation": "كما",
+   "level": "A1"
+  },
+  {
+   "word": "in",
+   "translation": "في",
+   "level": "A1"
+  },
+  {
+   "word": "on",
+   "translation": "على",
+   "level": "A1"
+  },
+  {
+   "word": "at",
+   "translation": "عند",
+   "level": "A1"
+  },
+  {
+   "word": "to",
+   "translation": "إلى",
+   "level": "A1"
+  },
+  {
+   "word": "from",
+   "translation": "من",
+   "level": "A1"
+  },
+  {
+   "word": "with",
+   "translation": "مع",
+   "level": "A1"
+  },
+  {
+   "word": "without",
+   "translation": "بدون",
+   "level": "A1"
+  },
+  {
+   "word": "for",
+   "translation": "من أجل",
+   "level": "A1"
+  },
+  {
+   "word": "about",
+   "translation": "حول",
+   "level": "A1"
+  },
+  {
+   "word": "of",
+   "translation": "من / لـ",
+   "level": "A1"
+  },
+  {
+   "word": "by",
+   "translation": "بواسطة / بجانب",
+   "level": "A1"
+  },
+  {
+   "word": "under",
+   "translation": "تحت",
+   "level": "A1"
+  },
+  {
+   "word": "over",
+   "translation": "فوق",
+   "level": "A1"
+  },
+  {
+   "word": "into",
+   "translation": "إلى داخل",
+   "level": "A1"
+  },
+  {
+   "word": "out",
+   "translation": "خارج",
+   "level": "A1"
+  },
+  {
+   "word": "up",
+   "translation": "أعلى",
+   "level": "A1"
+  },
+  {
+   "word": "down",
+   "translation": "أسفل",
+   "level": "A1"
+  },
+  {
+   "word": "be",
+   "translation": "يكون",
+   "level": "A1"
+  },
+  {
+   "word": "have",
+   "translation": "يملك",
+   "level": "A1"
+  },
+  {
+   "word": "do",
+   "translation": "يفعل",
+   "level": "A1"
+  },
+  {
+   "word": "see",
+   "translation": "يرى",
+   "level": "A1"
+  },
+  {
+   "word": "hear",
+   "translation": "يسمع",
+   "level": "A1"
+  },
+  {
+   "word": "can",
+   "translation": "يستطيع",
+   "level": "A1"
+  },
+  {
+   "word": "will",
+   "translation": "سوف",
+   "level": "A1"
+  },
+  {
+   "word": "should",
+   "translation": "ينبغي",
+   "level": "A1"
+  },
+  {
+   "word": "would",
+   "translation": "سوف / كان سيـ",
+   "level": "A1"
+  },
+  {
+   "word": "must",
+   "translation": "يجب",
+   "level": "A1"
+  },
+  {
+   "word": "may",
+   "translation": "قد",
+   "level": "A1"
+  },
+  {
+   "word": "nice",
+   "translation": "لطيف",
+   "level": "A1"
+  },
+  {
+   "word": "sad",
+   "translation": "حزين",
+   "level": "A1"
+  },
+  {
+   "word": "fast",
+   "translation": "سريع",
+   "level": "A1"
+  },
+  {
+   "word": "slow",
+   "translation": "بطيء",
+   "level": "A1"
+  },
+  {
+   "word": "now",
+   "translation": "الآن",
+   "level": "A1"
+  },
+  {
+   "word": "then",
+   "translation": "حينها",
+   "level": "A1"
+  },
+  {
+   "word": "today",
+   "translation": "اليوم",
+   "level": "A1"
+  },
+  {
+   "word": "tomorrow",
+   "translation": "غداً",
+   "level": "A1"
+  },
+  {
+   "word": "yesterday",
+   "translation": "أمس",
+   "level": "A1"
+  },
+  {
+   "word": "afternoon",
+   "translation": "بعد الظهر",
+   "level": "A1"
+  },
+  {
+   "word": "evening",
+   "translation": "مساء",
+   "level": "A1"
+  },
+  {
+   "word": "one",
+   "translation": "واحد",
+   "level": "A1"
+  },
+  {
+   "word": "two",
+   "translation": "اثنان",
+   "level": "A1"
+  },
+  {
+   "word": "three",
+   "translation": "ثلاثة",
+   "level": "A1"
+  },
+  {
+   "word": "four",
+   "translation": "أربعة",
+   "level": "A1"
+  },
+  {
+   "word": "five",
+   "translation": "خمسة",
+   "level": "A1"
+  },
+  {
+   "word": "six",
+   "translation": "ستة",
+   "level": "A1"
+  },
+  {
+   "word": "seven",
+   "translation": "سبعة",
+   "level": "A1"
+  },
+  {
+   "word": "eight",
+   "translation": "ثمانية",
+   "level": "A1"
+  },
+  {
+   "word": "nine",
+   "translation": "تسعة",
+   "level": "A1"
+  },
+  {
+   "word": "ten",
+   "translation": "عشرة",
+   "level": "A1"
+  },
+  {
+   "word": "boy",
+   "translation": "ولد",
+   "level": "A1"
+  },
+  {
+   "word": "girl",
+   "translation": "فتاة",
+   "level": "A1"
+  },
+  {
+   "word": "home",
+   "translation": "منزل",
+   "level": "A1"
+  },
+  {
+   "word": "house",
+   "translation": "بيت",
+   "level": "A1"
+  },
+  {
+   "word": "room",
+   "translation": "غرفة",
+   "level": "A1"
+  },
+  {
+   "word": "city",
+   "translation": "مدينة",
+   "level": "A1"
+  },
+  {
+   "word": "pen",
+   "translation": "قلم",
+   "level": "A1"
+  },
+  {
+   "word": "hand",
+   "translation": "يد",
+   "level": "A1"
+  },
+  {
+   "word": "eye",
+   "translation": "عين",
+   "level": "A1"
+  },
+  {
+   "word": "head",
+   "translation": "رأس",
+   "level": "A1"
+  },
+  {
+   "word": "face",
+   "translation": "وجه",
+   "level": "A1"
+  },
+  {
+   "word": "heart",
+   "translation": "قلب",
+   "level": "A1"
+  },
+  {
+   "word": "body",
+   "translation": "جسم",
+   "level": "A1"
+  },
+  {
+   "word": "plan",
+   "translation": "خطة",
+   "level": "A1"
+  },
+  {
+   "word": "walk",
+   "translation": "يمشي",
+   "level": "A1"
+  },
+  {
+   "word": "run",
+   "translation": "يركض",
+   "level": "A1"
+  },
+  {
+   "word": "eat",
+   "translation": "يأكل",
+   "level": "A1"
+  },
+  {
+   "word": "drink",
+   "translation": "يشرب",
+   "level": "A1"
+  },
+  {
+   "word": "sleep",
+   "translation": "ينام",
+   "level": "A1"
+  },
+  {
+   "word": "look",
+   "translation": "ينظر",
+   "level": "A1"
+  },
+  {
+   "word": "watch",
+   "translation": "يشاهد",
+   "level": "A1"
+  },
+  {
+   "word": "wait",
+   "translation": "ينتظر",
+   "level": "A1"
+  },
+  {
+   "word": "call",
+   "translation": "يتصل",
+   "level": "A1"
+  },
+  {
+   "word": "move",
+   "translation": "يتحرك",
+   "level": "A1"
+  },
+  {
+   "word": "happen",
+   "translation": "يحدث",
+   "level": "A1"
+  },
+  {
+   "word": "cook",
+   "translation": "يطبخ",
+   "level": "A1"
+  },
+  {
+   "word": "show",
+   "translation": "يعرض",
+   "level": "A1"
+  },
+  {
+   "word": "turn",
+   "translation": "يدور / يتحول",
+   "level": "A1"
+  },
+  {
+   "word": "keep",
+   "translation": "يحتفظ",
+   "level": "A1"
+  },
+  {
+   "word": "follow",
+   "translation": "يتبع",
+   "level": "A1"
+  },
+  {
+   "word": "carry",
+   "translation": "يحمل",
+   "level": "A1"
+  },
+  {
+   "word": "believe",
+   "translation": "يعتقد",
+   "level": "A1"
+  },
+  {
+   "word": "remember",
+   "translation": "يتذكر",
+   "level": "A1"
+  },
+  {
+   "word": "forget",
+   "translation": "ينسى",
+   "level": "A1"
+  },
+  {
+   "word": "understand",
+   "translation": "يفهم",
+   "level": "A1"
+  },
+  {
+   "word": "defrost",
+   "translation": "يزيل التجميد",
+   "level": "A1"
+  },
+  {
+   "word": "white",
+   "translation": "أبيض",
+   "level": "A1"
+  },
+  {
+   "word": "black",
+   "translation": "أسود",
+   "level": "A1"
+  },
+  {
+   "word": "blue",
+   "translation": "أزرق",
+   "level": "A1"
+  },
+  {
+   "word": "green",
+   "translation": "أخضر",
+   "level": "A1"
+  },
+  {
+   "word": "yellow",
+   "translation": "أصفر",
+   "level": "A1"
+  },
+  {
+   "word": "busy",
+   "translation": "مشغول",
+   "level": "A1"
+  },
+  {
+   "word": "again",
+   "translation": "مرة أخرى",
+   "level": "A1"
+  },
+  {
+   "word": "only",
+   "translation": "فقط",
+   "level": "A1"
+  },
+  {
+   "word": "also",
+   "translation": "أيضاً",
+   "level": "A1"
+  },
+  {
+   "word": "too",
+   "translation": "أيضاً / أكثر من اللازم",
+   "level": "A1"
+  },
+  {
+   "word": "opt for",
+   "translation": "يختار / ينتقي",
+   "level": "Phrasal verb"
+  },
+  {
+   "word": "get swayed by",
+   "translation": "يتأثر بـ",
+   "level": "Phrasal verb"
+  },
+  {
+   "word": "reach out to",
+   "translation": "يمد يد العون لـ",
+   "level": "Phrasal verb"
+  },
+  {
+   "word": "fit in with",
+   "translation": "ينسجم مع",
+   "level": "Phrasal verb"
+  },
+  {
+   "word": "get into",
+   "translation": "يبدأ الاهتمام بشيء / ينخرط في",
+   "level": "Phrasal verb"
+  },
+  {
+   "word": "follow through",
+   "translation": "يتابع حتى الإنجاز",
+   "level": "Phrasal verb"
+  },
+  {
+   "word": "run into",
+   "translation": "يصادف / يواجه",
+   "level": "Phrasal verb"
+  },
+  {
+   "word": "keep up with",
+   "translation": "يواكب / يساير",
+   "level": "Phrasal verb"
+  },
+  {
+   "word": "set off",
+   "translation": "ينطلق",
+   "level": "Phrasal verb"
+  },
+  {
+   "word": "get on",
+   "translation": "تسير أموره / يتقدم",
+   "level": "Phrasal verb"
+  },
+  {
+   "word": "take care of",
+   "translation": "يعتني بـ",
+   "level": "Phrasal verb"
+  },
+  {
+   "word": "pay attention to",
+   "translation": "ينتبه إلى",
+   "level": "Phrasal verb"
+  },
+  {
+   "word": "give in",
+   "translation": "يستسلم",
+   "level": "Phrasal verb"
+  },
+  {
+   "word": "look after",
+   "translation": "يعتني بـ",
+   "level": "Phrasal verb"
+  },
+  {
+   "word": "work out",
+   "translation": "ينجح في حل / يتمرن",
+   "level": "Phrasal verb"
+  },
+  {
+   "word": "find out",
+   "translation": "يكتشف",
+   "level": "Phrasal verb"
+  },
+  {
+   "word": "go through",
+   "translation": "يمر بتجربة",
+   "level": "Phrasal verb"
+  },
+  {
+   "word": "carry on",
+   "translation": "يستمر",
+   "level": "Phrasal verb"
+  },
+  {
+   "word": "get together",
+   "translation": "يجتمع",
+   "level": "Phrasal verb"
+  },
+  {
+   "word": "think about",
+   "translation": "يفكر في",
+   "level": "Phrasal verb"
+  },
+  {
+   "word": "talk about",
+   "translation": "يتحدث عن",
+   "level": "Phrasal verb"
+  },
+  {
+   "word": "write down",
+   "translation": "يدوّن",
+   "level": "Phrasal verb"
+  },
+  {
+   "word": "get ready for",
+   "translation": "يستعد لـ",
+   "level": "Phrasal verb"
+  },
+  {
+   "word": "give up on",
+   "translation": "يتخلى عن / يفقد الأمل في",
+   "level": "Phrasal verb"
+  },
+  {
+   "word": "look forward to",
+   "translation": "يتطلع إلى",
+   "level": "Phrasal verb"
+  },
+  {
+   "word": "deal with",
+   "translation": "يتعامل مع",
+   "level": "Phrasal verb"
+  },
+  {
+   "word": "end up",
+   "translation": "ينتهي به الأمر إلى",
+   "level": "Phrasal verb"
+  },
+  {
+   "word": "come from",
+   "translation": "يأتي من",
+   "level": "Phrasal verb"
+  },
+  {
+   "word": "go on",
+   "translation": "يستمر / يحدث",
+   "level": "Phrasal verb"
+  },
+  {
+   "word": "dream job",
+   "translation": "وظيفة الأحلام",
+   "level": "Term"
+  },
+  {
+   "word": "future job",
+   "translation": "الوظيفة المستقبلية",
+   "level": "Term"
+  },
+  {
+   "word": "career development",
+   "translation": "التطور المهني",
+   "level": "Term"
+  },
+  {
+   "word": "career selection",
+   "translation": "اختيار المسار المهني",
+   "level": "Term"
+  },
+  {
+   "word": "career choice",
+   "translation": "الاختيار المهني",
+   "level": "Term"
+  },
+  {
+   "word": "career path",
+   "translation": "المسار المهني",
+   "level": "Term"
+  },
+  {
+   "word": "career guidance",
+   "translation": "التوجيه المهني",
+   "level": "Term"
+  },
+  {
+   "word": "career development process",
+   "translation": "عملية التطور المهني",
+   "level": "Term"
+  },
+  {
+   "word": "job requirements",
+   "translation": "متطلبات الوظيفة",
+   "level": "Term"
+  },
+  {
+   "word": "job interview",
+   "translation": "مقابلة عمل",
+   "level": "Term"
+  },
+  {
+   "word": "working hours",
+   "translation": "ساعات العمل",
+   "level": "Term"
+  },
+  {
+   "word": "regular hours",
+   "translation": "ساعات عمل منتظمة",
+   "level": "Term"
+  },
+  {
+   "word": "full-time job",
+   "translation": "وظيفة بدوام كامل",
+   "level": "Term"
+  },
+  {
+   "word": "part-time job",
+   "translation": "وظيفة بدوام جزئي",
+   "level": "Term"
+  },
+  {
+   "word": "job status",
+   "translation": "المكانة الوظيفية",
+   "level": "Term"
+  },
+  {
+   "word": "job responsibility",
+   "translation": "المسؤولية الوظيفية",
+   "level": "Term"
+  },
+  {
+   "word": "job satisfaction",
+   "translation": "الرضا الوظيفي",
+   "level": "Term"
+  },
+  {
+   "word": "job opportunity",
+   "translation": "فرصة عمل",
+   "level": "Term"
+  },
+  {
+   "word": "work experience",
+   "translation": "خبرة عملية",
+   "level": "Term"
+  },
+  {
+   "word": "work environment",
+   "translation": "بيئة العمل",
+   "level": "Term"
+  },
+  {
+   "word": "professional career",
+   "translation": "المسيرة المهنية",
+   "level": "Term"
+  },
+  {
+   "word": "utility workers",
+   "translation": "عمال الخدمات",
+   "level": "Term"
+  },
+  {
+   "word": "garbage collectors",
+   "translation": "عمال جمع النفايات",
+   "level": "Term"
+  },
+  {
+   "word": "university graduate",
+   "translation": "خريج جامعي",
+   "level": "Term"
+  },
+  {
+   "word": "life choices",
+   "translation": "اختيارات الحياة",
+   "level": "Term"
+  },
+  {
+   "word": "life lessons",
+   "translation": "دروس الحياة",
+   "level": "Term"
+  },
+  {
+   "word": "life experience",
+   "translation": "تجربة حياتية",
+   "level": "Term"
+  },
+  {
+   "word": "personal experience",
+   "translation": "تجربة شخصية",
+   "level": "Term"
+  },
+  {
+   "word": "core values",
+   "translation": "القيم الأساسية",
+   "level": "Term"
+  },
+  {
+   "word": "human relationships",
+   "translation": "العلاقات الإنسانية",
+   "level": "Term"
+  },
+  {
+   "word": "positive thinking",
+   "translation": "التفكير الإيجابي",
+   "level": "Term"
+  },
+  {
+   "word": "negative impact",
+   "translation": "تأثير سلبي",
+   "level": "Term"
+  },
+  {
+   "word": "personal beliefs",
+   "translation": "المعتقدات الشخصية",
+   "level": "Term"
+  },
+  {
+   "word": "sense of responsibility",
+   "translation": "الإحساس بالمسؤولية",
+   "level": "Term"
+  },
+  {
+   "word": "self-confidence",
+   "translation": "الثقة بالنفس",
+   "level": "Term"
+  },
+  {
+   "word": "fresh air",
+   "translation": "الهواء النقي",
+   "level": "Term"
+  },
+  {
+   "word": "golden rule",
+   "translation": "القاعدة الذهبية",
+   "level": "Term"
+  },
+  {
+   "word": "memorable trace",
+   "translation": "أثر لا يُنسى",
+   "level": "Term"
+  },
+  {
+   "word": "painful lessons",
+   "translation": "دروس مؤلمة",
+   "level": "Term"
+  },
+  {
+   "word": "life journey",
+   "translation": "رحلة الحياة",
+   "level": "Term"
+  },
+  {
+   "word": "healthy diet",
+   "translation": "نظام غذائي صحي",
+   "level": "Term"
+  },
+  {
+   "word": "relaxation techniques",
+   "translation": "تقنيات الاسترخاء",
+   "level": "Term"
+  },
+  {
+   "word": "make a decision",
+   "translation": "يتخذ قراراً",
+   "level": "Term"
+  },
+  {
+   "word": "make the right decision",
+   "translation": "يتخذ القرار الصحيح",
+   "level": "Term"
+  },
+  {
+   "word": "make a choice",
+   "translation": "يقوم باختيار",
+   "level": "Term"
+  },
+  {
+   "word": "achieve success",
+   "translation": "يحقق النجاح",
+   "level": "Term"
+  },
+  {
+   "word": "make dreams a reality",
+   "translation": "يحقق الأحلام",
+   "level": "Term"
+  },
+  {
+   "word": "gain confidence",
+   "translation": "يكتسب الثقة",
+   "level": "Term"
+  },
+  {
+   "word": "build confidence",
+   "translation": "يبني الثقة",
+   "level": "Term"
+  },
+  {
+   "word": "provide support",
+   "translation": "يقدم الدعم",
+   "level": "Term"
+  },
+  {
+   "word": "gather information",
+   "translation": "يجمع المعلومات",
+   "level": "Term"
+  },
+  {
+   "word": "take responsibility",
+   "translation": "يتحمل المسؤولية",
+   "level": "Term"
+  },
+  {
+   "word": "waste time",
+   "translation": "يضيع الوقت",
+   "level": "Term"
+  },
+  {
+   "word": "pay attention",
+   "translation": "ينتبه",
+   "level": "Term"
+  },
+  {
+   "word": "earn money",
+   "translation": "يكسب المال",
+   "level": "Term"
+  },
+  {
+   "word": "spend time",
+   "translation": "يقضي الوقت",
+   "level": "Term"
+  },
+  {
+   "word": "have an impact on",
+   "translation": "يكون له تأثير على",
+   "level": "Term"
+  },
+  {
+   "word": "play a vital role",
+   "translation": "يؤدي دوراً أساسياً",
+   "level": "Term"
+  },
+  {
+   "word": "be interested in",
+   "translation": "يكون مهتماً بـ",
+   "level": "Term"
+  },
+  {
+   "word": "be suitable for",
+   "translation": "يكون مناسباً لـ",
+   "level": "Term"
+  },
+  {
+   "word": "be confident about",
+   "translation": "يكون واثقاً بشأن",
+   "level": "Term"
+  },
+  {
+   "word": "be influenced by",
+   "translation": "يتأثر بـ",
+   "level": "Term"
+  },
+  {
+   "word": "be responsible for",
+   "translation": "يكون مسؤولاً عن",
+   "level": "Term"
+  },
+  {
+   "word": "be good at",
+   "translation": "يكون جيداً في",
+   "level": "Term"
+  },
+  {
+   "word": "be afraid of",
+   "translation": "يخاف من",
+   "level": "Term"
+  },
+  {
+   "word": "be proud of",
+   "translation": "يفخر بـ",
+   "level": "Term"
+  },
+  {
+   "word": "be aware of",
+   "translation": "يكون مدركاً لـ",
+   "level": "Term"
+  },
+  {
+   "word": "make mistakes",
+   "translation": "يرتكب أخطاء",
+   "level": "Term"
+  },
+  {
+   "word": "learn from mistakes",
+   "translation": "يتعلم من الأخطاء",
+   "level": "Term"
+  },
+  {
+   "word": "correct one's mistakes",
+   "translation": "يصحح أخطاءه",
+   "level": "Term"
+  },
+  {
+   "word": "give advice",
+   "translation": "يقدم نصيحة",
+   "level": "Term"
+  },
+  {
+   "word": "accept advice",
+   "translation": "يقبل النصيحة",
+   "level": "Term"
+  },
+  {
+   "word": "quit smoking",
+   "translation": "يقلع عن التدخين",
+   "level": "Term"
+  },
+  {
+   "word": "take an exam",
+   "translation": "يتقدم إلى امتحان",
+   "level": "Term"
+  },
+  {
+   "word": "pass an exam",
+   "translation": "ينجح في امتحان",
+   "level": "Term"
+  },
+  {
+   "word": "fail an exam",
+   "translation": "يرسب في امتحان",
+   "level": "Term"
+  },
+  {
+   "word": "prepare for an exam",
+   "translation": "يستعد للامتحان",
+   "level": "Term"
+  },
+  {
+   "word": "change one's life",
+   "translation": "يغير حياة الشخص",
+   "level": "Term"
+  },
+  {
+   "word": "leave a trace",
+   "translation": "يترك أثراً",
+   "level": "Term"
+  },
+  {
+   "word": "keep trying",
+   "translation": "يواصل المحاولة",
+   "level": "Term"
+  },
+  {
+   "word": "make progress",
+   "translation": "يحرز تقدماً",
+   "level": "Term"
+  },
+  {
+   "word": "have a good time",
+   "translation": "يقضي وقتاً ممتعاً",
+   "level": "Term"
+  },
+  {
+   "word": "set a goal",
+   "translation": "يضع هدفاً",
+   "level": "Term"
+  },
+  {
+   "word": "achieve a goal",
+   "translation": "يحقق هدفاً",
+   "level": "Term"
+  },
+  {
+   "word": "make an effort",
+   "translation": "يبذل جهداً",
+   "level": "Term"
+  },
+  {
+   "word": "spend one's life",
+   "translation": "يقضي حياته",
+   "level": "Term"
+  },
+  {
+   "word": "match one's aspirations",
+   "translation": "يتناسب مع طموحات الشخص",
+   "level": "Term"
+  },
+  {
+   "word": "have a satisfying life",
+   "translation": "يعيش حياة مرضية",
+   "level": "Term"
+  },
+  {
+   "word": "take care of one's health",
+   "translation": "يعتني بصحته",
+   "level": "Term"
+  },
+  {
+   "word": "live on expectations",
+   "translation": "يعيش على التوقعات",
+   "level": "Term"
+  }
+ ],
+ "tables": []
+}
