@@ -1,0 +1,1580 @@
+{
+ "vocabulary": [
+  {
+   "word": "perseverance",
+   "translation": "المثابرة / المواظبة",
+   "level": "C2"
+  },
+  {
+   "word": "perspiration",
+   "translation": "التعرّق / بذل الجهد الشاق",
+   "level": "C2"
+  },
+  {
+   "word": "inevitably",
+   "translation": "حتماً / بصورة لا مفر منها",
+   "level": "C2"
+  },
+  {
+   "word": "mind-boggling",
+   "translation": "مذهل للغاية / يصعب تصديقه",
+   "level": "C2"
+  },
+  {
+   "word": "destructive",
+   "translation": "مدمّر / هدّام",
+   "level": "C2"
+  },
+  {
+   "word": "commercially",
+   "translation": "تجارياً",
+   "level": "C2"
+  },
+  {
+   "word": "viable",
+   "translation": "قابل للتطبيق / مجدٍ",
+   "level": "C2"
+  },
+  {
+   "word": "action-oriented",
+   "translation": "عملي التوجه / يركز على العمل",
+   "level": "C2"
+  },
+  {
+   "word": "heartache",
+   "translation": "ألم نفسي / حسرة",
+   "level": "C2"
+  },
+  {
+   "word": "enthusiasm",
+   "translation": "الحماس",
+   "level": "C2"
+  },
+  {
+   "word": "eliminate",
+   "translation": "يستبعد / يقضي على",
+   "level": "C2"
+  },
+  {
+   "word": "amass",
+   "translation": "يجمع / يراكم ثروة",
+   "level": "C2"
+  },
+  {
+   "word": "bankrupt",
+   "translation": "مفلس",
+   "level": "C2"
+  },
+  {
+   "word": "patent",
+   "translation": "براءة اختراع",
+   "level": "C2"
+  },
+  {
+   "word": "stepping-stone",
+   "translation": "خطوة نحو النجاح",
+   "level": "C2"
+  },
+  {
+   "word": "sacrifice",
+   "translation": "تضحية / يضحي",
+   "level": "C1"
+  },
+  {
+   "word": "capability",
+   "translation": "قدرة / قابلية",
+   "level": "C1"
+  },
+  {
+   "word": "execute",
+   "translation": "ينفّذ",
+   "level": "C1"
+  },
+  {
+   "word": "crucial",
+   "translation": "حاسم / بالغ الأهمية",
+   "level": "C1"
+  },
+  {
+   "word": "ingredient",
+   "translation": "مكوّن / عنصر أساسي",
+   "level": "C1"
+  },
+  {
+   "word": "obtain",
+   "translation": "يحصل على",
+   "level": "C1"
+  },
+  {
+   "word": "trigger",
+   "translation": "يحرّك / يطلق",
+   "level": "C1"
+  },
+  {
+   "word": "repetition",
+   "translation": "التكرار",
+   "level": "C1"
+  },
+  {
+   "word": "commitment",
+   "translation": "الالتزام",
+   "level": "C1"
+  },
+  {
+   "word": "committed",
+   "translation": "ملتزم",
+   "level": "C1"
+  },
+  {
+   "word": "inspiration",
+   "translation": "إلهام",
+   "level": "C1"
+  },
+  {
+   "word": "inspirational",
+   "translation": "ملهم",
+   "level": "C1"
+  },
+  {
+   "word": "perspire",
+   "translation": "يتعرّق",
+   "level": "C1"
+  },
+  {
+   "word": "consequence",
+   "translation": "نتيجة / عاقبة",
+   "level": "C1"
+  },
+  {
+   "word": "inventor",
+   "translation": "مخترع",
+   "level": "C1"
+  },
+  {
+   "word": "invention",
+   "translation": "اختراع",
+   "level": "C1"
+  },
+  {
+   "word": "commercially viable",
+   "translation": "قابل للتسويق تجارياً",
+   "level": "C1"
+  },
+  {
+   "word": "dedication",
+   "translation": "التفاني / الإخلاص",
+   "level": "C1"
+  },
+  {
+   "word": "consistency",
+   "translation": "الاستمرارية / الثبات",
+   "level": "C1"
+  },
+  {
+   "word": "influential",
+   "translation": "مؤثر",
+   "level": "C1"
+  },
+  {
+   "word": "admire",
+   "translation": "يعجب بـ",
+   "level": "C1"
+  },
+  {
+   "word": "trait",
+   "translation": "سمة / صفة",
+   "level": "C1"
+  },
+  {
+   "word": "obstacle",
+   "translation": "عقبة",
+   "level": "C1"
+  },
+  {
+   "word": "overcome",
+   "translation": "يتغلب على",
+   "level": "C1"
+  },
+  {
+   "word": "potential",
+   "translation": "إمكانات / قدرات كامنة",
+   "level": "C1"
+  },
+  {
+   "word": "eventually",
+   "translation": "في نهاية المطاف",
+   "level": "C1"
+  },
+  {
+   "word": "attempt",
+   "translation": "محاولة / يحاول",
+   "level": "C1"
+  },
+  {
+   "word": "ambitious",
+   "translation": "طموح",
+   "level": "C1"
+  },
+  {
+   "word": "abandon",
+   "translation": "يتخلى عن",
+   "level": "C1"
+  },
+  {
+   "word": "persistence",
+   "translation": "الإصرار",
+   "level": "C1"
+  },
+  {
+   "word": "realistic",
+   "translation": "واقعي",
+   "level": "C1"
+  },
+  {
+   "word": "opportunity",
+   "translation": "فرصة",
+   "level": "B2"
+  },
+  {
+   "word": "definition",
+   "translation": "تعريف",
+   "level": "B2"
+  },
+  {
+   "word": "define",
+   "translation": "يعرّف",
+   "level": "B2"
+  },
+  {
+   "word": "measure",
+   "translation": "مقياس",
+   "level": "B2"
+  },
+  {
+   "word": "wealth",
+   "translation": "ثروة",
+   "level": "B2"
+  },
+  {
+   "word": "essential",
+   "translation": "أساسي / ضروري",
+   "level": "B2"
+  },
+  {
+   "word": "achievable",
+   "translation": "قابل للتحقيق",
+   "level": "B2"
+  },
+  {
+   "word": "stretch",
+   "translation": "يوسّع / يمدّ",
+   "level": "B2"
+  },
+  {
+   "word": "remind",
+   "translation": "يذكّر",
+   "level": "B2"
+  },
+  {
+   "word": "task",
+   "translation": "مهمة",
+   "level": "B2"
+  },
+  {
+   "word": "timing",
+   "translation": "التوقيت",
+   "level": "B2"
+  },
+  {
+   "word": "method",
+   "translation": "طريقة / أسلوب",
+   "level": "B2"
+  },
+  {
+   "word": "talent",
+   "translation": "موهبة",
+   "level": "B2"
+  },
+  {
+   "word": "gift",
+   "translation": "موهبة / هبة",
+   "level": "B2"
+  },
+  {
+   "word": "direction",
+   "translation": "اتجاه",
+   "level": "B2"
+  },
+  {
+   "word": "highly",
+   "translation": "بدرجة كبيرة",
+   "level": "B2"
+  },
+  {
+   "word": "significant",
+   "translation": "مهم / ذو أهمية",
+   "level": "B2"
+  },
+  {
+   "word": "disappear",
+   "translation": "يختفي",
+   "level": "B2"
+  },
+  {
+   "word": "throughout",
+   "translation": "طوال / في جميع أنحاء",
+   "level": "B2"
+  },
+  {
+   "word": "history",
+   "translation": "التاريخ",
+   "level": "B2"
+  },
+  {
+   "word": "reporter",
+   "translation": "مراسل / صحفي",
+   "level": "B2"
+  },
+  {
+   "word": "merely",
+   "translation": "مجرد / فقط",
+   "level": "B2"
+  },
+  {
+   "word": "state",
+   "translation": "يصرّح",
+   "level": "B2"
+  },
+  {
+   "word": "prove",
+   "translation": "يثبت",
+   "level": "B2"
+  },
+  {
+   "word": "thinker",
+   "translation": "مفكر",
+   "level": "B2"
+  },
+  {
+   "word": "entrance",
+   "translation": "دخول",
+   "level": "B2"
+  },
+  {
+   "word": "graduation",
+   "translation": "تخرّج",
+   "level": "B2"
+  },
+  {
+   "word": "insurance",
+   "translation": "تأمين",
+   "level": "B2"
+  },
+  {
+   "word": "salesman",
+   "translation": "بائع",
+   "level": "B2"
+  },
+  {
+   "word": "net worth",
+   "translation": "صافي الثروة",
+   "level": "B2"
+  },
+  {
+   "word": "software",
+   "translation": "برمجيات",
+   "level": "B2"
+  },
+  {
+   "word": "operating system",
+   "translation": "نظام تشغيل",
+   "level": "B2"
+  },
+  {
+   "word": "wildly",
+   "translation": "بشكل كبير / بصورة واسعة",
+   "level": "B2"
+  },
+  {
+   "word": "title",
+   "translation": "عنوان / إصدار",
+   "level": "B2"
+  },
+  {
+   "word": "analyze",
+   "translation": "يحلل",
+   "level": "B2"
+  },
+  {
+   "word": "raw",
+   "translation": "خام",
+   "level": "B2"
+  },
+  {
+   "word": "traffic",
+   "translation": "حركة المرور",
+   "level": "B2"
+  },
+  {
+   "word": "log",
+   "translation": "سجل",
+   "level": "B2"
+  },
+  {
+   "word": "bankruptcy",
+   "translation": "إفلاس",
+   "level": "B2"
+  },
+  {
+   "word": "genius",
+   "translation": "عبقري",
+   "level": "B2"
+  },
+  {
+   "word": "creative",
+   "translation": "مبدع",
+   "level": "B2"
+  },
+  {
+   "word": "create",
+   "translation": "يبتكر / ينشئ",
+   "level": "B2"
+  },
+  {
+   "word": "namesake",
+   "translation": "شخص أو شيء يحمل الاسم نفسه",
+   "level": "B2"
+  },
+  {
+   "word": "fame",
+   "translation": "شهرة",
+   "level": "B2"
+  },
+  {
+   "word": "limitation",
+   "translation": "محدودية / قيد",
+   "level": "B2"
+  },
+  {
+   "word": "imitation",
+   "translation": "تقليد",
+   "level": "B2"
+  },
+  {
+   "word": "fury",
+   "translation": "غضب شديد",
+   "level": "B2"
+  },
+  {
+   "word": "folly",
+   "translation": "حماقة",
+   "level": "B2"
+  },
+  {
+   "word": "enthusiast",
+   "translation": "متحمس / هاوٍ",
+   "level": "B2"
+  },
+  {
+   "word": "adventurous",
+   "translation": "محب للمغامرة",
+   "level": "B2"
+  },
+  {
+   "word": "specific",
+   "translation": "محدد",
+   "level": "B2"
+  },
+  {
+   "word": "identify",
+   "translation": "يحدد / يتعرف على",
+   "level": "B2"
+  },
+  {
+   "word": "relate",
+   "translation": "يربط / يتصل",
+   "level": "B2"
+  },
+  {
+   "word": "version",
+   "translation": "نسخة",
+   "level": "B2"
+  },
+  {
+   "word": "connect",
+   "translation": "يربط",
+   "level": "B2"
+  },
+  {
+   "word": "successfully",
+   "translation": "بنجاح",
+   "level": "B2"
+  },
+  {
+   "word": "achievement",
+   "translation": "إنجاز",
+   "level": "B2"
+  },
+  {
+   "word": "successful",
+   "translation": "ناجح",
+   "level": "B1"
+  },
+  {
+   "word": "unsuccessful",
+   "translation": "غير ناجح",
+   "level": "B1"
+  },
+  {
+   "word": "goal",
+   "translation": "هدف",
+   "level": "B1"
+  },
+  {
+   "word": "target",
+   "translation": "هدف / غاية",
+   "level": "B1"
+  },
+  {
+   "word": "secret",
+   "translation": "سر",
+   "level": "B1"
+  },
+  {
+   "word": "hard work",
+   "translation": "العمل الشاق",
+   "level": "B1"
+  },
+  {
+   "word": "set",
+   "translation": "يضع / يحدد",
+   "level": "B1"
+  },
+  {
+   "word": "smart",
+   "translation": "ذكي",
+   "level": "B1"
+  },
+  {
+   "word": "step",
+   "translation": "خطوة",
+   "level": "B1"
+  },
+  {
+   "word": "smaller",
+   "translation": "أصغر",
+   "level": "B1"
+  },
+  {
+   "word": "chance",
+   "translation": "فرصة",
+   "level": "B1"
+  },
+  {
+   "word": "discover",
+   "translation": "يكتشف",
+   "level": "B1"
+  },
+  {
+   "word": "grow",
+   "translation": "ينمو",
+   "level": "B1"
+  },
+  {
+   "word": "inspired",
+   "translation": "ملهم",
+   "level": "B1"
+  },
+  {
+   "word": "rather",
+   "translation": "بالأحرى / بدلاً من ذلك",
+   "level": "B1"
+  },
+  {
+   "word": "moment",
+   "translation": "لحظة",
+   "level": "B1"
+  },
+  {
+   "word": "upside",
+   "translation": "الجانب الإيجابي",
+   "level": "B1"
+  },
+  {
+   "word": "top",
+   "translation": "القمة",
+   "level": "B1"
+  },
+  {
+   "word": "hold",
+   "translation": "يمتلك",
+   "level": "B1"
+  },
+  {
+   "word": "electric",
+   "translation": "كهربائي",
+   "level": "B1"
+  },
+  {
+   "word": "lightbulb",
+   "translation": "مصباح كهربائي",
+   "level": "B1"
+  },
+  {
+   "word": "once",
+   "translation": "ذات مرة",
+   "level": "B1"
+  },
+  {
+   "word": "college",
+   "translation": "كلية",
+   "level": "B1"
+  },
+  {
+   "word": "quit",
+   "translation": "يترك / يستقيل",
+   "level": "B1"
+  },
+  {
+   "word": "system",
+   "translation": "نظام",
+   "level": "B1"
+  },
+  {
+   "word": "amount",
+   "translation": "كمية",
+   "level": "B1"
+  },
+  {
+   "word": "role model",
+   "translation": "قدوة",
+   "level": "B1"
+  },
+  {
+   "word": "characteristic",
+   "translation": "صفة مميزة",
+   "level": "B1"
+  },
+  {
+   "word": "coach",
+   "translation": "مدرب",
+   "level": "B1"
+  },
+  {
+   "word": "repeat",
+   "translation": "يكرر",
+   "level": "B1"
+  },
+  {
+   "word": "rise",
+   "translation": "ينهض",
+   "level": "B1"
+  },
+  {
+   "word": "fall",
+   "translation": "يسقط",
+   "level": "B1"
+  },
+  {
+   "word": "tough",
+   "translation": "صعب",
+   "level": "B1"
+  },
+  {
+   "word": "neighbour",
+   "translation": "جار",
+   "level": "B1"
+  },
+  {
+   "word": "community",
+   "translation": "مجتمع",
+   "level": "B1"
+  },
+  {
+   "word": "public",
+   "translation": "عام",
+   "level": "B1"
+  },
+  {
+   "word": "service",
+   "translation": "خدمة",
+   "level": "B1"
+  },
+  {
+   "word": "project",
+   "translation": "مشروع",
+   "level": "B1"
+  },
+  {
+   "word": "homeless",
+   "translation": "بلا مأوى",
+   "level": "B1"
+  },
+  {
+   "word": "apply",
+   "translation": "يطبق",
+   "level": "B1"
+  },
+  {
+   "word": "skill",
+   "translation": "مهارة",
+   "level": "B1"
+  },
+  {
+   "word": "treatment",
+   "translation": "معاملة",
+   "level": "B1"
+  },
+  {
+   "word": "patience",
+   "translation": "صبر",
+   "level": "B1"
+  },
+  {
+   "word": "encourage",
+   "translation": "يشجع",
+   "level": "B1"
+  },
+  {
+   "word": "reader",
+   "translation": "قارئ",
+   "level": "B1"
+  },
+  {
+   "word": "programme",
+   "translation": "برنامج",
+   "level": "B1"
+  },
+  {
+   "word": "activity",
+   "translation": "نشاط",
+   "level": "B1"
+  },
+  {
+   "word": "fear",
+   "translation": "خوف",
+   "level": "B1"
+  },
+  {
+   "word": "limit",
+   "translation": "يحدّ",
+   "level": "B1"
+  },
+  {
+   "word": "success story",
+   "translation": "قصة نجاح",
+   "level": "B1"
+  },
+  {
+   "word": "high",
+   "translation": "مرتفع",
+   "level": "A2"
+  },
+  {
+   "word": "afraid",
+   "translation": "خائف",
+   "level": "A2"
+  },
+  {
+   "word": "light",
+   "translation": "ضوء",
+   "level": "A2"
+  },
+  {
+   "word": "match",
+   "translation": "مباراة",
+   "level": "A2"
+  },
+  {
+   "word": "team",
+   "translation": "فريق",
+   "level": "A2"
+  },
+  {
+   "word": "season",
+   "translation": "موسم",
+   "level": "A2"
+  },
+  {
+   "word": "party",
+   "translation": "حفلة",
+   "level": "A2"
+  },
+  {
+   "word": "leg",
+   "translation": "ساق",
+   "level": "A2"
+  },
+  {
+   "word": "promotion",
+   "translation": "ترقية",
+   "level": "A2"
+  },
+  {
+   "word": "accident",
+   "translation": "حادث",
+   "level": "A2"
+  },
+  {
+   "word": "discuss",
+   "translation": "يناقش",
+   "level": "A2"
+  },
+  {
+   "word": "opinion",
+   "translation": "رأي",
+   "level": "A2"
+  },
+  {
+   "word": "quote",
+   "translation": "اقتباس",
+   "level": "A2"
+  },
+  {
+   "word": "writer",
+   "translation": "كاتب",
+   "level": "A2"
+  },
+  {
+   "word": "story",
+   "translation": "قصة",
+   "level": "A2"
+  },
+  {
+   "word": "example",
+   "translation": "مثال",
+   "level": "A2"
+  },
+  {
+   "word": "essay",
+   "translation": "مقال",
+   "level": "A2"
+  },
+  {
+   "word": "sentence",
+   "translation": "جملة",
+   "level": "A2"
+  },
+  {
+   "word": "verb",
+   "translation": "فعل",
+   "level": "A2"
+  },
+  {
+   "word": "sound",
+   "translation": "صوت",
+   "level": "A2"
+  },
+  {
+   "word": "pronunciation",
+   "translation": "لفظ",
+   "level": "A2"
+  },
+  {
+   "word": "column",
+   "translation": "عمود",
+   "level": "A2"
+  },
+  {
+   "word": "box",
+   "translation": "صندوق",
+   "level": "A2"
+  },
+  {
+   "word": "form",
+   "translation": "صيغة",
+   "level": "A2"
+  },
+  {
+   "word": "simple",
+   "translation": "بسيط",
+   "level": "A2"
+  },
+  {
+   "word": "continuous",
+   "translation": "مستمر",
+   "level": "A2"
+  },
+  {
+   "word": "perfect",
+   "translation": "تام",
+   "level": "A2"
+  },
+  {
+   "word": "list",
+   "translation": "قائمة",
+   "level": "A2"
+  },
+  {
+   "word": "line",
+   "translation": "سطر",
+   "level": "A2"
+  },
+  {
+   "word": "table",
+   "translation": "جدول",
+   "level": "A2"
+  },
+  {
+   "word": "phrase",
+   "translation": "عبارة",
+   "level": "A2"
+  },
+  {
+   "word": "expression",
+   "translation": "تعبير",
+   "level": "A2"
+  },
+  {
+   "word": "appropriate",
+   "translation": "ملائم",
+   "level": "A2"
+  },
+  {
+   "word": "formal",
+   "translation": "رسمي",
+   "level": "A2"
+  },
+  {
+   "word": "informal",
+   "translation": "غير رسمي",
+   "level": "A2"
+  },
+  {
+   "word": "proud",
+   "translation": "فخور",
+   "level": "A2"
+  },
+  {
+   "word": "sorry",
+   "translation": "آسف",
+   "level": "A2"
+  },
+  {
+   "word": "serious",
+   "translation": "جاد",
+   "level": "A2"
+  },
+  {
+   "word": "excited",
+   "translation": "متحمس",
+   "level": "A2"
+  },
+  {
+   "word": "terrible",
+   "translation": "فظيع",
+   "level": "A2"
+  },
+  {
+   "word": "worse",
+   "translation": "أسوأ",
+   "level": "A2"
+  },
+  {
+   "word": "better",
+   "translation": "أفضل",
+   "level": "A2"
+  },
+  {
+   "word": "early",
+   "translation": "مبكر",
+   "level": "A2"
+  },
+  {
+   "word": "finally",
+   "translation": "أخيراً",
+   "level": "A2"
+  },
+  {
+   "word": "while",
+   "translation": "بينما",
+   "level": "A2"
+  },
+  {
+   "word": "actually",
+   "translation": "في الواقع",
+   "level": "A2"
+  },
+  {
+   "word": "certainly",
+   "translation": "بالتأكيد",
+   "level": "A2"
+  },
+  {
+   "word": "almost",
+   "translation": "تقريباً",
+   "level": "A2"
+  },
+  {
+   "word": "door",
+   "translation": "باب",
+   "level": "A1"
+  },
+  {
+   "word": "bag",
+   "translation": "حقيبة",
+   "level": "A1"
+  },
+  {
+   "word": "best",
+   "translation": "الأفضل",
+   "level": "A1"
+  },
+  {
+   "word": "low",
+   "translation": "منخفض",
+   "level": "A1"
+  },
+  {
+   "word": "build",
+   "translation": "يبني",
+   "level": "A1"
+  },
+  {
+   "word": "drive",
+   "translation": "يقود",
+   "level": "A1"
+  },
+  {
+   "word": "explain",
+   "translation": "يشرح",
+   "level": "A1"
+  },
+  {
+   "word": "agree",
+   "translation": "يوافق",
+   "level": "A1"
+  },
+  {
+   "word": "disagree",
+   "translation": "لا يوافق",
+   "level": "A1"
+  },
+  {
+   "word": "thank",
+   "translation": "يشكر",
+   "level": "A1"
+  },
+  {
+   "word": "congratulate",
+   "translation": "يهنئ",
+   "level": "A1"
+  },
+  {
+   "word": "deserve",
+   "translation": "يستحق",
+   "level": "A1"
+  },
+  {
+   "word": "take up",
+   "translation": "يبدأ ممارسة نشاط جديد",
+   "level": "Phrasal verb"
+  },
+  {
+   "word": "build up",
+   "translation": "يبني تدريجياً / يعزز",
+   "level": "Phrasal verb"
+  },
+  {
+   "word": "back out",
+   "translation": "يتراجع عن قرار أو اتفاق",
+   "level": "Phrasal verb"
+  },
+  {
+   "word": "start out",
+   "translation": "يبدأ مسيرته",
+   "level": "Phrasal verb"
+  },
+  {
+   "word": "give away",
+   "translation": "يتبرع بشيء / يفشي سراً",
+   "level": "Phrasal verb"
+  },
+  {
+   "word": "bring about",
+   "translation": "يتسبب في / يُحدث",
+   "level": "Phrasal verb"
+  },
+  {
+   "word": "look up to",
+   "translation": "يعجب بـ / يتخذ قدوة",
+   "level": "Phrasal verb"
+  },
+  {
+   "word": "help out",
+   "translation": "يساعد",
+   "level": "Phrasal verb"
+  },
+  {
+   "word": "rise up",
+   "translation": "ينهض",
+   "level": "Phrasal verb"
+  },
+  {
+   "word": "set up",
+   "translation": "يؤسس / ينشئ",
+   "level": "Phrasal verb"
+  },
+  {
+   "word": "turn out",
+   "translation": "يتبين / يظهر في النهاية",
+   "level": "Phrasal verb"
+  },
+  {
+   "word": "get started",
+   "translation": "يبدأ",
+   "level": "Phrasal verb"
+  },
+  {
+   "word": "keep on",
+   "translation": "يواصل",
+   "level": "Phrasal verb"
+  },
+  {
+   "word": "back the wrong horse",
+   "translation": "يراهن على الطرف الخاسر",
+   "level": "Term"
+  },
+  {
+   "word": "ace a test",
+   "translation": "يحصل على علامة ممتازة في الاختبار",
+   "level": "Term"
+  },
+  {
+   "word": "join the ranks of",
+   "translation": "ينضم إلى صفوف",
+   "level": "Term"
+  },
+  {
+   "word": "be on a roll",
+   "translation": "يحقق نجاحات متتالية",
+   "level": "Term"
+  },
+  {
+   "word": "be dead in the water",
+   "translation": "يكون محكوماً عليه بالفشل",
+   "level": "Term"
+  },
+  {
+   "word": "lose enthusiasm",
+   "translation": "يفقد الحماس",
+   "level": "Term"
+  },
+  {
+   "word": "keep the faith",
+   "translation": "يحافظ على الإيمان والأمل",
+   "level": "Term"
+  },
+  {
+   "word": "play to win",
+   "translation": "يلعب من أجل الفوز",
+   "level": "Term"
+  },
+  {
+   "word": "play not to lose",
+   "translation": "يلعب لتجنب الخسارة",
+   "level": "Term"
+  },
+  {
+   "word": "learn it all",
+   "translation": "يسعى إلى تعلم كل شيء",
+   "level": "Term"
+  },
+  {
+   "word": "know it all",
+   "translation": "يتظاهر بأنه يعرف كل شيء",
+   "level": "Term"
+  },
+  {
+   "word": "make it happen",
+   "translation": "يحقق الأمر",
+   "level": "Term"
+  },
+  {
+   "word": "a man of value",
+   "translation": "إنسان ذو قيمة",
+   "level": "Term"
+  },
+  {
+   "word": "a man of success",
+   "translation": "إنسان ناجح",
+   "level": "Term"
+  },
+  {
+   "word": "walk from failure to failure",
+   "translation": "ينتقل من إخفاق إلى آخر",
+   "level": "Term"
+  },
+  {
+   "word": "pave the way to success",
+   "translation": "يمهّد الطريق إلى النجاح",
+   "level": "Term"
+  },
+  {
+   "word": "reach the top",
+   "translation": "يصل إلى القمة",
+   "level": "Term"
+  },
+  {
+   "word": "make a dream come true",
+   "translation": "يحقق حلماً",
+   "level": "Term"
+  },
+  {
+   "word": "have a good chance",
+   "translation": "لديه فرصة جيدة",
+   "level": "Term"
+  },
+  {
+   "word": "be realistic",
+   "translation": "يكون واقعياً",
+   "level": "Term"
+  },
+  {
+   "word": "rise back up",
+   "translation": "ينهض مجدداً",
+   "level": "Term"
+  },
+  {
+   "word": "face an obstacle",
+   "translation": "يواجه عقبة",
+   "level": "Term"
+  },
+  {
+   "word": "success factors",
+   "translation": "عوامل النجاح",
+   "level": "Term"
+  },
+  {
+   "word": "secret of success",
+   "translation": "سر النجاح",
+   "level": "Term"
+  },
+  {
+   "word": "successful person",
+   "translation": "شخص ناجح",
+   "level": "Term"
+  },
+  {
+   "word": "successful career",
+   "translation": "مسيرة مهنية ناجحة",
+   "level": "Term"
+  },
+  {
+   "word": "personal achievement",
+   "translation": "إنجاز شخصي",
+   "level": "Term"
+  },
+  {
+   "word": "personal development",
+   "translation": "التطور الشخصي",
+   "level": "Term"
+  },
+  {
+   "word": "goal setting",
+   "translation": "تحديد الأهداف",
+   "level": "Term"
+  },
+  {
+   "word": "smart goal",
+   "translation": "هدف ذكي قابل للقياس والتحقيق",
+   "level": "Term"
+  },
+  {
+   "word": "learning process",
+   "translation": "عملية التعلم",
+   "level": "Term"
+  },
+  {
+   "word": "learning experience",
+   "translation": "تجربة التعلم",
+   "level": "Term"
+  },
+  {
+   "word": "fear of failure",
+   "translation": "الخوف من الفشل",
+   "level": "Term"
+  },
+  {
+   "word": "consequences of failure",
+   "translation": "عواقب الفشل",
+   "level": "Term"
+  },
+  {
+   "word": "stepping-stone to success",
+   "translation": "خطوة نحو النجاح",
+   "level": "Term"
+  },
+  {
+   "word": "path to success",
+   "translation": "طريق النجاح",
+   "level": "Term"
+  },
+  {
+   "word": "determination to succeed",
+   "translation": "الإصرار على النجاح",
+   "level": "Term"
+  },
+  {
+   "word": "dedication and consistency",
+   "translation": "التفاني والاستمرارية",
+   "level": "Term"
+  },
+  {
+   "word": "inspiration and perspiration",
+   "translation": "الإلهام والعمل الشاق",
+   "level": "Term"
+  },
+  {
+   "word": "commercial success",
+   "translation": "النجاح التجاري",
+   "level": "Term"
+  },
+  {
+   "word": "software company",
+   "translation": "شركة برمجيات",
+   "level": "Term"
+  },
+  {
+   "word": "electric lightbulb",
+   "translation": "المصباح الكهربائي",
+   "level": "Term"
+  },
+  {
+   "word": "traffic logs",
+   "translation": "سجلات حركة المرور",
+   "level": "Term"
+  },
+  {
+   "word": "entrance exam",
+   "translation": "امتحان القبول",
+   "level": "Term"
+  },
+  {
+   "word": "insurance salesman",
+   "translation": "بائع تأمين",
+   "level": "Term"
+  },
+  {
+   "word": "world record",
+   "translation": "رقم قياسي عالمي",
+   "level": "Term"
+  },
+  {
+   "word": "world championship",
+   "translation": "بطولة العالم",
+   "level": "Term"
+  },
+  {
+   "word": "influential person",
+   "translation": "شخص مؤثر",
+   "level": "Term"
+  },
+  {
+   "word": "personal characteristics",
+   "translation": "الصفات الشخصية",
+   "level": "Term"
+  },
+  {
+   "word": "special talents",
+   "translation": "المواهب الخاصة",
+   "level": "Term"
+  },
+  {
+   "word": "natural abilities",
+   "translation": "القدرات الطبيعية",
+   "level": "Term"
+  },
+  {
+   "word": "personal qualities",
+   "translation": "المزايا الشخصية",
+   "level": "Term"
+  },
+  {
+   "word": "positive influence",
+   "translation": "تأثير إيجابي",
+   "level": "Term"
+  },
+  {
+   "word": "negative influence",
+   "translation": "تأثير سلبي",
+   "level": "Term"
+  },
+  {
+   "word": "source of inspiration",
+   "translation": "مصدر إلهام",
+   "level": "Term"
+  },
+  {
+   "word": "personal values",
+   "translation": "القيم الشخصية",
+   "level": "Term"
+  },
+  {
+   "word": "community service",
+   "translation": "خدمة المجتمع",
+   "level": "Term"
+  },
+  {
+   "word": "public service projects",
+   "translation": "مشاريع الخدمة العامة",
+   "level": "Term"
+  },
+  {
+   "word": "homeless people",
+   "translation": "الأشخاص بلا مأوى",
+   "level": "Term"
+  },
+  {
+   "word": "life-changing experience",
+   "translation": "تجربة تغيّر الحياة",
+   "level": "Term"
+  },
+  {
+   "word": "personal growth",
+   "translation": "النمو الشخصي",
+   "level": "Term"
+  },
+  {
+   "word": "self-improvement",
+   "translation": "تحسين الذات",
+   "level": "Term"
+  },
+  {
+   "word": "best version of yourself",
+   "translation": "أفضل نسخة من نفسك",
+   "level": "Term"
+  },
+  {
+   "word": "create opportunities",
+   "translation": "يصنع الفرص",
+   "level": "Term"
+  },
+  {
+   "word": "accomplish goals",
+   "translation": "يحقق الأهداف",
+   "level": "Term"
+  },
+  {
+   "word": "stay committed",
+   "translation": "يظل ملتزماً",
+   "level": "Term"
+  },
+  {
+   "word": "remind yourself",
+   "translation": "يذكّر نفسه",
+   "level": "Term"
+  },
+  {
+   "word": "stretch your capabilities",
+   "translation": "يوسّع قدراته",
+   "level": "Term"
+  },
+  {
+   "word": "execute a task",
+   "translation": "ينفذ مهمة",
+   "level": "Term"
+  },
+  {
+   "word": "obtain good timing",
+   "translation": "يحصل على التوقيت المناسب",
+   "level": "Term"
+  },
+  {
+   "word": "trigger positive actions",
+   "translation": "يحفّز أفعالاً إيجابية",
+   "level": "Term"
+  },
+  {
+   "word": "take action",
+   "translation": "يبدأ بالعمل",
+   "level": "Term"
+  },
+  {
+   "word": "discover talents",
+   "translation": "يكتشف المواهب",
+   "level": "Term"
+  },
+  {
+   "word": "develop a talent",
+   "translation": "يطور موهبة",
+   "level": "Term"
+  },
+  {
+   "word": "grow a gift",
+   "translation": "ينمّي موهبة",
+   "level": "Term"
+  },
+  {
+   "word": "keep learning",
+   "translation": "يستمر في التعلم",
+   "level": "Term"
+  },
+  {
+   "word": "work hard",
+   "translation": "يعمل بجد",
+   "level": "Term"
+  },
+  {
+   "word": "give something a good chance",
+   "translation": "يمنح شيئاً فرصة حقيقية",
+   "level": "Term"
+  },
+  {
+   "word": "face difficulties",
+   "translation": "يواجه الصعوبات",
+   "level": "Term"
+  },
+  {
+   "word": "learn from experience",
+   "translation": "يتعلم من التجربة",
+   "level": "Term"
+  },
+  {
+   "word": "make a difference",
+   "translation": "يحدث فرقاً",
+   "level": "Term"
+  },
+  {
+   "word": "live up to your potential",
+   "translation": "يحقق إمكاناته",
+   "level": "Term"
+  },
+  {
+   "word": "overcome an obstacle",
+   "translation": "يتغلب على عقبة",
+   "level": "Term"
+  },
+  {
+   "word": "rise after failure",
+   "translation": "ينهض بعد الفشل",
+   "level": "Term"
+  },
+  {
+   "word": "follow the steps",
+   "translation": "يتبع الخطوات",
+   "level": "Term"
+  },
+  {
+   "word": "become successful",
+   "translation": "يصبح ناجحاً",
+   "level": "Term"
+  },
+  {
+   "word": "deserve an honour",
+   "translation": "يستحق تكريماً",
+   "level": "Term"
+  },
+  {
+   "word": "express sympathy",
+   "translation": "يعبر عن التعاطف",
+   "level": "Term"
+  },
+  {
+   "word": "offer congratulations",
+   "translation": "يقدم التهاني",
+   "level": "Term"
+  }
+ ],
+ "tables": []
+}
