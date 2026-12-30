@@ -1,0 +1,765 @@
+{
+ "vocabulary": [
+  {
+   "word": "amputate",
+   "translation": "يبتر",
+   "level": "C2"
+  },
+  {
+   "word": "cybersecurity",
+   "translation": "الأمن السيبراني",
+   "level": "C2"
+  },
+  {
+   "word": "nuance",
+   "translation": "فارق دقيق",
+   "level": "C2"
+  },
+  {
+   "word": "interconnected",
+   "translation": "مترابط",
+   "level": "C2"
+  },
+  {
+   "word": "mentorship",
+   "translation": "إرشاد من موجّه خبير",
+   "level": "C2"
+  },
+  {
+   "word": "self-awareness",
+   "translation": "الوعي الذاتي",
+   "level": "C2"
+  },
+  {
+   "word": "foster",
+   "translation": "يعزز، ينمّي",
+   "level": "C2"
+  },
+  {
+   "word": "align",
+   "translation": "يتوافق",
+   "level": "C2"
+  },
+  {
+   "word": "societal",
+   "translation": "مجتمعي",
+   "level": "C2"
+  },
+  {
+   "word": "manuscript",
+   "translation": "مخطوطة",
+   "level": "C1"
+  },
+  {
+   "word": "sophisticated",
+   "translation": "متطور",
+   "level": "C1"
+  },
+  {
+   "word": "derive",
+   "translation": "يشتق",
+   "level": "C1"
+  },
+  {
+   "word": "differentiate",
+   "translation": "يميّز",
+   "level": "C1"
+  },
+  {
+   "word": "problem-solving",
+   "translation": "حل المشكلات",
+   "level": "C1"
+  },
+  {
+   "word": "thrive",
+   "translation": "يزدهر",
+   "level": "C1"
+  },
+  {
+   "word": "transformation",
+   "translation": "تحوّل",
+   "level": "C1"
+  },
+  {
+   "word": "internship",
+   "translation": "تدريب مهني",
+   "level": "C1"
+  },
+  {
+   "word": "hands-on",
+   "translation": "تطبيقي، عملي",
+   "level": "C1"
+  },
+  {
+   "word": "collaboration",
+   "translation": "تعاون مشترك",
+   "level": "C1"
+  },
+  {
+   "word": "cross-cultural",
+   "translation": "عابر للثقافات",
+   "level": "C1"
+  },
+  {
+   "word": "workforce",
+   "translation": "القوى العاملة",
+   "level": "C1"
+  },
+  {
+   "word": "networking",
+   "translation": "بناء العلاقات المهنية",
+   "level": "C1"
+  },
+  {
+   "word": "tailored",
+   "translation": "مصمَّم حسب الحاجة",
+   "level": "C1"
+  },
+  {
+   "word": "accelerate",
+   "translation": "يسرّع",
+   "level": "C1"
+  },
+  {
+   "word": "empathy",
+   "translation": "التعاطف مع مشاعر الغير",
+   "level": "C1"
+  },
+  {
+   "word": "resolve",
+   "translation": "يحلّ (نزاعاً)",
+   "level": "C1"
+  },
+  {
+   "word": "inclusive",
+   "translation": "شامل للجميع",
+   "level": "C1"
+  },
+  {
+   "word": "prioritize",
+   "translation": "يعطي الأولوية",
+   "level": "C1"
+  },
+  {
+   "word": "ethical",
+   "translation": "أخلاقي",
+   "level": "C1"
+  },
+  {
+   "word": "sustainability",
+   "translation": "الاستدامة",
+   "level": "C1"
+  },
+  {
+   "word": "irrelevant",
+   "translation": "غير ذي صلة",
+   "level": "C1"
+  },
+  {
+   "word": "assume",
+   "translation": "يفترض",
+   "level": "B2"
+  },
+  {
+   "word": "client",
+   "translation": "زبون، عميل",
+   "level": "B2"
+  },
+  {
+   "word": "sample",
+   "translation": "عيّنة، نموذج",
+   "level": "B2"
+  },
+  {
+   "word": "dedicated",
+   "translation": "مخصَّص",
+   "level": "B2"
+  },
+  {
+   "word": "agricultural",
+   "translation": "زراعي",
+   "level": "B2"
+  },
+  {
+   "word": "fertiliser",
+   "translation": "سماد",
+   "level": "B2"
+  },
+  {
+   "word": "council",
+   "translation": "مجلس محلي",
+   "level": "B2"
+  },
+  {
+   "word": "crop",
+   "translation": "محصول",
+   "level": "B2"
+  },
+  {
+   "word": "ministry",
+   "translation": "وزارة",
+   "level": "B2"
+  },
+  {
+   "word": "alter",
+   "translation": "يعدّل",
+   "level": "B2"
+  },
+  {
+   "word": "decorator",
+   "translation": "عامل ديكور ودهان",
+   "level": "B2"
+  },
+  {
+   "word": "appearance",
+   "translation": "مظهر",
+   "level": "B2"
+  },
+  {
+   "word": "current",
+   "translation": "حالي",
+   "level": "B2"
+  },
+  {
+   "word": "fantasy",
+   "translation": "خيال",
+   "level": "B2"
+  },
+  {
+   "word": "supply",
+   "translation": "يزوّد",
+   "level": "B2"
+  },
+  {
+   "word": "cable",
+   "translation": "كبل",
+   "level": "B2"
+  },
+  {
+   "word": "context",
+   "translation": "سياق",
+   "level": "B2"
+  },
+  {
+   "word": "teamwork",
+   "translation": "العمل الجماعي",
+   "level": "B2"
+  },
+  {
+   "word": "adapt",
+   "translation": "يتكيّف",
+   "level": "B2"
+  },
+  {
+   "word": "intelligence",
+   "translation": "ذكاء",
+   "level": "B2"
+  },
+  {
+   "word": "coding",
+   "translation": "البرمجة",
+   "level": "B2"
+  },
+  {
+   "word": "engage",
+   "translation": "ينخرط",
+   "level": "B2"
+  },
+  {
+   "word": "participate",
+   "translation": "يشارك",
+   "level": "B2"
+  },
+  {
+   "word": "conflict",
+   "translation": "نزاع",
+   "level": "B2"
+  },
+  {
+   "word": "candidate",
+   "translation": "مرشح",
+   "level": "B2"
+  },
+  {
+   "word": "slight",
+   "translation": "طفيف",
+   "level": "B2"
+  },
+  {
+   "word": "manner",
+   "translation": "أسلوب، طريقة التصرف",
+   "level": "B2"
+  },
+  {
+   "word": "tropical",
+   "translation": "استوائي",
+   "level": "B2"
+  },
+  {
+   "word": "occur",
+   "translation": "يحدث",
+   "level": "B2"
+  },
+  {
+   "word": "hurricane",
+   "translation": "إعصار",
+   "level": "B2"
+  },
+  {
+   "word": "accountant",
+   "translation": "محاسب",
+   "level": "B2"
+  },
+  {
+   "word": "firm",
+   "translation": "شركة",
+   "level": "B2"
+  },
+  {
+   "word": "diabetes",
+   "translation": "داء السكري",
+   "level": "B2"
+  },
+  {
+   "word": "silence",
+   "translation": "صمت",
+   "level": "B1"
+  },
+  {
+   "word": "experiment",
+   "translation": "تجربة علمية",
+   "level": "B1"
+  },
+  {
+   "word": "wonder",
+   "translation": "يتساءل",
+   "level": "B1"
+  },
+  {
+   "word": "novel",
+   "translation": "رواية",
+   "level": "B1"
+  },
+  {
+   "word": "tractor",
+   "translation": "جرّار",
+   "level": "B1"
+  },
+  {
+   "word": "loan",
+   "translation": "قرض",
+   "level": "B1"
+  },
+  {
+   "word": "farming",
+   "translation": "الزراعة",
+   "level": "B1"
+  },
+  {
+   "word": "economy",
+   "translation": "اقتصاد",
+   "level": "B1"
+  },
+  {
+   "word": "export",
+   "translation": "يصدّر",
+   "level": "B1"
+  },
+  {
+   "word": "import",
+   "translation": "يستورد",
+   "level": "B1"
+  },
+  {
+   "word": "certificate",
+   "translation": "شهادة",
+   "level": "B1"
+  },
+  {
+   "word": "pick-up",
+   "translation": "شاحنة صغيرة مكشوفة",
+   "level": "B1"
+  },
+  {
+   "word": "vehicle",
+   "translation": "مركبة",
+   "level": "B1"
+  },
+  {
+   "word": "electrician",
+   "translation": "كهربائي",
+   "level": "B1"
+  },
+  {
+   "word": "department",
+   "translation": "قسم",
+   "level": "B1"
+  },
+  {
+   "word": "elder",
+   "translation": "الأكبر (من الإخوة)",
+   "level": "B1"
+  },
+  {
+   "word": "underground",
+   "translation": "تحت الأرض",
+   "level": "B1"
+  },
+  {
+   "word": "employer",
+   "translation": "ربّ العمل",
+   "level": "B1"
+  },
+  {
+   "word": "communication",
+   "translation": "التواصل",
+   "level": "B1"
+  },
+  {
+   "word": "tech",
+   "translation": "التقنية",
+   "level": "B1"
+  },
+  {
+   "word": "volunteering",
+   "translation": "العمل التطوعي",
+   "level": "B1"
+  },
+  {
+   "word": "global",
+   "translation": "عالمي",
+   "level": "B1"
+  },
+  {
+   "word": "workshop",
+   "translation": "ورشة عمل",
+   "level": "B1"
+  },
+  {
+   "word": "emotional",
+   "translation": "عاطفي",
+   "level": "B1"
+  },
+  {
+   "word": "balance",
+   "translation": "يوازن",
+   "level": "B1"
+  },
+  {
+   "word": "trust",
+   "translation": "يثق",
+   "level": "B1"
+  },
+  {
+   "word": "hurt",
+   "translation": "يؤذي",
+   "level": "B1"
+  },
+  {
+   "word": "confirm",
+   "translation": "يؤكد",
+   "level": "B1"
+  },
+  {
+   "word": "cheque",
+   "translation": "شيك",
+   "level": "B1"
+  },
+  {
+   "word": "storm",
+   "translation": "عاصفة",
+   "level": "A2"
+  },
+  {
+   "word": "sheet",
+   "translation": "ورقة",
+   "level": "A2"
+  },
+  {
+   "word": "rewrite",
+   "translation": "يعيد الكتابة",
+   "level": "A2"
+  },
+  {
+   "word": "truck",
+   "translation": "شاحنة",
+   "level": "A2"
+  },
+  {
+   "word": "market",
+   "translation": "سوق",
+   "level": "A2"
+  },
+  {
+   "word": "transport",
+   "translation": "نقل",
+   "level": "A2"
+  },
+  {
+   "word": "lorry",
+   "translation": "شاحنة نقل",
+   "level": "A2"
+  },
+  {
+   "word": "habit",
+   "translation": "عادة",
+   "level": "A2"
+  },
+  {
+   "word": "bottom",
+   "translation": "أسفل",
+   "level": "A2"
+  },
+  {
+   "word": "hole",
+   "translation": "حفرة",
+   "level": "A2"
+  },
+  {
+   "word": "surprised",
+   "translation": "متفاجئ",
+   "level": "A2"
+  },
+  {
+   "word": "cloud",
+   "translation": "سحابة",
+   "level": "A2"
+  },
+  {
+   "word": "friendly",
+   "translation": "ودود، ملائم",
+   "level": "A2"
+  },
+  {
+   "word": "online",
+   "translation": "عبر الإنترنت",
+   "level": "A2"
+  },
+  {
+   "word": "level",
+   "translation": "مستوى",
+   "level": "A2"
+  },
+  {
+   "word": "ambulance",
+   "translation": "سيارة إسعاف",
+   "level": "A2"
+  },
+  {
+   "word": "similar",
+   "translation": "مشابه",
+   "level": "A2"
+  },
+  {
+   "word": "hairdryer",
+   "translation": "مجفف الشعر",
+   "level": "A2"
+  },
+  {
+   "word": "tidy",
+   "translation": "يرتّب",
+   "level": "A2"
+  },
+  {
+   "word": "happiness",
+   "translation": "سعادة",
+   "level": "A2"
+  },
+  {
+   "word": "catch",
+   "translation": "يمسك، يضبط",
+   "level": "A2"
+  },
+  {
+   "word": "nose",
+   "translation": "أنف",
+   "level": "A1"
+  },
+  {
+   "word": "garden",
+   "translation": "حديقة",
+   "level": "A1"
+  },
+  {
+   "word": "classroom",
+   "translation": "غرفة الصف",
+   "level": "A1"
+  },
+  {
+   "word": "busy",
+   "translation": "مشغول",
+   "level": "A1"
+  },
+  {
+   "word": "phone",
+   "translation": "يتصل، هاتف",
+   "level": "A1"
+  },
+  {
+   "word": "wall",
+   "translation": "جدار",
+   "level": "A1"
+  },
+  {
+   "word": "sweet",
+   "translation": "حلوى",
+   "level": "A1"
+  },
+  {
+   "word": "farm",
+   "translation": "مزرعة",
+   "level": "A1"
+  },
+  {
+   "word": "break down",
+   "translation": "يتعطل",
+   "level": "Phrasal verb"
+  },
+  {
+   "word": "drive off",
+   "translation": "ينطلق بالسيارة",
+   "level": "Phrasal verb"
+  },
+  {
+   "word": "grow up",
+   "translation": "يكبر، ينشأ",
+   "level": "Phrasal verb"
+  },
+  {
+   "word": "look for",
+   "translation": "يبحث عن",
+   "level": "Phrasal verb"
+  },
+  {
+   "word": "adapt to",
+   "translation": "يتكيف مع",
+   "level": "Phrasal verb"
+  },
+  {
+   "word": "align with",
+   "translation": "يتوافق مع",
+   "level": "Phrasal verb"
+  },
+  {
+   "word": "derived from",
+   "translation": "مشتق من",
+   "level": "Phrasal verb"
+  },
+  {
+   "word": "differentiate between",
+   "translation": "يميز بين",
+   "level": "Phrasal verb"
+  },
+  {
+   "word": "engage in",
+   "translation": "ينخرط في",
+   "level": "Phrasal verb"
+  },
+  {
+   "word": "focus on",
+   "translation": "يركز على",
+   "level": "Phrasal verb"
+  },
+  {
+   "word": "participate in",
+   "translation": "يشارك في",
+   "level": "Phrasal verb"
+  },
+  {
+   "word": "prepare for",
+   "translation": "يستعد لـ",
+   "level": "Phrasal verb"
+  },
+  {
+   "word": "surprised by",
+   "translation": "متفاجئ من",
+   "level": "Phrasal verb"
+  },
+  {
+   "word": "artificial intelligence",
+   "translation": "الذكاء الاصطناعي",
+   "level": "Term"
+  },
+  {
+   "word": "as well as",
+   "translation": "بالإضافة إلى",
+   "level": "Term"
+  },
+  {
+   "word": "causative verb",
+   "translation": "الفعل السببي",
+   "level": "Term"
+  },
+  {
+   "word": "cloud computing",
+   "translation": "الحوسبة السحابية",
+   "level": "Term"
+  },
+  {
+   "word": "critical thinking",
+   "translation": "التفكير النقدي",
+   "level": "Term"
+  },
+  {
+   "word": "current events",
+   "translation": "الأحداث الجارية",
+   "level": "Term"
+  },
+  {
+   "word": "decision-making",
+   "translation": "صنع القرار",
+   "level": "Term"
+  },
+  {
+   "word": "driving test",
+   "translation": "اختبار قيادة",
+   "level": "Term"
+  },
+  {
+   "word": "emotional intelligence",
+   "translation": "الذكاء العاطفي",
+   "level": "Term"
+  },
+  {
+   "word": "job market",
+   "translation": "سوق العمل",
+   "level": "Term"
+  },
+  {
+   "word": "living things",
+   "translation": "الكائنات الحية",
+   "level": "Term"
+  },
+  {
+   "word": "lose confidence in",
+   "translation": "يفقد الثقة في",
+   "level": "Term"
+  },
+  {
+   "word": "make a loss",
+   "translation": "يتكبد خسارة",
+   "level": "Term"
+  },
+  {
+   "word": "on one’s way",
+   "translation": "في الطريق",
+   "level": "Term"
+  },
+  {
+   "word": "on the other hand",
+   "translation": "من ناحية أخرى",
+   "level": "Term"
+  },
+  {
+   "word": "progress test",
+   "translation": "اختبار التقدم",
+   "level": "Term"
+  },
+  {
+   "word": "time management",
+   "translation": "إدارة الوقت",
+   "level": "Term"
+  }
+ ],
+ "tables": []
+}
