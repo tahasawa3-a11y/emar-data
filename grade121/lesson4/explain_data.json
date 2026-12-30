@@ -1,0 +1,1665 @@
+{
+ "vocabulary": [
+  {
+   "word": "causative",
+   "translation": "سببي",
+   "level": "C2"
+  },
+  {
+   "word": "elision",
+   "translation": "حذف صوتي",
+   "level": "C2"
+  },
+  {
+   "word": "elide",
+   "translation": "يحذف صوتاً",
+   "level": "C2"
+  },
+  {
+   "word": "pulley",
+   "translation": "بكرة",
+   "level": "C2"
+  },
+  {
+   "word": "lever",
+   "translation": "رافعة، عتلة",
+   "level": "C2"
+  },
+  {
+   "word": "axle",
+   "translation": "محور العجلة",
+   "level": "C2"
+  },
+  {
+   "word": "watermill",
+   "translation": "طاحونة مائية",
+   "level": "C2"
+  },
+  {
+   "word": "renaissance",
+   "translation": "عصر النهضة",
+   "level": "C2"
+  },
+  {
+   "word": "aeronautical",
+   "translation": "متعلق بهندسة الطيران",
+   "level": "C2"
+  },
+  {
+   "word": "advent",
+   "translation": "ظهور، قدوم",
+   "level": "C2"
+  },
+  {
+   "word": "elevate",
+   "translation": "يرتقي بـ، يرفع",
+   "level": "C2"
+  },
+  {
+   "word": "erode",
+   "translation": "يُحتّ، يتآكل",
+   "level": "C2"
+  },
+  {
+   "word": "corrode",
+   "translation": "يصدأ، يتآكل",
+   "level": "C2"
+  },
+  {
+   "word": "hydraulic",
+   "translation": "هيدروليكي",
+   "level": "C2"
+  },
+  {
+   "word": "ultrasound",
+   "translation": "الأمواج فوق الصوتية",
+   "level": "C2"
+  },
+  {
+   "word": "therapeutic",
+   "translation": "علاجي",
+   "level": "C2"
+  },
+  {
+   "word": "biomedical",
+   "translation": "طبي حيوي",
+   "level": "C2"
+  },
+  {
+   "word": "physiology",
+   "translation": "علم وظائف الأعضاء",
+   "level": "C2"
+  },
+  {
+   "word": "diagnostic",
+   "translation": "تشخيصي",
+   "level": "C2"
+  },
+  {
+   "word": "valve",
+   "translation": "صمام",
+   "level": "C2"
+  },
+  {
+   "word": "specification",
+   "translation": "مواصفة",
+   "level": "C2"
+  },
+  {
+   "word": "humankind",
+   "translation": "البشرية",
+   "level": "C2"
+  },
+  {
+   "word": "hesitation",
+   "translation": "تردد",
+   "level": "C1"
+  },
+  {
+   "word": "uncertainty",
+   "translation": "عدم يقين",
+   "level": "C1"
+  },
+  {
+   "word": "primitive",
+   "translation": "بدائي",
+   "level": "C1"
+  },
+  {
+   "word": "mechanism",
+   "translation": "آلية",
+   "level": "C1"
+  },
+  {
+   "word": "millennium",
+   "translation": "ألف عام",
+   "level": "C1"
+  },
+  {
+   "word": "windmill",
+   "translation": "طاحونة هوائية",
+   "level": "C1"
+  },
+  {
+   "word": "spin",
+   "translation": "يغزل، يدور",
+   "level": "C1"
+  },
+  {
+   "word": "emergence",
+   "translation": "بروز",
+   "level": "C1"
+  },
+  {
+   "word": "maintenance",
+   "translation": "صيانة",
+   "level": "C1"
+  },
+  {
+   "word": "invade",
+   "translation": "يغزو",
+   "level": "C1"
+  },
+  {
+   "word": "pioneer",
+   "translation": "رائد",
+   "level": "C1"
+  },
+  {
+   "word": "contradict",
+   "translation": "يناقض",
+   "level": "C1"
+  },
+  {
+   "word": "implement",
+   "translation": "ينفّذ، يطبّق",
+   "level": "C1"
+  },
+  {
+   "word": "harsh",
+   "translation": "قاسٍ",
+   "level": "C1"
+  },
+  {
+   "word": "inspect",
+   "translation": "يعاين",
+   "level": "C1"
+  },
+  {
+   "word": "shatter",
+   "translation": "يتحطم",
+   "level": "C1"
+  },
+  {
+   "word": "disappearance",
+   "translation": "اختفاء",
+   "level": "C1"
+  },
+  {
+   "word": "consonant",
+   "translation": "حرف ساكن",
+   "level": "C1"
+  },
+  {
+   "word": "bust",
+   "translation": "مفلس",
+   "level": "C1"
+  },
+  {
+   "word": "petroleum",
+   "translation": "نفط",
+   "level": "C1"
+  },
+  {
+   "word": "dam",
+   "translation": "سد",
+   "level": "C1"
+  },
+  {
+   "word": "prompt",
+   "translation": "نقطة إرشادية",
+   "level": "C1"
+  },
+  {
+   "word": "discipline",
+   "translation": "فرع علمي",
+   "level": "C1"
+  },
+  {
+   "word": "limb",
+   "translation": "طرف (ذراع أو ساق)",
+   "level": "C1"
+  },
+  {
+   "word": "conduct",
+   "translation": "يُجري",
+   "level": "C1"
+  },
+  {
+   "word": "substantial",
+   "translation": "كبير، جوهري",
+   "level": "C1"
+  },
+  {
+   "word": "specialisation",
+   "translation": "تخصص",
+   "level": "C1"
+  },
+  {
+   "word": "facilitate",
+   "translation": "يسهّل",
+   "level": "C1"
+  },
+  {
+   "word": "diagnosis",
+   "translation": "تشخيص",
+   "level": "C1"
+  },
+  {
+   "word": "intervention",
+   "translation": "تدخّل",
+   "level": "C1"
+  },
+  {
+   "word": "notably",
+   "translation": "لا سيما",
+   "level": "C1"
+  },
+  {
+   "word": "classification",
+   "translation": "تصنيف",
+   "level": "C1"
+  },
+  {
+   "word": "caution",
+   "translation": "حذر",
+   "level": "C1"
+  },
+  {
+   "word": "emit",
+   "translation": "يُصدر، يبعث",
+   "level": "C1"
+  },
+  {
+   "word": "cooperation",
+   "translation": "تعاون",
+   "level": "C1"
+  },
+  {
+   "word": "extent",
+   "translation": "مدى",
+   "level": "C1"
+  },
+  {
+   "word": "clinical",
+   "translation": "سريري",
+   "level": "C1"
+  },
+  {
+   "word": "moisture",
+   "translation": "رطوبة",
+   "level": "C1"
+  },
+  {
+   "word": "participle",
+   "translation": "اسم الفاعل أو المفعول",
+   "level": "C1"
+  },
+  {
+   "word": "optician",
+   "translation": "أخصائي بصريات",
+   "level": "C1"
+  },
+  {
+   "word": "heartbeat",
+   "translation": "نبضة القلب",
+   "level": "C1"
+  },
+  {
+   "word": "unstable",
+   "translation": "غير مستقر",
+   "level": "C1"
+  },
+  {
+   "word": "contractor",
+   "translation": "مقاول",
+   "level": "C1"
+  },
+  {
+   "word": "acceptance",
+   "translation": "قبول",
+   "level": "C1"
+  },
+  {
+   "word": "quotation",
+   "translation": "اقتباس",
+   "level": "C1"
+  },
+  {
+   "word": "concept",
+   "translation": "مفهوم",
+   "level": "B2"
+  },
+  {
+   "word": "consistent",
+   "translation": "متوافق",
+   "level": "B2"
+  },
+  {
+   "word": "mechanical",
+   "translation": "ميكانيكي",
+   "level": "B2"
+  },
+  {
+   "word": "principle",
+   "translation": "مبدأ",
+   "level": "B2"
+  },
+  {
+   "word": "era",
+   "translation": "حقبة",
+   "level": "B2"
+  },
+  {
+   "word": "credit",
+   "translation": "يَنسب الفضل",
+   "level": "B2"
+  },
+  {
+   "word": "pump",
+   "translation": "مضخة",
+   "level": "B2"
+  },
+  {
+   "word": "steam",
+   "translation": "بخار",
+   "level": "B2"
+  },
+  {
+   "word": "growth",
+   "translation": "نمو",
+   "level": "B2"
+  },
+  {
+   "word": "mass",
+   "translation": "ضخم، بالجملة",
+   "level": "B2"
+  },
+  {
+   "word": "machinery",
+   "translation": "آلات",
+   "level": "B2"
+  },
+  {
+   "word": "native",
+   "translation": "أصلي، موطن",
+   "level": "B2"
+  },
+  {
+   "word": "electronics",
+   "translation": "علم الإلكترونيات",
+   "level": "B2"
+  },
+  {
+   "word": "outer",
+   "translation": "خارجي",
+   "level": "B2"
+  },
+  {
+   "word": "seed",
+   "translation": "بذرة",
+   "level": "B2"
+  },
+  {
+   "word": "rope",
+   "translation": "حبل",
+   "level": "B2"
+  },
+  {
+   "word": "raise",
+   "translation": "يرفع",
+   "level": "B2"
+  },
+  {
+   "word": "whom",
+   "translation": "مَن (للمفعول)",
+   "level": "B2"
+  },
+  {
+   "word": "foundation",
+   "translation": "أساس",
+   "level": "B2"
+  },
+  {
+   "word": "joint",
+   "translation": "وصلة، مفصل",
+   "level": "B2"
+  },
+  {
+   "word": "carpenter",
+   "translation": "نجار",
+   "level": "B2"
+  },
+  {
+   "word": "hammer",
+   "translation": "مطرقة",
+   "level": "B2"
+  },
+  {
+   "word": "nail",
+   "translation": "مسمار",
+   "level": "B2"
+  },
+  {
+   "word": "concrete",
+   "translation": "خرسانة",
+   "level": "B2"
+  },
+  {
+   "word": "fence",
+   "translation": "سياج، يسيّج",
+   "level": "B2"
+  },
+  {
+   "word": "harm",
+   "translation": "يؤذي",
+   "level": "B2"
+  },
+  {
+   "word": "fault",
+   "translation": "خلل",
+   "level": "B2"
+  },
+  {
+   "word": "restrict",
+   "translation": "يقيّد",
+   "level": "B2"
+  },
+  {
+   "word": "barrier",
+   "translation": "حاجز",
+   "level": "B2"
+  },
+  {
+   "word": "onto",
+   "translation": "على (مع حركة)",
+   "level": "B2"
+  },
+  {
+   "word": "vase",
+   "translation": "مزهرية",
+   "level": "B2"
+  },
+  {
+   "word": "crash",
+   "translation": "يصطدم",
+   "level": "B2"
+  },
+  {
+   "word": "slip",
+   "translation": "ينزلق",
+   "level": "B2"
+  },
+  {
+   "word": "platform",
+   "translation": "رصيف، منصة",
+   "level": "B2"
+  },
+  {
+   "word": "frequently",
+   "translation": "كثيراً ما",
+   "level": "B2"
+  },
+  {
+   "word": "landlady",
+   "translation": "صاحبة المنزل",
+   "level": "B2"
+  },
+  {
+   "word": "marvellous",
+   "translation": "رائع جداً",
+   "level": "B2"
+  },
+  {
+   "word": "ought",
+   "translation": "(ought to) ينبغي",
+   "level": "B2"
+  },
+  {
+   "word": "speciality",
+   "translation": "اختصاص",
+   "level": "B2"
+  },
+  {
+   "word": "unpleasant",
+   "translation": "مزعج",
+   "level": "B2"
+  },
+  {
+   "word": "tear",
+   "translation": "يمزق",
+   "level": "B2"
+  },
+  {
+   "word": "tailor",
+   "translation": "خياط",
+   "level": "B2"
+  },
+  {
+   "word": "expert",
+   "translation": "خبير",
+   "level": "B2"
+  },
+  {
+   "word": "civil",
+   "translation": "مدني",
+   "level": "B2"
+  },
+  {
+   "word": "programmer",
+   "translation": "مبرمج",
+   "level": "B2"
+  },
+  {
+   "word": "grammatical",
+   "translation": "نحوي",
+   "level": "B2"
+  },
+  {
+   "word": "reflection",
+   "translation": "انعكاس",
+   "level": "B2"
+  },
+  {
+   "word": "frequency",
+   "translation": "تردد (الموجة)",
+   "level": "B2"
+  },
+  {
+   "word": "construct",
+   "translation": "يُنشئ",
+   "level": "B2"
+  },
+  {
+   "word": "branch",
+   "translation": "فرع",
+   "level": "B2"
+  },
+  {
+   "word": "familiar",
+   "translation": "مُلمّ",
+   "level": "B2"
+  },
+  {
+   "word": "aspect",
+   "translation": "جانب، ناحية",
+   "level": "B2"
+  },
+  {
+   "word": "category",
+   "translation": "فئة",
+   "level": "B2"
+  },
+  {
+   "word": "bandage",
+   "translation": "ضمادة",
+   "level": "B2"
+  },
+  {
+   "word": "equipped",
+   "translation": "مجهّز",
+   "level": "B2"
+  },
+  {
+   "word": "favour",
+   "translation": "يفضّل، يحبّذ",
+   "level": "B2"
+  },
+  {
+   "word": "technical",
+   "translation": "تقني",
+   "level": "B2"
+  },
+  {
+   "word": "heading",
+   "translation": "عنوان فرعي",
+   "level": "B2"
+  },
+  {
+   "word": "investigation",
+   "translation": "تحقيق",
+   "level": "B2"
+  },
+  {
+   "word": "cage",
+   "translation": "قفص",
+   "level": "B2"
+  },
+  {
+   "word": "sink",
+   "translation": "يغوص، يغرق",
+   "level": "B2"
+  },
+  {
+   "word": "lately",
+   "translation": "مؤخراً",
+   "level": "B2"
+  },
+  {
+   "word": "management",
+   "translation": "إدارة",
+   "level": "B2"
+  },
+  {
+   "word": "host",
+   "translation": "يستضيف",
+   "level": "B2"
+  },
+  {
+   "word": "review",
+   "translation": "مراجعة وتقييم",
+   "level": "B2"
+  },
+  {
+   "word": "target",
+   "translation": "هدف مستهدف",
+   "level": "B2"
+  },
+  {
+   "word": "ensure",
+   "translation": "يضمن ويتأكد",
+   "level": "B2"
+  },
+  {
+   "word": "engineering",
+   "translation": "الهندسة",
+   "level": "B1"
+  },
+  {
+   "word": "preposition",
+   "translation": "حرف جر",
+   "level": "B1"
+  },
+  {
+   "word": "movement",
+   "translation": "حركة",
+   "level": "B1"
+  },
+  {
+   "word": "engine",
+   "translation": "محرك",
+   "level": "B1"
+  },
+  {
+   "word": "basic",
+   "translation": "أساسي",
+   "level": "B1"
+  },
+  {
+   "word": "classic",
+   "translation": "تقليدي، كلاسيكي",
+   "level": "B1"
+  },
+  {
+   "word": "architect",
+   "translation": "مهندس معماري",
+   "level": "B1"
+  },
+  {
+   "word": "construction",
+   "translation": "بناء، تشييد",
+   "level": "B1"
+  },
+  {
+   "word": "pyramid",
+   "translation": "هرم",
+   "level": "B1"
+  },
+  {
+   "word": "architecture",
+   "translation": "العمارة",
+   "level": "B1"
+  },
+  {
+   "word": "practical",
+   "translation": "عملي",
+   "level": "B1"
+  },
+  {
+   "word": "cotton",
+   "translation": "قطن",
+   "level": "B1"
+  },
+  {
+   "word": "production",
+   "translation": "إنتاج",
+   "level": "B1"
+  },
+  {
+   "word": "function",
+   "translation": "وظيفة",
+   "level": "B1"
+  },
+  {
+   "word": "chemical",
+   "translation": "كيميائي",
+   "level": "B1"
+  },
+  {
+   "word": "electrical",
+   "translation": "كهربائي (هندسياً)",
+   "level": "B1"
+  },
+  {
+   "word": "aircraft",
+   "translation": "طائرة، طائرات",
+   "level": "B1"
+  },
+  {
+   "word": "spaceship",
+   "translation": "مركبة فضائية",
+   "level": "B1"
+  },
+  {
+   "word": "brilliant",
+   "translation": "لامع، نابغ",
+   "level": "B1"
+  },
+  {
+   "word": "whatever",
+   "translation": "أياً كان",
+   "level": "B1"
+  },
+  {
+   "word": "lift",
+   "translation": "يحمل لأعلى",
+   "level": "B1"
+  },
+  {
+   "word": "equipment",
+   "translation": "معدّات",
+   "level": "B1"
+  },
+  {
+   "word": "consist",
+   "translation": "يتألف",
+   "level": "B1"
+  },
+  {
+   "word": "chain",
+   "translation": "سلسلة (معدنية)",
+   "level": "B1"
+  },
+  {
+   "word": "pull",
+   "translation": "يسحب",
+   "level": "B1"
+  },
+  {
+   "word": "depend",
+   "translation": "يعتمد",
+   "level": "B1"
+  },
+  {
+   "word": "web",
+   "translation": "الشبكة",
+   "level": "B1"
+  },
+  {
+   "word": "error",
+   "translation": "غلطة",
+   "level": "B1"
+  },
+  {
+   "word": "tyre",
+   "translation": "إطار السيارة",
+   "level": "B1"
+  },
+  {
+   "word": "destroy",
+   "translation": "يدمّر",
+   "level": "B1"
+  },
+  {
+   "word": "stage",
+   "translation": "خشبة المسرح",
+   "level": "B1"
+  },
+  {
+   "word": "perfectly",
+   "translation": "تماماً، على أكمل وجه",
+   "level": "B1"
+  },
+  {
+   "word": "sign",
+   "translation": "لافتة",
+   "level": "B1"
+  },
+  {
+   "word": "repair",
+   "translation": "يصلح",
+   "level": "B1"
+  },
+  {
+   "word": "curtain",
+   "translation": "ستارة",
+   "level": "B1"
+  },
+  {
+   "word": "afford",
+   "translation": "يقدر على تكلفة",
+   "level": "B1"
+  },
+  {
+   "word": "shoulder",
+   "translation": "كتف",
+   "level": "B1"
+  },
+  {
+   "word": "licence",
+   "translation": "رخصة",
+   "level": "B1"
+  },
+  {
+   "word": "electricity",
+   "translation": "كهرباء",
+   "level": "B1"
+  },
+  {
+   "word": "fight",
+   "translation": "شجار",
+   "level": "B1"
+  },
+  {
+   "word": "mechanic",
+   "translation": "ميكانيكي (عامل)",
+   "level": "B1"
+  },
+  {
+   "word": "ordinary",
+   "translation": "عادي",
+   "level": "B1"
+  },
+  {
+   "word": "serve",
+   "translation": "يقدّم",
+   "level": "B1"
+  },
+  {
+   "word": "perhaps",
+   "translation": "ربما",
+   "level": "B1"
+  },
+  {
+   "word": "private",
+   "translation": "خاص (غير حكومي)",
+   "level": "B1"
+  },
+  {
+   "word": "physics",
+   "translation": "فيزياء",
+   "level": "B1"
+  },
+  {
+   "word": "workplace",
+   "translation": "مكان العمل",
+   "level": "B1"
+  },
+  {
+   "word": "appear",
+   "translation": "يظهر",
+   "level": "B1"
+  },
+  {
+   "word": "assistant",
+   "translation": "مساعد",
+   "level": "B1"
+  },
+  {
+   "word": "whose",
+   "translation": "الذي له",
+   "level": "B1"
+  },
+  {
+   "word": "divide",
+   "translation": "يقسّم",
+   "level": "B1"
+  },
+  {
+   "word": "firstly",
+   "translation": "أولاً",
+   "level": "B1"
+  },
+  {
+   "word": "meter",
+   "translation": "مقياس، عدّاد",
+   "level": "B1"
+  },
+  {
+   "word": "injure",
+   "translation": "يصيب بأذى",
+   "level": "B1"
+  },
+  {
+   "word": "printing",
+   "translation": "طباعة",
+   "level": "B1"
+  },
+  {
+   "word": "site",
+   "translation": "موقع العمل",
+   "level": "B1"
+  },
+  {
+   "word": "knock",
+   "translation": "يطرق",
+   "level": "B1"
+  },
+  {
+   "word": "crime",
+   "translation": "جريمة",
+   "level": "B1"
+  },
+  {
+   "word": "push",
+   "translation": "يدفع",
+   "level": "B1"
+  },
+  {
+   "word": "persuade",
+   "translation": "يقنع",
+   "level": "B1"
+  },
+  {
+   "word": "garage",
+   "translation": "ورشة السيارات",
+   "level": "B1"
+  },
+  {
+   "word": "burn",
+   "translation": "يحرق",
+   "level": "B1"
+  },
+  {
+   "word": "butcher",
+   "translation": "جزار",
+   "level": "B1"
+  },
+  {
+   "word": "respond",
+   "translation": "يستجيب",
+   "level": "B1"
+  },
+  {
+   "word": "cancer",
+   "translation": "سرطان",
+   "level": "B1"
+  },
+  {
+   "word": "visa",
+   "translation": "تأشيرة",
+   "level": "B1"
+  },
+  {
+   "word": "international",
+   "translation": "دولي",
+   "level": "B1"
+  },
+  {
+   "word": "routine",
+   "translation": "روتين",
+   "level": "B1"
+  },
+  {
+   "word": "alarm",
+   "translation": "منبّه",
+   "level": "B1"
+  },
+  {
+   "word": "responsible",
+   "translation": "مسؤول",
+   "level": "B1"
+  },
+  {
+   "word": "deliver",
+   "translation": "يسلّم",
+   "level": "B1"
+  },
+  {
+   "word": "package",
+   "translation": "حزمة",
+   "level": "B1"
+  },
+  {
+   "word": "attend",
+   "translation": "يحضر",
+   "level": "B1"
+  },
+  {
+   "word": "typical",
+   "translation": "معتاد، نموذجي",
+   "level": "B1"
+  },
+  {
+   "word": "strongly",
+   "translation": "بقوة",
+   "level": "B1"
+  },
+  {
+   "word": "performance",
+   "translation": "أداء، تنفيذ",
+   "level": "B1"
+  },
+  {
+   "word": "recently",
+   "translation": "حديثاً",
+   "level": "A2"
+  },
+  {
+   "word": "solve",
+   "translation": "يحل",
+   "level": "A2"
+  },
+  {
+   "word": "wheel",
+   "translation": "عجلة",
+   "level": "A2"
+  },
+  {
+   "word": "along",
+   "translation": "مع، على طول",
+   "level": "A2"
+  },
+  {
+   "word": "wind",
+   "translation": "رياح",
+   "level": "A2"
+  },
+  {
+   "word": "industry",
+   "translation": "صناعة",
+   "level": "A2"
+  },
+  {
+   "word": "abroad",
+   "translation": "خارج البلاد",
+   "level": "A2"
+  },
+  {
+   "word": "space",
+   "translation": "فضاء",
+   "level": "A2"
+  },
+  {
+   "word": "mind",
+   "translation": "عقل",
+   "level": "A2"
+  },
+  {
+   "word": "still",
+   "translation": "ما زال",
+   "level": "A2"
+  },
+  {
+   "word": "piece",
+   "translation": "قطعة",
+   "level": "A2"
+  },
+  {
+   "word": "stone",
+   "translation": "حجر",
+   "level": "A2"
+  },
+  {
+   "word": "against",
+   "translation": "ضد، مستنداً إلى",
+   "level": "A2"
+  },
+  {
+   "word": "pocket",
+   "translation": "جيب",
+   "level": "A2"
+  },
+  {
+   "word": "slowly",
+   "translation": "ببطء",
+   "level": "A2"
+  },
+  {
+   "word": "boot",
+   "translation": "حذاء طويل",
+   "level": "A2"
+  },
+  {
+   "word": "carpet",
+   "translation": "سجادة",
+   "level": "A2"
+  },
+  {
+   "word": "almost",
+   "translation": "تقريباً",
+   "level": "A2"
+  },
+  {
+   "word": "paint",
+   "translation": "يدهن",
+   "level": "A2"
+  },
+  {
+   "word": "bill",
+   "translation": "فاتورة",
+   "level": "A2"
+  },
+  {
+   "word": "factory",
+   "translation": "مصنع",
+   "level": "A2"
+  },
+  {
+   "word": "nationality",
+   "translation": "جنسية",
+   "level": "A2"
+  },
+  {
+   "word": "reason",
+   "translation": "سبب",
+   "level": "A2"
+  },
+  {
+   "word": "temperature",
+   "translation": "درجة الحرارة",
+   "level": "A2"
+  },
+  {
+   "word": "deep",
+   "translation": "عميق، معمّق",
+   "level": "A2"
+  },
+  {
+   "word": "monkey",
+   "translation": "قرد",
+   "level": "A2"
+  },
+  {
+   "word": "jump",
+   "translation": "يقفز",
+   "level": "A2"
+  },
+  {
+   "word": "lake",
+   "translation": "بحيرة",
+   "level": "A2"
+  },
+  {
+   "word": "sand",
+   "translation": "رمل",
+   "level": "A2"
+  },
+  {
+   "word": "bakery",
+   "translation": "مخبز",
+   "level": "A2"
+  },
+  {
+   "word": "fire",
+   "translation": "نار",
+   "level": "A2"
+  },
+  {
+   "word": "hairdresser",
+   "translation": "مصفف شعر",
+   "level": "A2"
+  },
+  {
+   "word": "across",
+   "translation": "عبر",
+   "level": "A2"
+  },
+  {
+   "word": "himself",
+   "translation": "نفسه",
+   "level": "A2"
+  },
+  {
+   "word": "mine",
+   "translation": "الخاص بي",
+   "level": "A2"
+  },
+  {
+   "word": "borrow",
+   "translation": "يستعير",
+   "level": "A2"
+  },
+  {
+   "word": "lend",
+   "translation": "يعير",
+   "level": "A2"
+  },
+  {
+   "word": "near",
+   "translation": "قريب من",
+   "level": "A1"
+  },
+  {
+   "word": "east",
+   "translation": "شرق",
+   "level": "A1"
+  },
+  {
+   "word": "eleventh",
+   "translation": "الحادي عشر",
+   "level": "A1"
+  },
+  {
+   "word": "plane",
+   "translation": "طائرة ركاب",
+   "level": "A1"
+  },
+  {
+   "word": "chair",
+   "translation": "كرسي",
+   "level": "A1"
+  },
+  {
+   "word": "bedroom",
+   "translation": "غرفة نوم",
+   "level": "A1"
+  },
+  {
+   "word": "actor",
+   "translation": "ممثل",
+   "level": "A1"
+  },
+  {
+   "word": "boy",
+   "translation": "صبي",
+   "level": "A1"
+  },
+  {
+   "word": "shoe",
+   "translation": "حذاء",
+   "level": "A1"
+  },
+  {
+   "word": "clock",
+   "translation": "ساعة حائط",
+   "level": "A1"
+  },
+  {
+   "word": "expensive",
+   "translation": "غالي الثمن",
+   "level": "A1"
+  },
+  {
+   "word": "bag",
+   "translation": "حقيبة",
+   "level": "A1"
+  },
+  {
+   "word": "glasses",
+   "translation": "نظارات",
+   "level": "A1"
+  },
+  {
+   "word": "hair",
+   "translation": "شعر",
+   "level": "A1"
+  },
+  {
+   "word": "cafe",
+   "translation": "مقهى",
+   "level": "A1"
+  },
+  {
+   "word": "meal",
+   "translation": "وجبة",
+   "level": "A1"
+  },
+  {
+   "word": "cook",
+   "translation": "طاهٍ، يطبخ",
+   "level": "A1"
+  },
+  {
+   "word": "restaurant",
+   "translation": "مطعم",
+   "level": "A1"
+  },
+  {
+   "word": "dinner",
+   "translation": "عشاء",
+   "level": "A1"
+  },
+  {
+   "word": "grandfather",
+   "translation": "جد",
+   "level": "A1"
+  },
+  {
+   "word": "list",
+   "translation": "قائمة",
+   "level": "A1"
+  },
+  {
+   "word": "animal",
+   "translation": "حيوان",
+   "level": "A1"
+  },
+  {
+   "word": "meat",
+   "translation": "لحم",
+   "level": "A1"
+  },
+  {
+   "word": "classmate",
+   "translation": "زميل الصف",
+   "level": "A1"
+  },
+  {
+   "word": "fish",
+   "translation": "سمك، يصطاد السمك",
+   "level": "A1"
+  },
+  {
+   "word": "ask over",
+   "translation": "يدعو إلى بيته",
+   "level": "Phrasal verb"
+  },
+  {
+   "word": "check in (with)",
+   "translation": "يتواصل للمتابعة",
+   "level": "Phrasal verb"
+  },
+  {
+   "word": "check over",
+   "translation": "يفحص بدقة",
+   "level": "Phrasal verb"
+  },
+  {
+   "word": "close out",
+   "translation": "يُنهي، يُغلق المهام",
+   "level": "Phrasal verb"
+  },
+  {
+   "word": "come up against",
+   "translation": "يصطدم بصعوبة",
+   "level": "Phrasal verb"
+  },
+  {
+   "word": "cut off",
+   "translation": "يقطع (الخدمة)",
+   "level": "Phrasal verb"
+  },
+  {
+   "word": "drive into",
+   "translation": "يدقّ في، يُدخل بالضرب",
+   "level": "Phrasal verb"
+  },
+  {
+   "word": "eat away (at)",
+   "translation": "يُتلف تدريجياً",
+   "level": "Phrasal verb"
+  },
+  {
+   "word": "fence off",
+   "translation": "يسيّج ليمنع الدخول",
+   "level": "Phrasal verb"
+  },
+  {
+   "word": "find out",
+   "translation": "يعثر على، يكتشف",
+   "level": "Phrasal verb"
+  },
+  {
+   "word": "go off",
+   "translation": "يرنّ (المنبّه)",
+   "level": "Phrasal verb"
+  },
+  {
+   "word": "hold back",
+   "translation": "يتحفّظ، يمتنع",
+   "level": "Phrasal verb"
+  },
+  {
+   "word": "jack up",
+   "translation": "يرفع برافعة",
+   "level": "Phrasal verb"
+  },
+  {
+   "word": "pull down",
+   "translation": "يهدم",
+   "level": "Phrasal verb"
+  },
+  {
+   "word": "put oneself out",
+   "translation": "يتكبّد العناء",
+   "level": "Phrasal verb"
+  },
+  {
+   "word": "shore up",
+   "translation": "يدعم ويُسند",
+   "level": "Phrasal verb"
+  },
+  {
+   "word": "take away",
+   "translation": "يسحب، يأخذ",
+   "level": "Phrasal verb"
+  },
+  {
+   "word": "concerned with",
+   "translation": "يُعنى بـ",
+   "level": "Phrasal verb"
+  },
+  {
+   "word": "consist of",
+   "translation": "يتكون من",
+   "level": "Phrasal verb"
+  },
+  {
+   "word": "crash into",
+   "translation": "يصطدم بـ",
+   "level": "Phrasal verb"
+  },
+  {
+   "word": "depend on",
+   "translation": "يعتمد على",
+   "level": "Phrasal verb"
+  },
+  {
+   "word": "familiar with",
+   "translation": "ملمّ بـ",
+   "level": "Phrasal verb"
+  },
+  {
+   "word": "knock at",
+   "translation": "يطرق على",
+   "level": "Phrasal verb"
+  },
+  {
+   "word": "related to",
+   "translation": "متعلق بـ",
+   "level": "Phrasal verb"
+  },
+  {
+   "word": "responsible for",
+   "translation": "مسؤول عن",
+   "level": "Phrasal verb"
+  },
+  {
+   "word": "3D printing",
+   "translation": "الطباعة ثلاثية الأبعاد",
+   "level": "Term"
+  },
+  {
+   "word": "as a rule",
+   "translation": "كقاعدة عامة",
+   "level": "Term"
+  },
+  {
+   "word": "at the same time",
+   "translation": "في الوقت نفسه",
+   "level": "Term"
+  },
+  {
+   "word": "come true",
+   "translation": "يتحقق",
+   "level": "Term"
+  },
+  {
+   "word": "cotton gin",
+   "translation": "محلج القطن",
+   "level": "Term"
+  },
+  {
+   "word": "day after day",
+   "translation": "يوماً بعد يوم",
+   "level": "Term"
+  },
+  {
+   "word": "driving licence",
+   "translation": "رخصة قيادة",
+   "level": "Term"
+  },
+  {
+   "word": "fast food",
+   "translation": "وجبات سريعة",
+   "level": "Term"
+  },
+  {
+   "word": "foundation stone",
+   "translation": "حجر الأساس",
+   "level": "Term"
+  },
+  {
+   "word": "give birth to",
+   "translation": "يؤدي إلى ولادة",
+   "level": "Term"
+  },
+  {
+   "word": "give rise to",
+   "translation": "يتسبب في نشوء",
+   "level": "Term"
+  },
+  {
+   "word": "go bust",
+   "translation": "يُفلس (عامية)",
+   "level": "Term"
+  },
+  {
+   "word": "in cooperation with",
+   "translation": "بالتعاون مع",
+   "level": "Term"
+  },
+  {
+   "word": "in short",
+   "translation": "باختصار",
+   "level": "Term"
+  },
+  {
+   "word": "in turn",
+   "translation": "بدوره",
+   "level": "Term"
+  },
+  {
+   "word": "make a fortune",
+   "translation": "يجني ثروة",
+   "level": "Term"
+  },
+  {
+   "word": "make up one’s mind",
+   "translation": "يحسم أمره",
+   "level": "Term"
+  },
+  {
+   "word": "make use of",
+   "translation": "يستفيد من",
+   "level": "Term"
+  },
+  {
+   "word": "mass production",
+   "translation": "الإنتاج بالجملة",
+   "level": "Term"
+  },
+  {
+   "word": "outer space",
+   "translation": "الفضاء الخارجي",
+   "level": "Term"
+  },
+  {
+   "word": "past participle",
+   "translation": "التصريف الثالث",
+   "level": "Term"
+  },
+  {
+   "word": "point of view",
+   "translation": "وجهة نظر",
+   "level": "Term"
+  },
+  {
+   "word": "prepositions of movement",
+   "translation": "حروف جر الحركة",
+   "level": "Term"
+  },
+  {
+   "word": "public health",
+   "translation": "الصحة العامة",
+   "level": "Term"
+  },
+  {
+   "word": "quality of life",
+   "translation": "جودة الحياة",
+   "level": "Term"
+  },
+  {
+   "word": "research centre",
+   "translation": "مركز أبحاث",
+   "level": "Term"
+  },
+  {
+   "word": "search engine",
+   "translation": "محرك بحث",
+   "level": "Term"
+  },
+  {
+   "word": "spinning wheel",
+   "translation": "دولاب الغزل",
+   "level": "Term"
+  },
+  {
+   "word": "That’s what you say",
+   "translation": "هذا رأيك أنت",
+   "level": "Term"
+  },
+  {
+   "word": "to a great extent",
+   "translation": "إلى حد كبير",
+   "level": "Term"
+  },
+  {
+   "word": "treatment course",
+   "translation": "مسار العلاج",
+   "level": "Term"
+  },
+  {
+   "word": "water wheel",
+   "translation": "الناعورة، دولاب الماء",
+   "level": "Term"
+  },
+  {
+   "word": "well-paid",
+   "translation": "أجره جيد",
+   "level": "Term"
+  },
+  {
+   "word": "What about...?",
+   "translation": "ما رأيك بـ...؟",
+   "level": "Term"
+  },
+  {
+   "word": "wind pump",
+   "translation": "مضخة هوائية",
+   "level": "Term"
+  }
+ ],
+ "tables": []
+}
