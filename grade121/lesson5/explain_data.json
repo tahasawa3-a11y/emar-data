@@ -1,0 +1,1190 @@
+{
+ "vocabulary": [
+  {
+   "word": "voiced",
+   "translation": "مجهور (صوت)",
+   "level": "C2"
+  },
+  {
+   "word": "voiceless",
+   "translation": "مهموس",
+   "level": "C2"
+  },
+  {
+   "word": "repression",
+   "translation": "قمع",
+   "level": "C2"
+  },
+  {
+   "word": "inherently",
+   "translation": "بطبيعته",
+   "level": "C2"
+  },
+  {
+   "word": "obligatory",
+   "translation": "إلزامي",
+   "level": "C2"
+  },
+  {
+   "word": "zigzag",
+   "translation": "متعرج",
+   "level": "C2"
+  },
+  {
+   "word": "affirm",
+   "translation": "يؤكد رسمياً",
+   "level": "C2"
+  },
+  {
+   "word": "amplify",
+   "translation": "يوسّع، يضخّم",
+   "level": "C2"
+  },
+  {
+   "word": "covenant",
+   "translation": "عهد، ميثاق",
+   "level": "C2"
+  },
+  {
+   "word": "violation",
+   "translation": "انتهاك",
+   "level": "C1"
+  },
+  {
+   "word": "discrimination",
+   "translation": "تمييز",
+   "level": "C1"
+  },
+  {
+   "word": "discriminate",
+   "translation": "يميّز ضد",
+   "level": "C1"
+  },
+  {
+   "word": "restraint",
+   "translation": "قيد",
+   "level": "C1"
+  },
+  {
+   "word": "legislation",
+   "translation": "تشريع",
+   "level": "C1"
+  },
+  {
+   "word": "assurance",
+   "translation": "ضمانة، تأكيد",
+   "level": "C1"
+  },
+  {
+   "word": "liberty",
+   "translation": "حرية",
+   "level": "C1"
+  },
+  {
+   "word": "citizenship",
+   "translation": "مواطَنة",
+   "level": "C1"
+  },
+  {
+   "word": "unjust",
+   "translation": "ظالم",
+   "level": "C1"
+  },
+  {
+   "word": "obligation",
+   "translation": "التزام",
+   "level": "C1"
+  },
+  {
+   "word": "necessity",
+   "translation": "ضرورة",
+   "level": "C1"
+  },
+  {
+   "word": "vocal",
+   "translation": "صوتي",
+   "level": "C1"
+  },
+  {
+   "word": "cord",
+   "translation": "حبل، وتر",
+   "level": "C1"
+  },
+  {
+   "word": "vibrate",
+   "translation": "يهتز",
+   "level": "C1"
+  },
+  {
+   "word": "ash",
+   "translation": "رماد",
+   "level": "C1"
+  },
+  {
+   "word": "mandatory",
+   "translation": "إجباري",
+   "level": "C1"
+  },
+  {
+   "word": "vocational",
+   "translation": "مهني",
+   "level": "C1"
+  },
+  {
+   "word": "adhere",
+   "translation": "يلتزم",
+   "level": "C1"
+  },
+  {
+   "word": "segment",
+   "translation": "شريحة",
+   "level": "C1"
+  },
+  {
+   "word": "universal",
+   "translation": "عالمي",
+   "level": "C1"
+  },
+  {
+   "word": "well-being",
+   "translation": "رفاه",
+   "level": "C1"
+  },
+  {
+   "word": "entitle",
+   "translation": "يخوّل",
+   "level": "C1"
+  },
+  {
+   "word": "distinction",
+   "translation": "تفرقة، تميّز",
+   "level": "C1"
+  },
+  {
+   "word": "meaningful",
+   "translation": "ذو معنى",
+   "level": "C1"
+  },
+  {
+   "word": "institution",
+   "translation": "مؤسسة",
+   "level": "C1"
+  },
+  {
+   "word": "enhance",
+   "translation": "يعزز",
+   "level": "C1"
+  },
+  {
+   "word": "horizon",
+   "translation": "أفق",
+   "level": "C1"
+  },
+  {
+   "word": "dignity",
+   "translation": "كرامة",
+   "level": "C1"
+  },
+  {
+   "word": "declaration",
+   "translation": "إعلان",
+   "level": "C1"
+  },
+  {
+   "word": "stem",
+   "translation": "ينبع",
+   "level": "C1"
+  },
+  {
+   "word": "mankind",
+   "translation": "البشرية",
+   "level": "C1"
+  },
+  {
+   "word": "best-seller",
+   "translation": "الأكثر مبيعاً",
+   "level": "C1"
+  },
+  {
+   "word": "relative",
+   "translation": "موصول (في النحو)، نسبي",
+   "level": "B2"
+  },
+  {
+   "word": "clause",
+   "translation": "جملة فرعية",
+   "level": "B2"
+  },
+  {
+   "word": "trial",
+   "translation": "محاكمة",
+   "level": "B2"
+  },
+  {
+   "word": "deny",
+   "translation": "ينكر، يحرم من",
+   "level": "B2"
+  },
+  {
+   "word": "equality",
+   "translation": "مساواة",
+   "level": "B2"
+  },
+  {
+   "word": "facility",
+   "translation": "مرفق",
+   "level": "B2"
+  },
+  {
+   "word": "democracy",
+   "translation": "ديمقراطية",
+   "level": "B2"
+  },
+  {
+   "word": "contrast",
+   "translation": "تباين",
+   "level": "B2"
+  },
+  {
+   "word": "secure",
+   "translation": "يؤمّن",
+   "level": "B2"
+  },
+  {
+   "word": "basis",
+   "translation": "أساس",
+   "level": "B2"
+  },
+  {
+   "word": "traditionally",
+   "translation": "تقليدياً",
+   "level": "B2"
+  },
+  {
+   "word": "lifetime",
+   "translation": "فترة الحياة",
+   "level": "B2"
+  },
+  {
+   "word": "assure",
+   "translation": "يطمئن، يؤكد لـ",
+   "level": "B2"
+  },
+  {
+   "word": "primary",
+   "translation": "ابتدائي، أساسي",
+   "level": "B2"
+  },
+  {
+   "word": "minimum",
+   "translation": "الحد الأدنى",
+   "level": "B2"
+  },
+  {
+   "word": "bush",
+   "translation": "شجيرة",
+   "level": "B2"
+  },
+  {
+   "word": "assemble",
+   "translation": "يجمع، يركّب",
+   "level": "B2"
+  },
+  {
+   "word": "gentle",
+   "translation": "لطيف",
+   "level": "B2"
+  },
+  {
+   "word": "zone",
+   "translation": "منطقة محددة",
+   "level": "B2"
+  },
+  {
+   "word": "drill",
+   "translation": "مثقاب",
+   "level": "B2"
+  },
+  {
+   "word": "possession",
+   "translation": "ملكية",
+   "level": "B2"
+  },
+  {
+   "word": "bodyguard",
+   "translation": "حارس شخصي",
+   "level": "B2"
+  },
+  {
+   "word": "vacuum",
+   "translation": "مكنسة كهربائية، فراغ",
+   "level": "B2"
+  },
+  {
+   "word": "launderette",
+   "translation": "مغسلة عامة",
+   "level": "B2"
+  },
+  {
+   "word": "inconvenient",
+   "translation": "غير مريح",
+   "level": "B2"
+  },
+  {
+   "word": "awfully",
+   "translation": "جداً",
+   "level": "B2"
+  },
+  {
+   "word": "irresponsible",
+   "translation": "غير مسؤول",
+   "level": "B2"
+  },
+  {
+   "word": "mature",
+   "translation": "ناضج",
+   "level": "B2"
+  },
+  {
+   "word": "obey",
+   "translation": "يطيع",
+   "level": "B2"
+  },
+  {
+   "word": "surroundings",
+   "translation": "البيئة المحيطة",
+   "level": "B2"
+  },
+  {
+   "word": "sustainable",
+   "translation": "مستدام",
+   "level": "B2"
+  },
+  {
+   "word": "compulsory",
+   "translation": "إلزامي",
+   "level": "B2"
+  },
+  {
+   "word": "element",
+   "translation": "عنصر",
+   "level": "B2"
+  },
+  {
+   "word": "schedule",
+   "translation": "جدول، برنامج",
+   "level": "B2"
+  },
+  {
+   "word": "poverty",
+   "translation": "فقر",
+   "level": "B2"
+  },
+  {
+   "word": "exception",
+   "translation": "استثناء",
+   "level": "B2"
+  },
+  {
+   "word": "freely",
+   "translation": "بحرية",
+   "level": "B2"
+  },
+  {
+   "word": "enrol",
+   "translation": "يسجّل",
+   "level": "B2"
+  },
+  {
+   "word": "philosophy",
+   "translation": "فلسفة",
+   "level": "B2"
+  },
+  {
+   "word": "promote",
+   "translation": "يروّج، يعزز",
+   "level": "B2"
+  },
+  {
+   "word": "adopt",
+   "translation": "يتبنى",
+   "level": "B2"
+  },
+  {
+   "word": "beneficial",
+   "translation": "مفيد",
+   "level": "B2"
+  },
+  {
+   "word": "accessible",
+   "translation": "متاح الوصول إليه",
+   "level": "B2"
+  },
+  {
+   "word": "strengthen",
+   "translation": "يقوّي",
+   "level": "B2"
+  },
+  {
+   "word": "declare",
+   "translation": "يعلن",
+   "level": "B2"
+  },
+  {
+   "word": "demand",
+   "translation": "يتطلب، يطالب",
+   "level": "B2"
+  },
+  {
+   "word": "non-essential",
+   "translation": "غير أساسي",
+   "level": "B2"
+  },
+  {
+   "word": "distinguish",
+   "translation": "يفرّق",
+   "level": "B2"
+  },
+  {
+   "word": "shelter",
+   "translation": "مأوى",
+   "level": "B2"
+  },
+  {
+   "word": "lottery",
+   "translation": "يانصيب",
+   "level": "B2"
+  },
+  {
+   "word": "anniversary",
+   "translation": "ذكرى سنوية",
+   "level": "B2"
+  },
+  {
+   "word": "oppose",
+   "translation": "يعارض",
+   "level": "B2"
+  },
+  {
+   "word": "complaint",
+   "translation": "شكوى",
+   "level": "B1"
+  },
+  {
+   "word": "complain",
+   "translation": "يشتكي",
+   "level": "B1"
+  },
+  {
+   "word": "vote",
+   "translation": "يصوّت",
+   "level": "B1"
+  },
+  {
+   "word": "election",
+   "translation": "انتخابات",
+   "level": "B1"
+  },
+  {
+   "word": "guilty",
+   "translation": "مذنب",
+   "level": "B1"
+  },
+  {
+   "word": "freedom",
+   "translation": "حرية",
+   "level": "B1"
+  },
+  {
+   "word": "simply",
+   "translation": "ببساطة",
+   "level": "B1"
+  },
+  {
+   "word": "legal",
+   "translation": "قانوني",
+   "level": "B1"
+  },
+  {
+   "word": "political",
+   "translation": "سياسي",
+   "level": "B1"
+  },
+  {
+   "word": "citizen",
+   "translation": "مواطن",
+   "level": "B1"
+  },
+  {
+   "word": "equal",
+   "translation": "متساوٍ",
+   "level": "B1"
+  },
+  {
+   "word": "protect",
+   "translation": "يحمي",
+   "level": "B1"
+  },
+  {
+   "word": "organisation",
+   "translation": "منظمة",
+   "level": "B1"
+  },
+  {
+   "word": "unlike",
+   "translation": "على عكس",
+   "level": "B1"
+  },
+  {
+   "word": "prevent",
+   "translation": "يمنع",
+   "level": "B1"
+  },
+  {
+   "word": "comparison",
+   "translation": "مقارنة",
+   "level": "B1"
+  },
+  {
+   "word": "urgent",
+   "translation": "عاجل",
+   "level": "B1"
+  },
+  {
+   "word": "ignore",
+   "translation": "يتجاهل",
+   "level": "B1"
+  },
+  {
+   "word": "admit",
+   "translation": "يعترف، يسمح بالدخول",
+   "level": "B1"
+  },
+  {
+   "word": "standard",
+   "translation": "معيار",
+   "level": "B1"
+  },
+  {
+   "word": "secondary",
+   "translation": "ثانوي",
+   "level": "B1"
+  },
+  {
+   "word": "educational",
+   "translation": "تعليمي",
+   "level": "B1"
+  },
+  {
+   "word": "beat",
+   "translation": "يضرب",
+   "level": "B1"
+  },
+  {
+   "word": "directly",
+   "translation": "مباشرة",
+   "level": "B1"
+  },
+  {
+   "word": "lawyer",
+   "translation": "محامٍ",
+   "level": "B1"
+  },
+  {
+   "word": "unable",
+   "translation": "غير قادر",
+   "level": "B1"
+  },
+  {
+   "word": "vowel",
+   "translation": "حرف علة",
+   "level": "B1"
+  },
+  {
+   "word": "bet",
+   "translation": "يراهن",
+   "level": "B1"
+  },
+  {
+   "word": "judge",
+   "translation": "قاضٍ",
+   "level": "B1"
+  },
+  {
+   "word": "chart",
+   "translation": "مخطط",
+   "level": "B1"
+  },
+  {
+   "word": "photocopier",
+   "translation": "آلة تصوير الوثائق",
+   "level": "B1"
+  },
+  {
+   "word": "cleaner",
+   "translation": "منظِّف، أداة تنظيف",
+   "level": "B1"
+  },
+  {
+   "word": "attack",
+   "translation": "يهاجم",
+   "level": "B1"
+  },
+  {
+   "word": "central",
+   "translation": "مركزي",
+   "level": "B1"
+  },
+  {
+   "word": "heating",
+   "translation": "تدفئة",
+   "level": "B1"
+  },
+  {
+   "word": "tap",
+   "translation": "صنبور",
+   "level": "B1"
+  },
+  {
+   "word": "bother",
+   "translation": "يزعج",
+   "level": "B1"
+  },
+  {
+   "word": "incorrect",
+   "translation": "غير صحيح",
+   "level": "B1"
+  },
+  {
+   "word": "independent",
+   "translation": "مستقل",
+   "level": "B1"
+  },
+  {
+   "word": "aware",
+   "translation": "مدرك",
+   "level": "B1"
+  },
+  {
+   "word": "behave",
+   "translation": "يتصرف",
+   "level": "B1"
+  },
+  {
+   "word": "feature",
+   "translation": "ميزة",
+   "level": "B1"
+  },
+  {
+   "word": "aim",
+   "translation": "يهدف",
+   "level": "B1"
+  },
+  {
+   "word": "charge",
+   "translation": "رسم، أجرة",
+   "level": "B1"
+  },
+  {
+   "word": "academic",
+   "translation": "أكاديمي",
+   "level": "B1"
+  },
+  {
+   "word": "staff",
+   "translation": "كادر الموظفين",
+   "level": "B1"
+  },
+  {
+   "word": "leader",
+   "translation": "قائد",
+   "level": "B1"
+  },
+  {
+   "word": "politician",
+   "translation": "سياسي (شخص)",
+   "level": "B1"
+  },
+  {
+   "word": "network",
+   "translation": "شبكة",
+   "level": "B1"
+  },
+  {
+   "word": "direct",
+   "translation": "يوجّه",
+   "level": "B1"
+  },
+  {
+   "word": "respect",
+   "translation": "احترام",
+   "level": "B1"
+  },
+  {
+   "word": "birth",
+   "translation": "ولادة",
+   "level": "B1"
+  },
+  {
+   "word": "cultural",
+   "translation": "ثقافي",
+   "level": "B1"
+  },
+  {
+   "word": "speaker",
+   "translation": "متحدث",
+   "level": "B1"
+  },
+  {
+   "word": "comma",
+   "translation": "فاصلة",
+   "level": "B1"
+  },
+  {
+   "word": "additional",
+   "translation": "إضافي",
+   "level": "B1"
+  },
+  {
+   "word": "volunteer",
+   "translation": "يتطوع",
+   "level": "B1"
+  },
+  {
+   "word": "income",
+   "translation": "دخل",
+   "level": "B1"
+  },
+  {
+   "word": "slide",
+   "translation": "شريحة عرض",
+   "level": "B1"
+  },
+  {
+   "word": "goose",
+   "translation": "إوزة",
+   "level": "B1"
+  },
+  {
+   "word": "term",
+   "translation": "فصل دراسي",
+   "level": "B1"
+  },
+  {
+   "word": "forgive",
+   "translation": "يسامح",
+   "level": "B1"
+  },
+  {
+   "word": "darling",
+   "translation": "عزيزي",
+   "level": "B1"
+  },
+  {
+   "word": "suggestion",
+   "translation": "اقتراح",
+   "level": "B1"
+  },
+  {
+   "word": "law",
+   "translation": "قانون",
+   "level": "A2"
+  },
+  {
+   "word": "duty",
+   "translation": "واجب",
+   "level": "A2"
+  },
+  {
+   "word": "alive",
+   "translation": "حي",
+   "level": "A2"
+  },
+  {
+   "word": "fair",
+   "translation": "عادل",
+   "level": "A2"
+  },
+  {
+   "word": "god",
+   "translation": "الإله",
+   "level": "A2"
+  },
+  {
+   "word": "forest",
+   "translation": "غابة",
+   "level": "A2"
+  },
+  {
+   "word": "collect",
+   "translation": "يجمع",
+   "level": "A2"
+  },
+  {
+   "word": "church",
+   "translation": "كنيسة",
+   "level": "A2"
+  },
+  {
+   "word": "copy",
+   "translation": "ينسخ، نسخة",
+   "level": "A2"
+  },
+  {
+   "word": "seat",
+   "translation": "مقعد",
+   "level": "A2"
+  },
+  {
+   "word": "madam",
+   "translation": "سيدتي",
+   "level": "A2"
+  },
+  {
+   "word": "strange",
+   "translation": "غريب",
+   "level": "A2"
+  },
+  {
+   "word": "spider",
+   "translation": "عنكبوت",
+   "level": "A2"
+  },
+  {
+   "word": "bookshop",
+   "translation": "مكتبة لبيع الكتب",
+   "level": "A2"
+  },
+  {
+   "word": "teenager",
+   "translation": "مراهق",
+   "level": "A2"
+  },
+  {
+   "word": "adventure",
+   "translation": "مغامرة",
+   "level": "A2"
+  },
+  {
+   "word": "guest",
+   "translation": "ضيف",
+   "level": "A2"
+  },
+  {
+   "word": "introduce",
+   "translation": "يعرّف (شخصاً بآخر)",
+   "level": "A2"
+  },
+  {
+   "word": "promise",
+   "translation": "يَعِد",
+   "level": "A2"
+  },
+  {
+   "word": "shout",
+   "translation": "يصرخ",
+   "level": "A2"
+  },
+  {
+   "word": "customer",
+   "translation": "زبون",
+   "level": "A2"
+  },
+  {
+   "word": "pop",
+   "translation": "موسيقا البوب",
+   "level": "A2"
+  },
+  {
+   "word": "often",
+   "translation": "غالباً",
+   "level": "A1"
+  },
+  {
+   "word": "pet",
+   "translation": "حيوان أليف",
+   "level": "A1"
+  },
+  {
+   "word": "laugh",
+   "translation": "يضحك",
+   "level": "A1"
+  },
+  {
+   "word": "sing",
+   "translation": "يغني",
+   "level": "A1"
+  },
+  {
+   "word": "January",
+   "translation": "كانون الثاني",
+   "level": "A1"
+  },
+  {
+   "word": "zoo",
+   "translation": "حديقة حيوان",
+   "level": "A1"
+  },
+  {
+   "word": "bath",
+   "translation": "حوض استحمام",
+   "level": "A1"
+  },
+  {
+   "word": "dad",
+   "translation": "بابا",
+   "level": "A1"
+  },
+  {
+   "word": "photo",
+   "translation": "صورة فوتوغرافية",
+   "level": "A1"
+  },
+  {
+   "word": "cousin",
+   "translation": "ابن العم أو الخال",
+   "level": "A1"
+  },
+  {
+   "word": "address",
+   "translation": "عنوان، يوجّه إلى",
+   "level": "A1"
+  },
+  {
+   "word": "website",
+   "translation": "موقع إلكتروني",
+   "level": "A1"
+  },
+  {
+   "word": "city",
+   "translation": "مدينة",
+   "level": "A1"
+  },
+  {
+   "word": "evening",
+   "translation": "مساء",
+   "level": "A1"
+  },
+  {
+   "word": "dress",
+   "translation": "فستان",
+   "level": "A1"
+  },
+  {
+   "word": "hot",
+   "translation": "حار",
+   "level": "A1"
+  },
+  {
+   "word": "nice",
+   "translation": "لطيف، جميل",
+   "level": "A1"
+  },
+  {
+   "word": "remember",
+   "translation": "يتذكر",
+   "level": "A1"
+  },
+  {
+   "word": "music",
+   "translation": "موسيقا",
+   "level": "A1"
+  },
+  {
+   "word": "carry around",
+   "translation": "يحمل معه",
+   "level": "Phrasal verb"
+  },
+  {
+   "word": "stop by",
+   "translation": "يمرّ بزيارة قصيرة",
+   "level": "Phrasal verb"
+  },
+  {
+   "word": "get rid of",
+   "translation": "يتخلص من",
+   "level": "Phrasal verb"
+  },
+  {
+   "word": "take care of",
+   "translation": "يعتني بـ",
+   "level": "Phrasal verb"
+  },
+  {
+   "word": "adhere to",
+   "translation": "يلتزم بـ",
+   "level": "Phrasal verb"
+  },
+  {
+   "word": "discriminate against",
+   "translation": "يميّز ضد",
+   "level": "Phrasal verb"
+  },
+  {
+   "word": "entitled to",
+   "translation": "له الحق في",
+   "level": "Phrasal verb"
+  },
+  {
+   "word": "lie in",
+   "translation": "يكمن في",
+   "level": "Phrasal verb"
+  },
+  {
+   "word": "stem from",
+   "translation": "ينبع من",
+   "level": "Phrasal verb"
+  },
+  {
+   "word": "human rights",
+   "translation": "حقوق الإنسان",
+   "level": "Term"
+  },
+  {
+   "word": "civil rights",
+   "translation": "الحقوق المدنية",
+   "level": "Term"
+  },
+  {
+   "word": "civil liberties",
+   "translation": "الحريات المدنية",
+   "level": "Term"
+  },
+  {
+   "word": "the right to vote",
+   "translation": "حق التصويت",
+   "level": "Term"
+  },
+  {
+   "word": "fair trial",
+   "translation": "محاكمة عادلة",
+   "level": "Term"
+  },
+  {
+   "word": "in other words",
+   "translation": "بعبارة أخرى",
+   "level": "Term"
+  },
+  {
+   "word": "in contrast to",
+   "translation": "على النقيض من",
+   "level": "Term"
+  },
+  {
+   "word": "beat around the bush",
+   "translation": "يلفّ ويدور",
+   "level": "Term"
+  },
+  {
+   "word": "an act of God",
+   "translation": "قضاء وقدر",
+   "level": "Term"
+  },
+  {
+   "word": "break the law",
+   "translation": "يخالف القانون",
+   "level": "Term"
+  },
+  {
+   "word": "assemble a case",
+   "translation": "يجمع الأدلة لقضية",
+   "level": "Term"
+  },
+  {
+   "word": "by the book",
+   "translation": "وفق القواعد تماماً",
+   "level": "Term"
+  },
+  {
+   "word": "get to the point",
+   "translation": "يدخل في صلب الموضوع",
+   "level": "Term"
+  },
+  {
+   "word": "vocal cords",
+   "translation": "الأوتار الصوتية",
+   "level": "Term"
+  },
+  {
+   "word": "vacuum cleaner",
+   "translation": "مكنسة كهربائية",
+   "level": "Term"
+  },
+  {
+   "word": "relative pronoun",
+   "translation": "اسم الوصل",
+   "level": "Term"
+  },
+  {
+   "word": "defining clause",
+   "translation": "جملة وصل معرِّفة",
+   "level": "Term"
+  },
+  {
+   "word": "non-defining clause",
+   "translation": "جملة وصل غير معرِّفة",
+   "level": "Term"
+  },
+  {
+   "word": "what’s more",
+   "translation": "علاوة على ذلك",
+   "level": "Term"
+  },
+  {
+   "word": "it’s about time",
+   "translation": "آن الأوان",
+   "level": "Term"
+  },
+  {
+   "word": "under the weather",
+   "translation": "متوعك",
+   "level": "Term"
+  },
+  {
+   "word": "take the day off",
+   "translation": "يأخذ يوم إجازة",
+   "level": "Term"
+  },
+  {
+   "word": "hurt someone’s feelings",
+   "translation": "يجرح المشاعر",
+   "level": "Term"
+  },
+  {
+   "word": "last name",
+   "translation": "اسم العائلة",
+   "level": "Term"
+  },
+  {
+   "word": "human being",
+   "translation": "كائن بشري",
+   "level": "Term"
+  },
+  {
+   "word": "free of charge",
+   "translation": "مجاناً",
+   "level": "Term"
+  },
+  {
+   "word": "social security",
+   "translation": "الضمان الاجتماعي",
+   "level": "Term"
+  },
+  {
+   "word": "social network",
+   "translation": "شبكة اجتماعية",
+   "level": "Term"
+  },
+  {
+   "word": "the United Nations",
+   "translation": "الأمم المتحدة",
+   "level": "Term"
+  },
+  {
+   "word": "above all",
+   "translation": "قبل كل شيء",
+   "level": "Term"
+  }
+ ],
+ "tables": []
+}
