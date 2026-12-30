@@ -1,13 +1,28 @@
 {
  "vocabulary": [
   {
-   "word": "purging",
-   "translation": "التطهير، إخراج المواد الضارة من الجسم",
+   "word": "empirical",
+   "translation": "تجريبي، قائم على الخبرة",
    "level": "C2"
   },
   {
-   "word": "radiography",
-   "translation": "التصوير بالأشعة",
+   "word": "superstition",
+   "translation": "خرافة",
+   "level": "C2"
+  },
+  {
+   "word": "ailment",
+   "translation": "علّة، مرض",
+   "level": "C2"
+  },
+  {
+   "word": "mythological",
+   "translation": "أسطوري",
+   "level": "C2"
+  },
+  {
+   "word": "purging",
+   "translation": "تطهير الأمعاء، تنقية",
    "level": "C2"
   },
   {
@@ -16,33 +31,83 @@
    "level": "C2"
   },
   {
-   "word": "microscopy",
-   "translation": "الفحص المجهري",
+   "word": "radiography",
+   "translation": "التصوير الشعاعي",
    "level": "C2"
   },
   {
    "word": "physiological",
-   "translation": "فسيولوجي، متعلق بوظائف الأعضاء",
+   "translation": "فيزيولوجي، وظائفي",
    "level": "C2"
   },
   {
-   "word": "Mesopotamia",
-   "translation": "بلاد ما بين النهرين",
+   "word": "ophthalmologist",
+   "translation": "طبيب عيون",
+   "level": "C2"
+  },
+  {
+   "word": "naturopath",
+   "translation": "معالج طبيعي",
+   "level": "C2"
+  },
+  {
+   "word": "dermatologist",
+   "translation": "طبيب جلدية",
+   "level": "C2"
+  },
+  {
+   "word": "cardiologist",
+   "translation": "طبيب قلب",
+   "level": "C2"
+  },
+  {
+   "word": "allergist",
+   "translation": "طبيب حساسية",
    "level": "C2"
   },
   {
    "word": "sepsis",
-   "translation": "إنتان الدم، تسمم الدم",
+   "translation": "إنتان الدم",
    "level": "C2"
   },
   {
-   "word": "empirical",
-   "translation": "تجريبي، قائم على الخبرة",
+   "word": "incision",
+   "translation": "شق جراحي",
+   "level": "C2"
+  },
+  {
+   "word": "invasive",
+   "translation": "باضع، يتطلب شقاً",
+   "level": "C2"
+  },
+  {
+   "word": "resonance",
+   "translation": "رنين",
+   "level": "C2"
+  },
+  {
+   "word": "transfusion",
+   "translation": "نقل الدم",
+   "level": "C2"
+  },
+  {
+   "word": "anesthesia",
+   "translation": "تخدير",
+   "level": "C2"
+  },
+  {
+   "word": "marrow",
+   "translation": "نقي العظم",
+   "level": "C2"
+  },
+  {
+   "word": "medieval",
+   "translation": "من العصور الوسطى",
    "level": "C1"
   },
   {
    "word": "consecutive",
-   "translation": "متعاقب، متتالٍ",
+   "translation": "متتالٍ",
    "level": "C1"
   },
   {
@@ -51,8 +116,8 @@
    "level": "C1"
   },
   {
-   "word": "mythological",
-   "translation": "أسطوري",
+   "word": "attribute",
+   "translation": "يعزو",
    "level": "C1"
   },
   {
@@ -61,18 +126,33 @@
    "level": "C1"
   },
   {
-   "word": "groundbreaking",
-   "translation": "رائد، يُحدث تطوراً كبيراً",
+   "word": "anatomy",
+   "translation": "علم التشريح",
    "level": "C1"
   },
   {
    "word": "vaccination",
-   "translation": "التلقيح، التطعيم",
+   "translation": "تلقيح",
    "level": "C1"
   },
   {
-   "word": "respectable",
-   "translation": "محترم، يحظى بالتقدير",
+   "word": "witness",
+   "translation": "يشهد",
+   "level": "C1"
+  },
+  {
+   "word": "characterise",
+   "translation": "يتميز بـ",
+   "level": "C1"
+  },
+  {
+   "word": "subsequently",
+   "translation": "لاحقاً",
+   "level": "C1"
+  },
+  {
+   "word": "lesser",
+   "translation": "أقل",
    "level": "C1"
   },
   {
@@ -82,22 +162,112 @@
   },
   {
    "word": "formulate",
-   "translation": "يُحضّر، يضع تركيبة",
+   "translation": "يُركّب، يصوغ",
    "level": "C1"
   },
   {
-   "word": "ailment",
-   "translation": "اعتلال، وعكة صحية",
+   "word": "genetics",
+   "translation": "علم الوراثة",
    "level": "C1"
   },
   {
-   "word": "invasive",
-   "translation": "تدخّلي، يتطلب اختراق الجسم",
+   "word": "microscopy",
+   "translation": "الفحص المجهري",
    "level": "C1"
   },
   {
-   "word": "incision",
-   "translation": "شق جراحي",
+   "word": "detection",
+   "translation": "كشف",
+   "level": "C1"
+  },
+  {
+   "word": "contamination",
+   "translation": "تلوث",
+   "level": "C1"
+  },
+  {
+   "word": "purification",
+   "translation": "تنقية",
+   "level": "C1"
+  },
+  {
+   "word": "remedy",
+   "translation": "علاج",
+   "level": "C1"
+  },
+  {
+   "word": "miraculous",
+   "translation": "أشبه بمعجزة",
+   "level": "C1"
+  },
+  {
+   "word": "pneumonia",
+   "translation": "ذات الرئة",
+   "level": "C1"
+  },
+  {
+   "word": "cosmetic",
+   "translation": "تجميلي",
+   "level": "C1"
+  },
+  {
+   "word": "pediatrician",
+   "translation": "طبيب أطفال",
+   "level": "C1"
+  },
+  {
+   "word": "tonsil",
+   "translation": "لوزة",
+   "level": "C1"
+  },
+  {
+   "word": "pulse",
+   "translation": "نبض",
+   "level": "C1"
+  },
+  {
+   "word": "accredited",
+   "translation": "معتمد",
+   "level": "C1"
+  },
+  {
+   "word": "nutritional",
+   "translation": "غذائي",
+   "level": "C1"
+  },
+  {
+   "word": "acne",
+   "translation": "حب الشباب",
+   "level": "C1"
+  },
+  {
+   "word": "tease",
+   "translation": "يغيظ",
+   "level": "C1"
+  },
+  {
+   "word": "smuggle",
+   "translation": "يهرّب",
+   "level": "C1"
+  },
+  {
+   "word": "footage",
+   "translation": "تسجيل مصور",
+   "level": "C1"
+  },
+  {
+   "word": "intern",
+   "translation": "طبيب متدرب",
+   "level": "C1"
+  },
+  {
+   "word": "lockdown",
+   "translation": "إغلاق، حظر",
+   "level": "C1"
+  },
+  {
+   "word": "credible",
+   "translation": "موثوق",
    "level": "C1"
   },
   {
@@ -106,29 +276,104 @@
    "level": "C1"
   },
   {
-   "word": "embedded",
-   "translation": "مُدمج، مثبت داخل شيء",
+   "word": "insert",
+   "translation": "يُدخل",
    "level": "C1"
   },
   {
-   "word": "resonance",
-   "translation": "رنين",
+   "word": "functional",
+   "translation": "وظيفي",
    "level": "C1"
   },
   {
-   "word": "conventional",
-   "translation": "تقليدي، متعارف عليه",
+   "word": "robotic",
+   "translation": "آلي، روبوتي",
+   "level": "C1"
+  },
+  {
+   "word": "external",
+   "translation": "خارجي",
+   "level": "C1"
+  },
+  {
+   "word": "diagnose",
+   "translation": "يشخّص",
+   "level": "C1"
+  },
+  {
+   "word": "magnetic",
+   "translation": "مغناطيسي",
+   "level": "C1"
+  },
+  {
+   "word": "generate",
+   "translation": "يولّد",
+   "level": "C1"
+  },
+  {
+   "word": "involvement",
+   "translation": "إصابة، مشاركة",
+   "level": "C1"
+  },
+  {
+   "word": "flexibility",
+   "translation": "مرونة",
+   "level": "C1"
+  },
+  {
+   "word": "evolve",
+   "translation": "يتطور",
    "level": "C1"
   },
   {
    "word": "countless",
-   "translation": "لا يُحصى",
+   "translation": "لا يحصى",
    "level": "C1"
   },
   {
-   "word": "remotely",
-   "translation": "عن بُعد",
+   "word": "heal",
+   "translation": "يشفي",
    "level": "C1"
+  },
+  {
+   "word": "provider",
+   "translation": "مقدّم الخدمة",
+   "level": "C1"
+  },
+  {
+   "word": "pace",
+   "translation": "وتيرة",
+   "level": "C1"
+  },
+  {
+   "word": "paramedic",
+   "translation": "مسعف",
+   "level": "C1"
+  },
+  {
+   "word": "descriptive",
+   "translation": "وصفي",
+   "level": "C1"
+  },
+  {
+   "word": "specify",
+   "translation": "يحدد بدقة",
+   "level": "C1"
+  },
+  {
+   "word": "imply",
+   "translation": "يلمّح",
+   "level": "C1"
+  },
+  {
+   "word": "clarify",
+   "translation": "يوضّح",
+   "level": "C1"
+  },
+  {
+   "word": "author",
+   "translation": "مؤلف",
+   "level": "B2"
   },
   {
    "word": "civilization",
@@ -136,23 +381,68 @@
    "level": "B2"
   },
   {
-   "word": "superstition",
-   "translation": "خرافة، معتقد خرافي",
+   "word": "regardless",
+   "translation": "بصرف النظر",
    "level": "B2"
   },
   {
-   "word": "remedy",
-   "translation": "علاج، دواء",
+   "word": "region",
+   "translation": "منطقة، إقليم",
    "level": "B2"
   },
   {
-   "word": "bleeding",
-   "translation": "إراقة الدم، الفصد",
+   "word": "cure",
+   "translation": "يشفي، شفاء",
    "level": "B2"
   },
   {
-   "word": "priest",
-   "translation": "كاهن",
+   "word": "sickness",
+   "translation": "مرض",
+   "level": "B2"
+  },
+  {
+   "word": "herb",
+   "translation": "عشبة",
+   "level": "B2"
+  },
+  {
+   "word": "force",
+   "translation": "قوة",
+   "level": "B2"
+  },
+  {
+   "word": "thus",
+   "translation": "وهكذا",
+   "level": "B2"
+  },
+  {
+   "word": "bleed",
+   "translation": "ينزف",
+   "level": "B2"
+  },
+  {
+   "word": "root",
+   "translation": "جذر، أصل",
+   "level": "B2"
+  },
+  {
+   "word": "moreover",
+   "translation": "علاوة على ذلك",
+   "level": "B2"
+  },
+  {
+   "word": "establish",
+   "translation": "يؤسس",
+   "level": "B2"
+  },
+  {
+   "word": "wise",
+   "translation": "حكيم",
+   "level": "B2"
+  },
+  {
+   "word": "skilled",
+   "translation": "ماهر",
    "level": "B2"
   },
   {
@@ -161,23 +451,18 @@
    "level": "B2"
   },
   {
-   "word": "anatomy",
-   "translation": "علم التشريح",
-   "level": "B2"
-  },
-  {
    "word": "surgery",
-   "translation": "الجراحة",
+   "translation": "جراحة",
    "level": "B2"
   },
   {
    "word": "emerge",
-   "translation": "يظهر، ينشأ",
+   "translation": "يظهر، ينبثق",
    "level": "B2"
   },
   {
-   "word": "physician",
-   "translation": "طبيب",
+   "word": "revolution",
+   "translation": "ثورة",
    "level": "B2"
   },
   {
@@ -186,53 +471,58 @@
    "level": "B2"
   },
   {
-   "word": "nursing",
-   "translation": "التمريض",
-   "level": "B2"
-  },
-  {
    "word": "biological",
-   "translation": "بيولوجي، حيوي",
-   "level": "B2"
-  },
-  {
-   "word": "antibiotic",
-   "translation": "مضاد حيوي",
-   "level": "B2"
-  },
-  {
-   "word": "advancement",
-   "translation": "تقدّم، تطور",
-   "level": "B2"
-  },
-  {
-   "word": "genetics",
-   "translation": "علم الوراثة",
+   "translation": "حيوي",
    "level": "B2"
   },
   {
    "word": "contribution",
-   "translation": "مساهمة",
+   "translation": "إسهام",
    "level": "B2"
   },
   {
    "word": "pharmacy",
-   "translation": "الصيدلة",
+   "translation": "صيدلة، صيدلية",
    "level": "B2"
   },
   {
-   "word": "subsequently",
-   "translation": "لاحقاً، بعد ذلك",
+   "word": "logical",
+   "translation": "منطقي",
+   "level": "B2"
+  },
+  {
+   "word": "booklet",
+   "translation": "كُتيّب",
+   "level": "B2"
+  },
+  {
+   "word": "determine",
+   "translation": "يحدد",
+   "level": "B2"
+  },
+  {
+   "word": "component",
+   "translation": "مكوّن",
+   "level": "B2"
+  },
+  {
+   "word": "combine",
+   "translation": "يجمع، يدمج",
    "level": "B2"
   },
   {
    "word": "medication",
-   "translation": "دواء، علاج دوائي",
+   "translation": "دواء",
    "level": "B2"
   },
   {
-   "word": "technician",
-   "translation": "فني",
+   "word": "healthcare",
+   "translation": "رعاية صحية",
+   "level": "B2"
+  },
+  {
+   "word": "therapist",
+   "translation": "معالج",
    "level": "B2"
   },
   {
@@ -241,78 +531,298 @@
    "level": "B2"
   },
   {
-   "word": "detection",
-   "translation": "اكتشاف، كشف",
+   "word": "analysis",
+   "translation": "تحليل",
    "level": "B2"
   },
   {
-   "word": "breakthrough",
-   "translation": "اختراق علمي، إنجاز مهم",
+   "word": "technological",
+   "translation": "تكنولوجي",
    "level": "B2"
   },
   {
-   "word": "transplant",
-   "translation": "زراعة عضو، نقل عضو",
+   "word": "rapid",
+   "translation": "سريع",
    "level": "B2"
   },
   {
-   "word": "significant",
-   "translation": "مهم، ذو دلالة",
+   "word": "myth",
+   "translation": "أسطورة",
    "level": "B2"
   },
   {
-   "word": "ineffective",
-   "translation": "غير فعّال",
+   "word": "interruption",
+   "translation": "انقطاع",
+   "level": "B2"
+  },
+  {
+   "word": "structure",
+   "translation": "بنية",
+   "level": "B2"
+  },
+  {
+   "word": "priest",
+   "translation": "كاهن",
+   "level": "B2"
+  },
+  {
+   "word": "surgeon",
+   "translation": "جرّاح",
+   "level": "B2"
+  },
+  {
+   "word": "physician",
+   "translation": "طبيب",
+   "level": "B2"
+  },
+  {
+   "word": "specialist",
+   "translation": "أخصائي",
+   "level": "B2"
+  },
+  {
+   "word": "specialise",
+   "translation": "يتخصص",
+   "level": "B2"
+  },
+  {
+   "word": "risky",
+   "translation": "محفوف بالمخاطر",
    "level": "B2"
   },
   {
    "word": "procedure",
-   "translation": "إجراء، عملية",
+   "translation": "إجراء",
+   "level": "B2"
+  },
+  {
+   "word": "allergic",
+   "translation": "مصاب بالحساسية",
+   "level": "B2"
+  },
+  {
+   "word": "reaction",
+   "translation": "رد فعل",
+   "level": "B2"
+  },
+  {
+   "word": "refer",
+   "translation": "يُحيل، يشير",
+   "level": "B2"
+  },
+  {
+   "word": "vaccine",
+   "translation": "لقاح",
+   "level": "B2"
+  },
+  {
+   "word": "itchy",
+   "translation": "مسبب للحكة",
+   "level": "B2"
+  },
+  {
+   "word": "rash",
+   "translation": "طفح جلدي",
+   "level": "B2"
+  },
+  {
+   "word": "blurry",
+   "translation": "غير واضح الرؤية",
+   "level": "B2"
+  },
+  {
+   "word": "emphasise",
+   "translation": "يؤكد",
+   "level": "B2"
+  },
+  {
+   "word": "passive",
+   "translation": "المبني للمجهول",
+   "level": "B2"
+  },
+  {
+   "word": "threaten",
+   "translation": "يهدد",
+   "level": "B2"
+  },
+  {
+   "word": "defect",
+   "translation": "عيب",
+   "level": "B2"
+  },
+  {
+   "word": "purchase",
+   "translation": "يشتري",
+   "level": "B2"
+  },
+  {
+   "word": "manufacturer",
+   "translation": "الشركة المصنّعة",
+   "level": "B2"
+  },
+  {
+   "word": "warehouse",
+   "translation": "مستودع",
+   "level": "B2"
+  },
+  {
+   "word": "capture",
+   "translation": "يمسك، يأسر",
+   "level": "B2"
+  },
+  {
+   "word": "trap",
+   "translation": "فخ",
+   "level": "B2"
+  },
+  {
+   "word": "renovate",
+   "translation": "يرمم",
+   "level": "B2"
+  },
+  {
+   "word": "scrap",
+   "translation": "خردة",
+   "level": "B2"
+  },
+  {
+   "word": "organizer",
+   "translation": "منظّم",
+   "level": "B2"
+  },
+  {
+   "word": "exhibit",
+   "translation": "يعرض",
+   "level": "B2"
+  },
+  {
+   "word": "evidence",
+   "translation": "دليل",
+   "level": "B2"
+  },
+  {
+   "word": "committee",
+   "translation": "لجنة",
+   "level": "B2"
+  },
+  {
+   "word": "rough",
+   "translation": "هائج، قاسٍ",
+   "level": "B2"
+  },
+  {
+   "word": "parcel",
+   "translation": "طرد",
+   "level": "B2"
+  },
+  {
+   "word": "urgently",
+   "translation": "بشكل عاجل",
+   "level": "B2"
+  },
+  {
+   "word": "clerk",
+   "translation": "موظف مكتب",
+   "level": "B2"
+  },
+  {
+   "word": "shift",
+   "translation": "نوبة عمل",
+   "level": "B2"
+  },
+  {
+   "word": "isolation",
+   "translation": "عزل",
+   "level": "B2"
+  },
+  {
+   "word": "pandemic",
+   "translation": "جائحة",
+   "level": "B2"
+  },
+  {
+   "word": "spot",
+   "translation": "مكان، موقع",
+   "level": "B2"
+  },
+  {
+   "word": "reliable",
+   "translation": "يعتمد عليه",
+   "level": "B2"
+  },
+  {
+   "word": "therapy",
+   "translation": "علاج",
+   "level": "B2"
+  },
+  {
+   "word": "breakthrough",
+   "translation": "اختراق علمي",
+   "level": "B2"
+  },
+  {
+   "word": "transplant",
+   "translation": "زراعة عضو",
+   "level": "B2"
+  },
+  {
+   "word": "neat",
+   "translation": "مرتب، دقيق",
+   "level": "B2"
+  },
+  {
+   "word": "accurate",
+   "translation": "دقيق",
+   "level": "B2"
+  },
+  {
+   "word": "firmly",
+   "translation": "بإحكام",
+   "level": "B2"
+  },
+  {
+   "word": "embedded",
+   "translation": "مغروس، مدمج",
+   "level": "B2"
+  },
+  {
+   "word": "organ",
+   "translation": "عضو من الجسم",
+   "level": "B2"
+  },
+  {
+   "word": "beyond",
+   "translation": "أبعد من",
+   "level": "B2"
+  },
+  {
+   "word": "decrease",
+   "translation": "ينخفض",
    "level": "B2"
   },
   {
    "word": "overall",
-   "translation": "إجمالي، عام",
+   "translation": "إجمالي",
    "level": "B2"
   },
   {
-   "word": "electronically",
-   "translation": "إلكترونياً",
-   "level": "B2"
-  },
-  {
-   "word": "external",
-   "translation": "خارجي",
-   "level": "B2"
-  },
-  {
-   "word": "diagnose",
-   "translation": "يشخّص",
+   "word": "photographic",
+   "translation": "فوتوغرافي",
    "level": "B2"
   },
   {
    "word": "scanner",
-   "translation": "جهاز ماسح",
+   "translation": "ماسح ضوئي",
    "level": "B2"
   },
   {
-   "word": "magnetic",
-   "translation": "مغناطيسي",
+   "word": "monitor",
+   "translation": "يراقب",
    "level": "B2"
   },
   {
-   "word": "generate",
-   "translation": "يولّد، ينتج",
-   "level": "B2"
-  },
-  {
-   "word": "tissue",
-   "translation": "نسيج",
-   "level": "B2"
-  },
-  {
-   "word": "involvement",
-   "translation": "إصابة، تأثر",
+   "word": "access",
+   "translation": "يصل إلى",
    "level": "B2"
   },
   {
@@ -321,23 +831,23 @@
    "level": "B2"
   },
   {
-   "word": "robotic",
-   "translation": "آلي، روبوتي",
+   "word": "associate",
+   "translation": "يربط",
    "level": "B2"
   },
   {
-   "word": "minimally",
-   "translation": "بأقل قدر ممكن",
+   "word": "complex",
+   "translation": "معقد",
    "level": "B2"
   },
   {
-   "word": "flexibility",
-   "translation": "مرونة",
+   "word": "liver",
+   "translation": "كبد",
    "level": "B2"
   },
   {
-   "word": "recovery",
-   "translation": "تعافٍ",
+   "word": "kidney",
+   "translation": "كلية (عضو)",
    "level": "B2"
   },
   {
@@ -346,34 +856,169 @@
    "level": "B2"
   },
   {
-   "word": "evolve",
-   "translation": "يتطور",
+   "word": "besides",
+   "translation": "إلى جانب ذلك",
    "level": "B2"
   },
   {
    "word": "sensor",
-   "translation": "مستشعر، حساس",
+   "translation": "حساس",
    "level": "B2"
   },
   {
-   "word": "wireless",
-   "translation": "لاسلكي",
+   "word": "wirelessly",
+   "translation": "لاسلكياً",
+   "level": "B2"
+  },
+  {
+   "word": "currently",
+   "translation": "حالياً",
    "level": "B2"
   },
   {
    "word": "remote",
-   "translation": "بعيد، عن بُعد",
+   "translation": "عن بُعد",
    "level": "B2"
   },
   {
-   "word": "provider",
-   "translation": "مُقدّم خدمة",
+   "word": "data",
+   "translation": "بيانات",
    "level": "B2"
   },
   {
-   "word": "society",
-   "translation": "مجتمع",
-   "level": "B1"
+   "word": "ineffective",
+   "translation": "غير فعّال",
+   "level": "B2"
+  },
+  {
+   "word": "widely",
+   "translation": "على نطاق واسع",
+   "level": "B2"
+  },
+  {
+   "word": "detect",
+   "translation": "يكتشف",
+   "level": "B2"
+  },
+  {
+   "word": "fragment",
+   "translation": "شظية",
+   "level": "B2"
+  },
+  {
+   "word": "bullet",
+   "translation": "رصاصة",
+   "level": "B2"
+  },
+  {
+   "word": "stretcher",
+   "translation": "نقالة",
+   "level": "B2"
+  },
+  {
+   "word": "tissue",
+   "translation": "نسيج",
+   "level": "B2"
+  },
+  {
+   "word": "aid",
+   "translation": "إسعاف، مساعدة",
+   "level": "B2"
+  },
+  {
+   "word": "impression",
+   "translation": "انطباع",
+   "level": "B2"
+  },
+  {
+   "word": "recommendation",
+   "translation": "توصية",
+   "level": "B2"
+  },
+  {
+   "word": "concern",
+   "translation": "يتعلق بـ",
+   "level": "B2"
+  },
+  {
+   "word": "modal",
+   "translation": "فعل ناقص",
+   "level": "B2"
+  },
+  {
+   "word": "environmentalist",
+   "translation": "ناشط بيئي",
+   "level": "B2"
+  },
+  {
+   "word": "debate",
+   "translation": "يناقش، يجادل",
+   "level": "B2"
+  },
+  {
+   "word": "critical",
+   "translation": "بالغ الأهمية، حرج",
+   "level": "B2"
+  },
+  {
+   "word": "container",
+   "translation": "وعاء",
+   "level": "B2"
+  },
+  {
+   "word": "mend",
+   "translation": "يُصلح",
+   "level": "B2"
+  },
+  {
+   "word": "extend",
+   "translation": "يمدّد",
+   "level": "B2"
+  },
+  {
+   "word": "constant",
+   "translation": "مستمر",
+   "level": "B2"
+  },
+  {
+   "word": "disorder",
+   "translation": "اضطراب",
+   "level": "B2"
+  },
+  {
+   "word": "funding",
+   "translation": "تمويل",
+   "level": "B2"
+  },
+  {
+   "word": "solar",
+   "translation": "شمسي",
+   "level": "B2"
+  },
+  {
+   "word": "jail",
+   "translation": "سجن",
+   "level": "B2"
+  },
+  {
+   "word": "dairy",
+   "translation": "منتجات الألبان",
+   "level": "B2"
+  },
+  {
+   "word": "vision",
+   "translation": "رؤية، بصر",
+   "level": "B2"
+  },
+  {
+   "word": "minor",
+   "translation": "بسيط",
+   "level": "B2"
+  },
+  {
+   "word": "indicate",
+   "translation": "يشير إلى",
+   "level": "B2"
   },
   {
    "word": "culture",
@@ -381,8 +1026,8 @@
    "level": "B1"
   },
   {
-   "word": "approach",
-   "translation": "نهج، طريقة تعامل",
+   "word": "view",
+   "translation": "وجهة نظر، يرى",
    "level": "B1"
   },
   {
@@ -392,17 +1037,32 @@
   },
   {
    "word": "disease",
-   "translation": "داء، مرض",
+   "translation": "داء",
    "level": "B1"
   },
   {
-   "word": "medieval",
-   "translation": "متعلق بالعصور الوسطى",
+   "word": "nation",
+   "translation": "أمة",
+   "level": "B1"
+  },
+  {
+   "word": "religion",
+   "translation": "دين",
+   "level": "B1"
+  },
+  {
+   "word": "race",
+   "translation": "عرق، سباق",
+   "level": "B1"
+  },
+  {
+   "word": "produce",
+   "translation": "ينتج",
    "level": "B1"
   },
   {
    "word": "ancient",
-   "translation": "قديم، عتيق",
+   "translation": "قديم",
    "level": "B1"
   },
   {
@@ -416,8 +1076,8 @@
    "level": "B1"
   },
   {
-   "word": "force",
-   "translation": "قوة",
+   "word": "mostly",
+   "translation": "غالباً",
    "level": "B1"
   },
   {
@@ -426,63 +1086,33 @@
    "level": "B1"
   },
   {
-   "word": "focus",
-   "translation": "يركّز",
+   "word": "practice",
+   "translation": "ممارسة",
    "level": "B1"
   },
   {
-   "word": "cure",
-   "translation": "يعالج، علاج",
+   "word": "mainly",
+   "translation": "بشكل رئيسي",
    "level": "B1"
   },
   {
    "word": "mixture",
-   "translation": "مزيج",
+   "translation": "خليط",
    "level": "B1"
   },
   {
-   "word": "religious",
-   "translation": "ديني",
+   "word": "therefore",
+   "translation": "لذلك",
    "level": "B1"
   },
   {
-   "word": "herbal",
-   "translation": "عشبي",
+   "word": "improvement",
+   "translation": "تحسّن",
    "level": "B1"
   },
   {
-   "word": "treatment",
-   "translation": "علاج",
-   "level": "B1"
-  },
-  {
-   "word": "cost",
-   "translation": "تكلفة",
-   "level": "B1"
-  },
-  {
-   "word": "skilled",
-   "translation": "ماهر",
-   "level": "B1"
-  },
-  {
-   "word": "development",
-   "translation": "تطور",
-   "level": "B1"
-  },
-  {
-   "word": "century",
-   "translation": "قرن",
-   "level": "B1"
-  },
-  {
-   "word": "human",
-   "translation": "بشري",
-   "level": "B1"
-  },
-  {
-   "word": "machine",
-   "translation": "آلة",
+   "word": "tool",
+   "translation": "أداة",
    "level": "B1"
   },
   {
@@ -491,23 +1121,23 @@
    "level": "B1"
   },
   {
-   "word": "revolution",
-   "translation": "ثورة",
-   "level": "B1"
-  },
-  {
-   "word": "clean",
-   "translation": "نظيف",
+   "word": "addition",
+   "translation": "إضافة",
    "level": "B1"
   },
   {
    "word": "chemistry",
-   "translation": "الكيمياء",
+   "translation": "كيمياء",
    "level": "B1"
   },
   {
-   "word": "drug",
-   "translation": "عقار، دواء",
+   "word": "antibiotic",
+   "translation": "مضاد حيوي",
+   "level": "B1"
+  },
+  {
+   "word": "exact",
+   "translation": "دقيق، مضبوط",
    "level": "B1"
   },
   {
@@ -516,123 +1146,228 @@
    "level": "B1"
   },
   {
-   "word": "component",
-   "translation": "مكوّن",
+   "word": "physical",
+   "translation": "جسدي",
    "level": "B1"
   },
   {
-   "word": "combine",
-   "translation": "يدمج",
+   "word": "technician",
+   "translation": "فنّي",
    "level": "B1"
   },
   {
-   "word": "therapist",
-   "translation": "معالج",
+   "word": "due",
+   "translation": "(due to) بسبب",
    "level": "B1"
   },
   {
-   "word": "healthcare",
-   "translation": "الرعاية الصحية",
+   "word": "exist",
+   "translation": "يوجد",
    "level": "B1"
   },
   {
-   "word": "technological",
-   "translation": "تكنولوجي، تقني",
+   "word": "treatment",
+   "translation": "علاج طبي",
    "level": "B1"
   },
   {
-   "word": "analysis",
-   "translation": "تحليل",
+   "word": "act",
+   "translation": "فعل، تصرف",
    "level": "B1"
   },
   {
-   "word": "rapid",
-   "translation": "سريع",
+   "word": "remove",
+   "translation": "يزيل",
    "level": "B1"
   },
   {
-   "word": "technology",
-   "translation": "تكنولوجيا",
+   "word": "train",
+   "translation": "يدرّب",
    "level": "B1"
   },
   {
-   "word": "invention",
-   "translation": "اختراع",
+   "word": "base",
+   "translation": "يبني على، قاعدة",
    "level": "B1"
   },
   {
-   "word": "technique",
-   "translation": "تقنية، أسلوب",
+   "word": "scientific",
+   "translation": "علمي",
    "level": "B1"
   },
   {
-   "word": "alternative",
-   "translation": "بديل",
+   "word": "fully",
+   "translation": "تماماً",
    "level": "B1"
   },
   {
-   "word": "dangerous",
-   "translation": "خطير",
+   "word": "recover",
+   "translation": "يتعافى",
    "level": "B1"
   },
   {
-   "word": "possibility",
-   "translation": "احتمال، إمكانية",
+   "word": "comment",
+   "translation": "تعليق",
    "level": "B1"
   },
   {
-   "word": "historical",
-   "translation": "تاريخي",
+   "word": "account",
+   "translation": "حساب",
    "level": "B1"
   },
   {
-   "word": "challenge",
-   "translation": "تحدٍّ",
+   "word": "description",
+   "translation": "وصف",
    "level": "B1"
   },
   {
-   "word": "decade",
-   "translation": "عقد من الزمن",
+   "word": "environmental",
+   "translation": "بيئي",
    "level": "B1"
   },
   {
-   "word": "photographic",
-   "translation": "فوتوغرافي، متعلق بالتصوير",
+   "word": "allergy",
+   "translation": "حساسية",
    "level": "B1"
   },
   {
-   "word": "digital",
-   "translation": "رقمي",
+   "word": "note",
+   "translation": "يلاحظ",
    "level": "B1"
   },
   {
-   "word": "monitor",
-   "translation": "يراقب، يتابع",
+   "word": "training",
+   "translation": "تدريب",
    "level": "B1"
   },
   {
-   "word": "condition",
-   "translation": "حالة، وضع صحي",
+   "word": "pronoun",
+   "translation": "ضمير",
    "level": "B1"
   },
   {
-   "word": "surgeon",
-   "translation": "جرّاح",
+   "word": "adverb",
+   "translation": "ظرف",
    "level": "B1"
   },
   {
-   "word": "complex",
-   "translation": "معقد",
+   "word": "channel",
+   "translation": "قناة",
    "level": "B1"
   },
   {
-   "word": "organ",
-   "translation": "عضو",
+   "word": "local",
+   "translation": "محلي",
    "level": "B1"
   },
   {
-   "word": "marrow",
-   "translation": "نخاع",
+   "word": "jewellery",
+   "translation": "مجوهرات",
+   "level": "B1"
+  },
+  {
+   "word": "owner",
+   "translation": "مالك",
+   "level": "B1"
+  },
+  {
+   "word": "robber",
+   "translation": "لص",
+   "level": "B1"
+  },
+  {
+   "word": "gun",
+   "translation": "مسدس",
+   "level": "B1"
+  },
+  {
+   "word": "lock",
+   "translation": "يقفل",
+   "level": "B1"
+  },
+  {
+   "word": "unlock",
+   "translation": "يفتح القفل",
+   "level": "B1"
+  },
+  {
+   "word": "diamond",
+   "translation": "ألماس",
+   "level": "B1"
+  },
+  {
+   "word": "tie",
+   "translation": "يربط",
+   "level": "B1"
+  },
+  {
+   "word": "search",
+   "translation": "بحث",
+   "level": "B1"
+  },
+  {
+   "word": "organize",
+   "translation": "ينظم",
+   "level": "B1"
+  },
+  {
+   "word": "escape",
+   "translation": "يهرب",
+   "level": "B1"
+  },
+  {
+   "word": "illegal",
+   "translation": "غير قانوني",
+   "level": "B1"
+  },
+  {
+   "word": "examine",
+   "translation": "يفحص",
+   "level": "B1"
+  },
+  {
+   "word": "sightseeing",
+   "translation": "زيارة المعالم",
+   "level": "B1"
+  },
+  {
+   "word": "departure",
+   "translation": "مغادرة",
+   "level": "B1"
+  },
+  {
+   "word": "cancel",
+   "translation": "يلغي",
+   "level": "B1"
+  },
+  {
+   "word": "social",
+   "translation": "اجتماعي",
+   "level": "B1"
+  },
+  {
+   "word": "distance",
+   "translation": "مسافة",
+   "level": "B1"
+  },
+  {
+   "word": "separate",
+   "translation": "يفصل",
+   "level": "B1"
+  },
+  {
+   "word": "risk",
+   "translation": "خطر",
+   "level": "B1"
+  },
+  {
+   "word": "spread",
+   "translation": "ينتشر",
+   "level": "B1"
+  },
+  {
+   "word": "source",
+   "translation": "مصدر",
    "level": "B1"
   },
   {
@@ -641,53 +1376,223 @@
    "level": "B1"
   },
   {
-   "word": "hospital",
-   "translation": "مستشفى",
+   "word": "disadvantage",
+   "translation": "سلبية",
    "level": "B1"
   },
   {
-   "word": "plant",
-   "translation": "نبات",
+   "word": "wave",
+   "translation": "موجة",
+   "level": "B1"
+  },
+  {
+   "word": "fix",
+   "translation": "يثبّت، يُصلح",
+   "level": "B1"
+  },
+  {
+   "word": "damage",
+   "translation": "يُتلف",
+   "level": "B1"
+  },
+  {
+   "word": "solution",
+   "translation": "حل",
+   "level": "B1"
+  },
+  {
+   "word": "historical",
+   "translation": "تاريخي",
+   "level": "B1"
+  },
+  {
+   "word": "possibility",
+   "translation": "إمكانية",
+   "level": "B1"
+  },
+  {
+   "word": "image",
+   "translation": "صورة",
+   "level": "B1"
+  },
+  {
+   "word": "decade",
+   "translation": "عقد من الزمن",
+   "level": "B1"
+  },
+  {
+   "word": "electronic",
+   "translation": "إلكتروني",
+   "level": "B1"
+  },
+  {
+   "word": "digital",
+   "translation": "رقمي",
+   "level": "B1"
+  },
+  {
+   "word": "condition",
+   "translation": "حالة",
+   "level": "B1"
+  },
+  {
+   "word": "control",
+   "translation": "تحكم",
+   "level": "B1"
+  },
+  {
+   "word": "summary",
+   "translation": "خلاصة",
+   "level": "B1"
+  },
+  {
+   "word": "tiny",
+   "translation": "ضئيل",
+   "level": "B1"
+  },
+  {
+   "word": "advanced",
+   "translation": "متقدم",
+   "level": "B1"
+  },
+  {
+   "word": "collection",
+   "translation": "جمع",
+   "level": "B1"
+  },
+  {
+   "word": "battle",
+   "translation": "معركة",
+   "level": "B1"
+  },
+  {
+   "word": "employ",
+   "translation": "يوظّف",
+   "level": "B1"
+  },
+  {
+   "word": "operation",
+   "translation": "عملية",
+   "level": "B1"
+  },
+  {
+   "word": "device",
+   "translation": "جهاز",
+   "level": "B1"
+  },
+  {
+   "word": "bury",
+   "translation": "يدفن",
+   "level": "B1"
+  },
+  {
+   "word": "object",
+   "translation": "شيء",
+   "level": "B1"
+  },
+  {
+   "word": "purpose",
+   "translation": "غرض",
+   "level": "B1"
+  },
+  {
+   "word": "normally",
+   "translation": "عادةً",
+   "level": "B1"
+  },
+  {
+   "word": "clinic",
+   "translation": "عيادة",
+   "level": "B1"
+  },
+  {
+   "word": "government",
+   "translation": "حكومة",
+   "level": "B1"
+  },
+  {
+   "word": "rock",
+   "translation": "صخر",
+   "level": "B1"
+  },
+  {
+   "word": "rainforest",
+   "translation": "غابة مطيرة",
+   "level": "B1"
+  },
+  {
+   "word": "laboratory",
+   "translation": "مختبر",
+   "level": "B1"
+  },
+  {
+   "word": "ton",
+   "translation": "طن",
+   "level": "B1"
+  },
+  {
+   "word": "tax",
+   "translation": "ضريبة",
+   "level": "B1"
+  },
+  {
+   "word": "roof",
+   "translation": "سقف",
+   "level": "B1"
+  },
+  {
+   "word": "celebrity",
+   "translation": "شخصية مشهورة",
+   "level": "B1"
+  },
+  {
+   "word": "charity",
+   "translation": "عمل خيري",
+   "level": "B1"
+  },
+  {
+   "word": "population",
+   "translation": "عدد السكان",
+   "level": "B1"
+  },
+  {
+   "word": "huge",
+   "translation": "ضخم",
+   "level": "B1"
+  },
+  {
+   "word": "worth",
+   "translation": "يستحق",
+   "level": "B1"
+  },
+  {
+   "word": "youth",
+   "translation": "الشباب",
+   "level": "B1"
+  },
+  {
+   "word": "within",
+   "translation": "خلال",
+   "level": "B1"
+  },
+  {
+   "word": "anyway",
+   "translation": "على أي حال",
+   "level": "B1"
+  },
+  {
+   "word": "century",
+   "translation": "قرن",
    "level": "A2"
   },
   {
-   "word": "herb",
-   "translation": "عشبة",
+   "word": "especially",
+   "translation": "خصوصاً",
    "level": "A2"
   },
   {
-   "word": "patient",
-   "translation": "مريض",
-   "level": "A2"
-  },
-  {
-   "word": "doctor",
-   "translation": "طبيب",
-   "level": "A2"
-  },
-  {
-   "word": "school",
-   "translation": "مدرسة",
-   "level": "A2"
-  },
-  {
-   "word": "book",
-   "translation": "كتاب",
-   "level": "A2"
-  },
-  {
-   "word": "job",
-   "translation": "وظيفة",
-   "level": "A2"
-  },
-  {
-   "word": "tool",
-   "translation": "أداة",
-   "level": "A2"
-  },
-  {
-   "word": "body",
-   "translation": "جسم",
+   "word": "science",
+   "translation": "علم",
    "level": "A2"
   },
   {
@@ -696,18 +1601,8 @@
    "level": "A2"
   },
   {
-   "word": "heart",
-   "translation": "قلب",
-   "level": "A2"
-  },
-  {
-   "word": "liver",
-   "translation": "كبد",
-   "level": "A2"
-  },
-  {
-   "word": "kidney",
-   "translation": "كلية",
+   "word": "middle",
+   "translation": "وسط",
    "level": "A2"
   },
   {
@@ -716,73 +1611,133 @@
    "level": "A2"
   },
   {
+   "word": "cost",
+   "translation": "تكلفة",
+   "level": "A2"
+  },
+  {
+   "word": "imagine",
+   "translation": "يتخيل",
+   "level": "A2"
+  },
+  {
+   "word": "medicine",
+   "translation": "طب، دواء",
+   "level": "A2"
+  },
+  {
+   "word": "knife",
+   "translation": "سكين",
+   "level": "A2"
+  },
+  {
+   "word": "worse",
+   "translation": "أسوأ",
+   "level": "A2"
+  },
+  {
+   "word": "rude",
+   "translation": "وقح",
+   "level": "A2"
+  },
+  {
+   "word": "noun",
+   "translation": "اسم (في النحو)",
+   "level": "A2"
+  },
+  {
+   "word": "adjective",
+   "translation": "صفة",
+   "level": "A2"
+  },
+  {
+   "word": "building",
+   "translation": "مبنى",
+   "level": "A2"
+  },
+  {
+   "word": "piano",
+   "translation": "بيانو",
+   "level": "A2"
+  },
+  {
+   "word": "daily",
+   "translation": "يومي",
+   "level": "A2"
+  },
+  {
+   "word": "safe",
+   "translation": "خزنة، آمن",
+   "level": "A2"
+  },
+  {
+   "word": "bridge",
+   "translation": "جسر",
+   "level": "A2"
+  },
+  {
+   "word": "painting",
+   "translation": "لوحة",
+   "level": "A2"
+  },
+  {
+   "word": "till",
+   "translation": "حتى",
+   "level": "A2"
+  },
+  {
+   "word": "officer",
+   "translation": "ضابط",
+   "level": "A2"
+  },
+  {
+   "word": "polite",
+   "translation": "مهذب",
+   "level": "A2"
+  },
+  {
+   "word": "afraid",
+   "translation": "خائف",
+   "level": "A2"
+  },
+  {
+   "word": "post",
+   "translation": "بريد",
+   "level": "A2"
+  },
+  {
+   "word": "theatre",
+   "translation": "مسرح",
+   "level": "A2"
+  },
+  {
+   "word": "move",
+   "translation": "يتحرك",
+   "level": "A2"
+  },
+  {
+   "word": "flight",
+   "translation": "رحلة جوية",
+   "level": "A2"
+  },
+  {
+   "word": "careful",
+   "translation": "حذر، متأنٍّ",
+   "level": "A2"
+  },
+  {
+   "word": "forever",
+   "translation": "للأبد",
+   "level": "A2"
+  },
+  {
+   "word": "inside",
+   "translation": "داخل",
+   "level": "A2"
+  },
+  {
    "word": "bone",
    "translation": "عظم",
-   "level": "A2"
-  },
-  {
-   "word": "pain",
-   "translation": "ألم",
-   "level": "A2"
-  },
-  {
-   "word": "healthy",
-   "translation": "سليم، صحي",
-   "level": "A2"
-  },
-  {
-   "word": "sick",
-   "translation": "مريض",
-   "level": "A2"
-  },
-  {
-   "word": "simple",
-   "translation": "بسيط",
-   "level": "A2"
-  },
-  {
-   "word": "modern",
-   "translation": "حديث",
-   "level": "A2"
-  },
-  {
-   "word": "old",
-   "translation": "قديم",
-   "level": "A2"
-  },
-  {
-   "word": "new",
-   "translation": "جديد",
-   "level": "A2"
-  },
-  {
-   "word": "world",
-   "translation": "عالم",
-   "level": "A2"
-  },
-  {
-   "word": "help",
-   "translation": "يساعد",
-   "level": "A2"
-  },
-  {
-   "word": "use",
-   "translation": "يستخدم",
-   "level": "A2"
-  },
-  {
-   "word": "improve",
-   "translation": "يحسّن",
-   "level": "A2"
-  },
-  {
-   "word": "reduce",
-   "translation": "يقلل",
-   "level": "A2"
-  },
-  {
-   "word": "allow",
-   "translation": "يسمح",
    "level": "A2"
   },
   {
@@ -791,8 +1746,13 @@
    "level": "A2"
   },
   {
-   "word": "send",
-   "translation": "يرسل",
+   "word": "normal",
+   "translation": "طبيعي",
+   "level": "A2"
+  },
+  {
+   "word": "save",
+   "translation": "ينقذ",
    "level": "A2"
   },
   {
@@ -801,199 +1761,344 @@
    "level": "A2"
   },
   {
-   "word": "information",
-   "translation": "معلومات",
+   "word": "born",
+   "translation": "مولود",
    "level": "A2"
   },
   {
-   "word": "picture",
-   "translation": "صورة",
+   "word": "war",
+   "translation": "حرب",
    "level": "A2"
   },
   {
-   "word": "sound",
-   "translation": "صوت",
+   "word": "machine",
+   "translation": "آلة",
    "level": "A2"
   },
   {
-   "word": "strong",
-   "translation": "قوي",
+   "word": "available",
+   "translation": "متاح",
    "level": "A2"
   },
   {
-   "word": "small",
-   "translation": "صغير",
+   "word": "taste",
+   "translation": "طعم، يتذوق",
    "level": "A2"
   },
   {
-   "word": "normal",
-   "translation": "طبيعي",
+   "word": "earth",
+   "translation": "أرض، تراب",
    "level": "A2"
   },
   {
-   "word": "life",
-   "translation": "حياة",
+   "word": "railway",
+   "translation": "سكة حديد",
    "level": "A2"
   },
   {
-   "word": "part",
-   "translation": "جزء",
+   "word": "line",
+   "translation": "خط",
    "level": "A2"
   },
   {
-   "word": "result",
-   "translation": "نتيجة",
+   "word": "kilometre",
+   "translation": "كيلومتر",
    "level": "A2"
   },
   {
-   "word": "eye",
-   "translation": "عين",
+   "word": "million",
+   "translation": "مليون",
+   "level": "A2"
+  },
+  {
+   "word": "pound",
+   "translation": "ليرة، جنيه",
+   "level": "A2"
+  },
+  {
+   "word": "secretary",
+   "translation": "سكرتير",
+   "level": "A2"
+  },
+  {
+   "word": "manager",
+   "translation": "مدير",
+   "level": "A2"
+  },
+  {
+   "word": "bell",
+   "translation": "جرس",
+   "level": "A2"
+  },
+  {
+   "word": "anybody",
+   "translation": "أي أحد",
+   "level": "A2"
+  },
+  {
+   "word": "oil",
+   "translation": "نفط، زيت",
+   "level": "A2"
+  },
+  {
+   "word": "brain",
+   "translation": "دماغ",
+   "level": "A2"
+  },
+  {
+   "word": "texting",
+   "translation": "المراسلة النصية",
+   "level": "A2"
+  },
+  {
+   "word": "planet",
+   "translation": "كوكب",
+   "level": "A2"
+  },
+  {
+   "word": "system",
+   "translation": "نظام",
+   "level": "A2"
+  },
+  {
+   "word": "movie",
+   "translation": "فيلم سينمائي",
+   "level": "A2"
+  },
+  {
+   "word": "star",
+   "translation": "نجم",
+   "level": "A2"
+  },
+  {
+   "word": "prize",
+   "translation": "جائزة",
+   "level": "A2"
+  },
+  {
+   "word": "square",
+   "translation": "مربّع",
+   "level": "A2"
+  },
+  {
+   "word": "camp",
+   "translation": "مخيم",
+   "level": "A2"
+  },
+  {
+   "word": "weight",
+   "translation": "وزن",
+   "level": "A2"
+  },
+  {
+   "word": "motorbike",
+   "translation": "دراجة نارية",
+   "level": "A2"
+  },
+  {
+   "word": "opposite",
+   "translation": "عكس",
+   "level": "A2"
+  },
+  {
+   "word": "twice",
+   "translation": "مرتين",
+   "level": "A2"
+  },
+  {
+   "word": "usual",
+   "translation": "معتاد",
+   "level": "A2"
+  },
+  {
+   "word": "colour",
+   "translation": "لون",
    "level": "A1"
   },
   {
-   "word": "ear",
-   "translation": "أذن",
+   "word": "late",
+   "translation": "متأخر",
+   "level": "A1"
+  },
+  {
+   "word": "sick",
+   "translation": "مريض",
    "level": "A1"
   },
   {
    "word": "head",
-   "translation": "رأس",
+   "translation": "رأس، يتجه",
    "level": "A1"
   },
   {
-   "word": "hand",
-   "translation": "يد",
+   "word": "baby",
+   "translation": "رضيع",
    "level": "A1"
   },
   {
-   "word": "foot",
-   "translation": "قدم",
+   "word": "key",
+   "translation": "أساسي، مفتاح",
    "level": "A1"
   },
   {
-   "word": "face",
-   "translation": "وجه",
+   "word": "street",
+   "translation": "شارع",
    "level": "A1"
   },
   {
-   "word": "hair",
-   "translation": "شعر",
+   "word": "yesterday",
+   "translation": "أمس",
    "level": "A1"
   },
   {
-   "word": "mouth",
-   "translation": "فم",
+   "word": "dirty",
+   "translation": "متسخ",
    "level": "A1"
   },
   {
-   "word": "nose",
-   "translation": "أنف",
+   "word": "clothes",
+   "translation": "ملابس",
    "level": "A1"
   },
   {
-   "word": "water",
-   "translation": "ماء",
+   "word": "wear",
+   "translation": "يرتدي",
    "level": "A1"
   },
   {
-   "word": "air",
-   "translation": "هواء",
+   "word": "town",
+   "translation": "بلدة",
    "level": "A1"
   },
   {
-   "word": "day",
-   "translation": "يوم",
+   "word": "centre",
+   "translation": "مركز",
    "level": "A1"
   },
   {
-   "word": "year",
-   "translation": "سنة",
+   "word": "send",
+   "translation": "يرسل",
    "level": "A1"
   },
   {
-   "word": "people",
-   "translation": "الناس",
+   "word": "bird",
+   "translation": "طائر",
    "level": "A1"
   },
   {
-   "word": "man",
-   "translation": "رجل",
+   "word": "police",
+   "translation": "شرطة",
    "level": "A1"
   },
   {
-   "word": "woman",
-   "translation": "امرأة",
+   "word": "camera",
+   "translation": "كاميرا",
    "level": "A1"
   },
   {
-   "word": "child",
-   "translation": "طفل",
+   "word": "light",
+   "translation": "ضوء",
    "level": "A1"
   },
   {
-   "word": "home",
-   "translation": "منزل",
+   "word": "bank",
+   "translation": "مصرف",
    "level": "A1"
   },
   {
-   "word": "work",
-   "translation": "عمل",
+   "word": "half",
+   "translation": "نصف",
    "level": "A1"
   },
   {
-   "word": "time",
-   "translation": "وقت",
+   "word": "free",
+   "translation": "مجاني، حر",
    "level": "A1"
   },
   {
-   "word": "make",
-   "translation": "يصنع",
+   "word": "picture",
+   "translation": "صورة، رسم",
    "level": "A1"
   },
   {
-   "word": "see",
-   "translation": "يرى",
+   "word": "strong",
+   "translation": "قوي",
    "level": "A1"
   },
   {
-   "word": "go",
-   "translation": "يذهب",
+   "word": "radio",
+   "translation": "راديو",
    "level": "A1"
   },
   {
-   "word": "come",
-   "translation": "يأتي",
+   "word": "open",
+   "translation": "مفتوح، يفتح",
    "level": "A1"
   },
   {
-   "word": "give",
-   "translation": "يعطي",
+   "word": "quick",
+   "translation": "سريع",
    "level": "A1"
   },
   {
-   "word": "take",
-   "translation": "يأخذ",
+   "word": "fast",
+   "translation": "سريع الوتيرة",
    "level": "A1"
   },
   {
-   "word": "live",
-   "translation": "يعيش",
+   "word": "river",
+   "translation": "نهر",
    "level": "A1"
   },
   {
-   "word": "die",
-   "translation": "يموت",
+   "word": "glass",
+   "translation": "زجاج",
    "level": "A1"
   },
   {
-   "word": "eat",
-   "translation": "يأكل",
+   "word": "mountain",
+   "translation": "جبل",
    "level": "A1"
   },
   {
-   "word": "stay",
-   "translation": "يبقى",
+   "word": "boat",
+   "translation": "قارب",
    "level": "A1"
+  },
+  {
+   "word": "club",
+   "translation": "نادٍ",
+   "level": "A1"
+  },
+  {
+   "word": "show",
+   "translation": "يُظهر",
+   "level": "A1"
+  },
+  {
+   "word": "weekend",
+   "translation": "عطلة نهاية الأسبوع",
+   "level": "A1"
+  },
+  {
+   "word": "arm",
+   "translation": "ذراع",
+   "level": "A1"
+  },
+  {
+   "word": "left",
+   "translation": "أيسر",
+   "level": "A1"
+  },
+  {
+   "word": "girl",
+   "translation": "فتاة",
+   "level": "A1"
+  },
+  {
+   "word": "bring up",
+   "translation": "يربّي",
+   "level": "Phrasal verb"
   },
   {
    "word": "come about",
@@ -1001,8 +2106,13 @@
    "level": "Phrasal verb"
   },
   {
-   "word": "focus on",
-   "translation": "يركّز على",
+   "word": "fall down",
+   "translation": "يسقط، ينهار",
+   "level": "Phrasal verb"
+  },
+  {
+   "word": "have out",
+   "translation": "يستأصل (have tonsils out)",
    "level": "Phrasal verb"
   },
   {
@@ -1011,243 +2121,78 @@
    "level": "Phrasal verb"
   },
   {
-   "word": "come to be thought of as",
-   "translation": "يُصبح يُنظر إليه على أنه",
+   "word": "go away",
+   "translation": "يزول",
    "level": "Phrasal verb"
   },
   {
-   "word": "look for",
-   "translation": "يبحث عن",
+   "word": "lock up",
+   "translation": "يقفل المكان",
    "level": "Phrasal verb"
   },
   {
-   "word": "write about",
-   "translation": "يكتب عن",
+   "word": "open up",
+   "translation": "يفتح المجال",
    "level": "Phrasal verb"
   },
   {
-   "word": "return to",
-   "translation": "يعود إلى",
+   "word": "send back",
+   "translation": "يعيد",
    "level": "Phrasal verb"
   },
   {
-   "word": "find out",
-   "translation": "يكتشف، يعرف",
+   "word": "tie up",
+   "translation": "يقيّد",
    "level": "Phrasal verb"
   },
   {
-   "word": "History of Medicine",
-   "translation": "تاريخ الطب",
+   "word": "attribute to",
+   "translation": "يعزو إلى",
+   "level": "Phrasal verb"
+  },
+  {
+   "word": "refer to",
+   "translation": "يحيل إلى",
+   "level": "Phrasal verb"
+  },
+  {
+   "word": "specialise in",
+   "translation": "يتخصص في",
+   "level": "Phrasal verb"
+  },
+  {
+   "word": "result in",
+   "translation": "يؤدي إلى",
+   "level": "Phrasal verb"
+  },
+  {
+   "word": "associated with",
+   "translation": "مرتبط بـ",
+   "level": "Phrasal verb"
+  },
+  {
+   "word": "compared to",
+   "translation": "مقارنةً بـ",
+   "level": "Phrasal verb"
+  },
+  {
+   "word": "allergic to",
+   "translation": "لديه حساسية من",
+   "level": "Phrasal verb"
+  },
+  {
+   "word": "get involved in",
+   "translation": "ينخرط في",
+   "level": "Phrasal verb"
+  },
+  {
+   "word": "a taste of one’s own medicine",
+   "translation": "يذوق من الكأس نفسها",
    "level": "Term"
   },
   {
-   "word": "Golden Age of Arabic Medicine",
-   "translation": "العصر الذهبي للطب العربي",
-   "level": "Term"
-  },
-  {
-   "word": "medieval medicine",
-   "translation": "طب العصور الوسطى",
-   "level": "Term"
-  },
-  {
-   "word": "ancient medicine",
-   "translation": "الطب القديم",
-   "level": "Term"
-  },
-  {
-   "word": "Arabic civilization",
-   "translation": "الحضارة العربية",
-   "level": "Term"
-  },
-  {
-   "word": "herbal remedies",
-   "translation": "العلاجات العشبية",
-   "level": "Term"
-  },
-  {
-   "word": "medical schools",
-   "translation": "كليات الطب",
-   "level": "Term"
-  },
-  {
-   "word": "human anatomy",
-   "translation": "تشريح جسم الإنسان",
-   "level": "Term"
-  },
-  {
-   "word": "Industrial Revolution",
-   "translation": "الثورة الصناعية",
-   "level": "Term"
-  },
-  {
-   "word": "modern medicine",
-   "translation": "الطب الحديث",
-   "level": "Term"
-  },
-  {
-   "word": "medical tools",
-   "translation": "الأدوات الطبية",
-   "level": "Term"
-  },
-  {
-   "word": "medical machines",
-   "translation": "الأجهزة الطبية",
-   "level": "Term"
-  },
-  {
-   "word": "medical science",
-   "translation": "العلوم الطبية",
-   "level": "Term"
-  },
-  {
-   "word": "medical treatment",
-   "translation": "العلاج الطبي",
-   "level": "Term"
-  },
-  {
-   "word": "medical devices",
-   "translation": "الأجهزة الطبية",
-   "level": "Term"
-  },
-  {
-   "word": "health care system",
-   "translation": "نظام الرعاية الصحية",
-   "level": "Term"
-  },
-  {
-   "word": "physical therapists",
-   "translation": "المعالجون الفيزيائيون",
-   "level": "Term"
-  },
-  {
-   "word": "medical technology",
-   "translation": "التكنولوجيا الطبية",
-   "level": "Term"
-  },
-  {
-   "word": "medical conditions",
-   "translation": "الحالات الطبية",
-   "level": "Term"
-  },
-  {
-   "word": "history of the disease",
-   "translation": "تاريخ المرض",
-   "level": "Term"
-  },
-  {
-   "word": "al-Mujarrabat",
-   "translation": "المجرّبات، كتب تتناول الأدوية المجربة",
-   "level": "Term"
-  },
-  {
-   "word": "supernatural forces",
-   "translation": "القوى الخارقة للطبيعة",
-   "level": "Term"
-  },
-  {
-   "word": "bleeding and purging",
-   "translation": "الفصد والتطهير",
-   "level": "Term"
-  },
-  {
-   "word": "reduce inflammation",
-   "translation": "يخفف الالتهاب",
-   "level": "Term"
-  },
-  {
-   "word": "high-cost treatments",
-   "translation": "العلاجات مرتفعة التكلفة",
-   "level": "Term"
-  },
-  {
-   "word": "local wise people",
-   "translation": "المعالجون الشعبيون المحليون",
-   "level": "Term"
-  },
-  {
-   "word": "groundbreaking developments",
-   "translation": "تطورات رائدة",
-   "level": "Term"
-  },
-  {
-   "word": "medical tools and machines",
-   "translation": "الأدوات والأجهزة الطبية",
-   "level": "Term"
-  },
-  {
-   "word": "biological treatments",
-   "translation": "العلاجات البيولوجية",
-   "level": "Term"
-  },
-  {
-   "word": "prescribed medications",
-   "translation": "الأدوية الموصوفة",
-   "level": "Term"
-  },
-  {
-   "word": "natural cures and remedies",
-   "translation": "العلاجات والوسائل الطبيعية",
-   "level": "Term"
-  },
-  {
-   "word": "allergic reaction",
-   "translation": "رد فعل تحسسي",
-   "level": "Term"
-  },
-  {
-   "word": "food and environmental allergies",
-   "translation": "الحساسية الغذائية والبيئية",
-   "level": "Term"
-  },
-  {
-   "word": "itchy rash",
-   "translation": "طفح جلدي مصحوب بحكة",
-   "level": "Term"
-  },
-  {
-   "word": "side effects",
-   "translation": "آثار جانبية",
-   "level": "Term"
-  },
-  {
-   "word": "herbal medicine",
-   "translation": "طب الأعشاب",
-   "level": "Term"
-  },
-  {
-   "word": "nutritional training",
-   "translation": "التدريب في مجال التغذية",
-   "level": "Term"
-  },
-  {
-   "word": "cosmetic procedures",
-   "translation": "الإجراءات التجميلية",
-   "level": "Term"
-  },
-  {
-   "word": "minor procedure",
-   "translation": "إجراء بسيط",
-   "level": "Term"
-  },
-  {
-   "word": "fully recover",
-   "translation": "يتعافى تماماً",
-   "level": "Term"
-  },
-  {
-   "word": "take a turn for the worse",
-   "translation": "تتدهور حالته",
-   "level": "Term"
-  },
-  {
-   "word": "at death's door",
-   "translation": "على وشك الموت",
-   "level": "Term"
-  },
-  {
-   "word": "on the mend",
-   "translation": "في طور التعافي",
+   "word": "at death’s door",
+   "translation": "على شفا الموت",
    "level": "Term"
   },
   {
@@ -1257,207 +2202,117 @@
   },
   {
    "word": "just what the doctor ordered",
-   "translation": "ما يحتاج إليه تماماً",
+   "translation": "هذا هو المطلوب تماماً",
    "level": "Term"
   },
   {
-   "word": "a taste of one's own medicine",
-   "translation": "يذوق من الكأس نفسها",
+   "word": "on the mend",
+   "translation": "يتماثل للشفاء",
    "level": "Term"
   },
   {
-   "word": "dermatologist",
-   "translation": "طبيب الأمراض الجلدية",
+   "word": "take a turn for the worse",
+   "translation": "تسوء حالته",
    "level": "Term"
   },
   {
-   "word": "cardiologist",
-   "translation": "طبيب القلب",
+   "word": "alternative medicine",
+   "translation": "الطب البديل",
    "level": "Term"
   },
   {
-   "word": "allergist",
-   "translation": "طبيب الحساسية",
+   "word": "the Golden Age",
+   "translation": "العصر الذهبي",
    "level": "Term"
   },
   {
-   "word": "naturopath",
-   "translation": "مختص بالعلاج الطبيعي",
+   "word": "the Middle Ages",
+   "translation": "العصور الوسطى",
    "level": "Term"
   },
   {
-   "word": "pediatrician",
-   "translation": "طبيب الأطفال",
+   "word": "Industrial Revolution",
+   "translation": "الثورة الصناعية",
    "level": "Term"
   },
   {
-   "word": "ophthalmologist",
-   "translation": "طبيب العيون",
+   "word": "as a result",
+   "translation": "نتيجةً لذلك",
    "level": "Term"
   },
   {
-   "word": "intern",
-   "translation": "طبيب متدرب",
+   "word": "in addition to",
+   "translation": "بالإضافة إلى",
    "level": "Term"
   },
   {
-   "word": "paramedic",
-   "translation": "مسعف",
+   "word": "not only... but also",
+   "translation": "ليس فقط... بل أيضاً",
    "level": "Term"
   },
   {
-   "word": "X-ray Imaging",
-   "translation": "التصوير بالأشعة السينية",
+   "word": "rather than",
+   "translation": "بدلاً من",
    "level": "Term"
   },
   {
-   "word": "Magnetic Resonance Imaging (MRI)",
-   "translation": "التصوير بالرنين المغناطيسي",
+   "word": "regardless of",
+   "translation": "بغض النظر عن",
    "level": "Term"
   },
   {
-   "word": "Robotic Surgery",
-   "translation": "الجراحة الروبوتية",
+   "word": "used to",
+   "translation": "اعتاد أن",
    "level": "Term"
   },
   {
-   "word": "Organ Transplant",
-   "translation": "زراعة الأعضاء",
-   "level": "Term"
-  },
-  {
-   "word": "artificial heart",
-   "translation": "قلب اصطناعي",
-   "level": "Term"
-  },
-  {
-   "word": "medical imaging",
-   "translation": "التصوير الطبي",
-   "level": "Term"
-  },
-  {
-   "word": "external radiation",
-   "translation": "الإشعاع الخارجي",
-   "level": "Term"
-  },
-  {
-   "word": "digital system",
-   "translation": "نظام رقمي",
-   "level": "Term"
-  },
-  {
-   "word": "magnetic fields",
-   "translation": "مجالات مغناطيسية",
-   "level": "Term"
-  },
-  {
-   "word": "radio waves",
-   "translation": "موجات راديوية",
-   "level": "Term"
-  },
-  {
-   "word": "soft tissues",
-   "translation": "الأنسجة الرخوة",
+   "word": "blood pressure",
+   "translation": "ضغط الدم",
    "level": "Term"
   },
   {
    "word": "bone marrow",
-   "translation": "نخاع العظم",
+   "translation": "نقي العظم",
    "level": "Term"
   },
   {
-   "word": "minimally invasive procedures",
-   "translation": "الإجراءات طفيفة التوغل",
+   "word": "side effect",
+   "translation": "أثر جانبي",
    "level": "Term"
   },
   {
-   "word": "conventional techniques",
-   "translation": "التقنيات التقليدية",
+   "word": "put on weight",
+   "translation": "يزيد وزنه",
    "level": "Term"
   },
   {
-   "word": "open surgery",
-   "translation": "الجراحة المفتوحة",
+   "word": "magnetic field",
+   "translation": "حقل مغناطيسي",
    "level": "Term"
   },
   {
-   "word": "smaller incisions",
-   "translation": "شقوق جراحية أصغر",
+   "word": "radio waves",
+   "translation": "موجات الراديو",
    "level": "Term"
   },
   {
-   "word": "quicker recovery time",
-   "translation": "فترة تعافٍ أقصر",
+   "word": "organ transplant",
+   "translation": "زراعة الأعضاء",
    "level": "Term"
   },
   {
-   "word": "Nano-sized sensors",
-   "translation": "مستشعرات نانوية الحجم",
-   "level": "Term"
-  },
-  {
-   "word": "electronic devices",
-   "translation": "الأجهزة الإلكترونية",
-   "level": "Term"
-  },
-  {
-   "word": "remote monitoring",
-   "translation": "المراقبة عن بُعد",
-   "level": "Term"
-  },
-  {
-   "word": "health data collection",
-   "translation": "جمع البيانات الصحية",
-   "level": "Term"
-  },
-  {
-   "word": "information exchange",
-   "translation": "تبادل المعلومات",
-   "level": "Term"
-  },
-  {
-   "word": "blood transfusion",
-   "translation": "نقل الدم",
+   "word": "robotic surgery",
+   "translation": "الجراحة الروبوتية",
    "level": "Term"
   },
   {
    "word": "first aid",
-   "translation": "الإسعافات الأولية",
+   "translation": "إسعافات أولية",
    "level": "Term"
   },
   {
-   "word": "anesthesia",
-   "translation": "التخدير",
-   "level": "Term"
-  },
-  {
-   "word": "X-ray fragments",
-   "translation": "شظايا تظهر بالأشعة السينية",
-   "level": "Term"
-  },
-  {
-   "word": "stretchers",
-   "translation": "نقالات المرضى",
-   "level": "Term"
-  },
-  {
-   "word": "battlefield",
-   "translation": "ساحة المعركة",
-   "level": "Term"
-  },
-  {
-   "word": "pandemic",
-   "translation": "جائحة",
-   "level": "Term"
-  },
-  {
-   "word": "Coronavirus",
-   "translation": "فيروس كورونا",
-   "level": "Term"
-  },
-  {
-   "word": "lockdown",
-   "translation": "الإغلاق العام",
+   "word": "key worker",
+   "translation": "عامل في قطاع أساسي",
    "level": "Term"
   },
   {
@@ -1466,28 +2321,48 @@
    "level": "Term"
   },
   {
-   "word": "isolation",
-   "translation": "العزل",
+   "word": "post office",
+   "translation": "مكتب البريد",
    "level": "Term"
   },
   {
-   "word": "key worker",
-   "translation": "عامل أساسي في المجتمع",
+   "word": "in advance",
+   "translation": "مسبقاً",
    "level": "Term"
   },
   {
-   "word": "double shifts",
-   "translation": "مناوبات مضاعفة",
+   "word": "take a chance",
+   "translation": "يجازف",
    "level": "Term"
   },
   {
-   "word": "credible sources",
-   "translation": "مصادر موثوقة",
+   "word": "in vain",
+   "translation": "دون جدوى",
    "level": "Term"
   },
   {
-   "word": "spread of the pandemic",
-   "translation": "انتشار الجائحة",
+   "word": "death trap",
+   "translation": "فخ مميت",
+   "level": "Term"
+  },
+  {
+   "word": "in case of",
+   "translation": "في حال",
+   "level": "Term"
+  },
+  {
+   "word": "emphatic stress",
+   "translation": "النبر التوكيدي",
+   "level": "Term"
+  },
+  {
+   "word": "passive voice",
+   "translation": "صيغة المبني للمجهول",
+   "level": "Term"
+  },
+  {
+   "word": "in summary",
+   "translation": "باختصار",
    "level": "Term"
   }
  ],
