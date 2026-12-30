@@ -1,0 +1,1230 @@
+{
+ "vocabulary": [
+  {
+   "word": "statute",
+   "translation": "نظام أساسي",
+   "level": "C2"
+  },
+  {
+   "word": "ratification",
+   "translation": "مصادقة",
+   "level": "C2"
+  },
+  {
+   "word": "federation",
+   "translation": "اتحاد فيدرالي",
+   "level": "C2"
+  },
+  {
+   "word": "multipurpose",
+   "translation": "متعدد الأغراض",
+   "level": "C2"
+  },
+  {
+   "word": "predecessor",
+   "translation": "سَلَف",
+   "level": "C2"
+  },
+  {
+   "word": "disband",
+   "translation": "يحلّ (منظمة)",
+   "level": "C2"
+  },
+  {
+   "word": "affiliated",
+   "translation": "تابع، منتسب",
+   "level": "C2"
+  },
+  {
+   "word": "unprecedented",
+   "translation": "غير مسبوق",
+   "level": "C2"
+  },
+  {
+   "word": "devastation",
+   "translation": "دمار",
+   "level": "C2"
+  },
+  {
+   "word": "disparity",
+   "translation": "تفاوت",
+   "level": "C2"
+  },
+  {
+   "word": "illiteracy",
+   "translation": "أمية",
+   "level": "C2"
+  },
+  {
+   "word": "sovereign",
+   "translation": "ذو سيادة",
+   "level": "C2"
+  },
+  {
+   "word": "antonym",
+   "translation": "ضد، عكس الكلمة",
+   "level": "C2"
+  },
+  {
+   "word": "refundable",
+   "translation": "قابل للاسترداد",
+   "level": "C2"
+  },
+  {
+   "word": "plutonium",
+   "translation": "بلوتونيوم",
+   "level": "C2"
+  },
+  {
+   "word": "innovator",
+   "translation": "مبتكر",
+   "level": "C2"
+  },
+  {
+   "word": "advocacy",
+   "translation": "مناصرة",
+   "level": "C2"
+  },
+  {
+   "word": "advocate",
+   "translation": "يناصر",
+   "level": "C2"
+  },
+  {
+   "word": "victimise",
+   "translation": "يضطهد",
+   "level": "C2"
+  },
+  {
+   "word": "prevailing",
+   "translation": "سائد",
+   "level": "C2"
+  },
+  {
+   "word": "capitalise",
+   "translation": "يكتب بحروف كبيرة",
+   "level": "C2"
+  },
+  {
+   "word": "reunify",
+   "translation": "يعيد توحيد",
+   "level": "C2"
+  },
+  {
+   "word": "acronym",
+   "translation": "اختصار بالحروف الأولى",
+   "level": "C1"
+  },
+  {
+   "word": "commissioner",
+   "translation": "مفوّض",
+   "level": "C1"
+  },
+  {
+   "word": "charter",
+   "translation": "ميثاق",
+   "level": "C1"
+  },
+  {
+   "word": "assembly",
+   "translation": "جمعية",
+   "level": "C1"
+  },
+  {
+   "word": "scope",
+   "translation": "نطاق",
+   "level": "C1"
+  },
+  {
+   "word": "treaty",
+   "translation": "معاهدة",
+   "level": "C1"
+  },
+  {
+   "word": "humanitarian",
+   "translation": "إنساني (إغاثي)",
+   "level": "C1"
+  },
+  {
+   "word": "disruption",
+   "translation": "اضطراب، تعطيل",
+   "level": "C1"
+  },
+  {
+   "word": "conquer",
+   "translation": "يتغلب على، يقهر",
+   "level": "C1"
+  },
+  {
+   "word": "interfere",
+   "translation": "يتدخل",
+   "level": "C1"
+  },
+  {
+   "word": "valid",
+   "translation": "صالح، سارٍ",
+   "level": "C1"
+  },
+  {
+   "word": "decay",
+   "translation": "يتلف، تدهور",
+   "level": "C1"
+  },
+  {
+   "word": "prefix",
+   "translation": "بادئة لغوية",
+   "level": "C1"
+  },
+  {
+   "word": "syllable",
+   "translation": "مقطع صوتي",
+   "level": "C1"
+  },
+  {
+   "word": "orbit",
+   "translation": "مدار",
+   "level": "C1"
+  },
+  {
+   "word": "spacecraft",
+   "translation": "مركبة فضاء",
+   "level": "C1"
+  },
+  {
+   "word": "tremendously",
+   "translation": "بشكل هائل",
+   "level": "C1"
+  },
+  {
+   "word": "convention",
+   "translation": "اتفاقية",
+   "level": "C1"
+  },
+  {
+   "word": "abuse",
+   "translation": "ينتهك",
+   "level": "C1"
+  },
+  {
+   "word": "developmental",
+   "translation": "تنموي",
+   "level": "C1"
+  },
+  {
+   "word": "fundraising",
+   "translation": "جمع التبرعات",
+   "level": "C1"
+  },
+  {
+   "word": "voluntary",
+   "translation": "تطوعي",
+   "level": "C1"
+  },
+  {
+   "word": "non-governmental",
+   "translation": "غير حكومي",
+   "level": "C1"
+  },
+  {
+   "word": "corporation",
+   "translation": "شركة مساهمة كبرى",
+   "level": "C1"
+  },
+  {
+   "word": "retain",
+   "translation": "يحتفظ بـ",
+   "level": "C1"
+  },
+  {
+   "word": "widespread",
+   "translation": "واسع الانتشار",
+   "level": "C1"
+  },
+  {
+   "word": "recognisable",
+   "translation": "يسهل التعرف عليه",
+   "level": "C1"
+  },
+  {
+   "word": "welfare",
+   "translation": "رعاية",
+   "level": "C1"
+  },
+  {
+   "word": "headquarters",
+   "translation": "مقر رئيسي",
+   "level": "C1"
+  },
+  {
+   "word": "adoption",
+   "translation": "تبنّي",
+   "level": "C1"
+  },
+  {
+   "word": "accordance",
+   "translation": "توافق",
+   "level": "C1"
+  },
+  {
+   "word": "insecurity",
+   "translation": "انعدام الأمان",
+   "level": "C1"
+  },
+  {
+   "word": "unveil",
+   "translation": "يزيح الستار عن",
+   "level": "C1"
+  },
+  {
+   "word": "veil",
+   "translation": "حجاب، ستار",
+   "level": "C1"
+  },
+  {
+   "word": "removal",
+   "translation": "نقل، إزالة",
+   "level": "C1"
+  },
+  {
+   "word": "conjunction",
+   "translation": "أداة ربط",
+   "level": "C1"
+  },
+  {
+   "word": "circumstance",
+   "translation": "ظرف",
+   "level": "C1"
+  },
+  {
+   "word": "splendid",
+   "translation": "رائع",
+   "level": "C1"
+  },
+  {
+   "word": "symbolise",
+   "translation": "يرمز إلى",
+   "level": "C1"
+  },
+  {
+   "word": "communist",
+   "translation": "شيوعي",
+   "level": "C1"
+  },
+  {
+   "word": "flee",
+   "translation": "يفرّ",
+   "level": "C1"
+  },
+  {
+   "word": "retail",
+   "translation": "البيع بالتجزئة",
+   "level": "C1"
+  },
+  {
+   "word": "certification",
+   "translation": "شهادة اعتماد",
+   "level": "C1"
+  },
+  {
+   "word": "refugee",
+   "translation": "لاجئ",
+   "level": "B2"
+  },
+  {
+   "word": "fund",
+   "translation": "صندوق، يموّل",
+   "level": "B2"
+  },
+  {
+   "word": "relief",
+   "translation": "إغاثة",
+   "level": "B2"
+  },
+  {
+   "word": "agency",
+   "translation": "وكالة",
+   "level": "B2"
+  },
+  {
+   "word": "justice",
+   "translation": "عدالة",
+   "level": "B2"
+  },
+  {
+   "word": "representative",
+   "translation": "ممثل",
+   "level": "B2"
+  },
+  {
+   "word": "founding",
+   "translation": "تأسيس",
+   "level": "B2"
+  },
+  {
+   "word": "officially",
+   "translation": "رسمياً",
+   "level": "B2"
+  },
+  {
+   "word": "permanent",
+   "translation": "دائم",
+   "level": "B2"
+  },
+  {
+   "word": "kingdom",
+   "translation": "مملكة",
+   "level": "B2"
+  },
+  {
+   "word": "elect",
+   "translation": "ينتخب",
+   "level": "B2"
+  },
+  {
+   "word": "worldwide",
+   "translation": "على مستوى العالم",
+   "level": "B2"
+  },
+  {
+   "word": "membership",
+   "translation": "عضوية",
+   "level": "B2"
+  },
+  {
+   "word": "regional",
+   "translation": "إقليمي",
+   "level": "B2"
+  },
+  {
+   "word": "crisis",
+   "translation": "أزمة",
+   "level": "B2"
+  },
+  {
+   "word": "flow",
+   "translation": "تدفق",
+   "level": "B2"
+  },
+  {
+   "word": "terrorism",
+   "translation": "إرهاب",
+   "level": "B2"
+  },
+  {
+   "word": "hunger",
+   "translation": "جوع",
+   "level": "B2"
+  },
+  {
+   "word": "settle",
+   "translation": "يسوّي (خلافاً)",
+   "level": "B2"
+  },
+  {
+   "word": "domestic",
+   "translation": "داخلي",
+   "level": "B2"
+  },
+  {
+   "word": "affair",
+   "translation": "شأن",
+   "level": "B2"
+  },
+  {
+   "word": "assist",
+   "translation": "يساعد",
+   "level": "B2"
+  },
+  {
+   "word": "association",
+   "translation": "ارتباط، جمعية",
+   "level": "B2"
+  },
+  {
+   "word": "moral",
+   "translation": "أخلاقي",
+   "level": "B2"
+  },
+  {
+   "word": "courage",
+   "translation": "شجاعة",
+   "level": "B2"
+  },
+  {
+   "word": "addict",
+   "translation": "مدمن",
+   "level": "B2"
+  },
+  {
+   "word": "recall",
+   "translation": "يستدعي، يتذكر",
+   "level": "B2"
+  },
+  {
+   "word": "exaggerate",
+   "translation": "يبالغ",
+   "level": "B2"
+  },
+  {
+   "word": "gender",
+   "translation": "الجنس (ذكر/أنثى)",
+   "level": "B2"
+  },
+  {
+   "word": "defend",
+   "translation": "يدافع",
+   "level": "B2"
+  },
+  {
+   "word": "claim",
+   "translation": "يطالب بـ",
+   "level": "B2"
+  },
+  {
+   "word": "awareness",
+   "translation": "وعي",
+   "level": "B2"
+  },
+  {
+   "word": "origin",
+   "translation": "أصل، منشأ",
+   "level": "B2"
+  },
+  {
+   "word": "entirely",
+   "translation": "كلياً",
+   "level": "B2"
+  },
+  {
+   "word": "assess",
+   "translation": "يقيّم، يقدّر",
+   "level": "B2"
+  },
+  {
+   "word": "sector",
+   "translation": "قطاع",
+   "level": "B2"
+  },
+  {
+   "word": "definite",
+   "translation": "محدد، أكيد",
+   "level": "B2"
+  },
+  {
+   "word": "mission",
+   "translation": "مهمة، رسالة",
+   "level": "B2"
+  },
+  {
+   "word": "reflect",
+   "translation": "يعكس",
+   "level": "B2"
+  },
+  {
+   "word": "broad",
+   "translation": "واسع",
+   "level": "B2"
+  },
+  {
+   "word": "operate",
+   "translation": "يعمل، يُشغّل",
+   "level": "B2"
+  },
+  {
+   "word": "survival",
+   "translation": "بقاء على قيد الحياة",
+   "level": "B2"
+  },
+  {
+   "word": "policy",
+   "translation": "سياسة",
+   "level": "B2"
+  },
+  {
+   "word": "partnership",
+   "translation": "شراكة",
+   "level": "B2"
+  },
+  {
+   "word": "select",
+   "translation": "ينتقي",
+   "level": "B2"
+  },
+  {
+   "word": "approve",
+   "translation": "يوافق على",
+   "level": "B2"
+  },
+  {
+   "word": "wrap",
+   "translation": "يغلّف",
+   "level": "B2"
+  },
+  {
+   "word": "unwrap",
+   "translation": "يفكّ الغلاف",
+   "level": "B2"
+  },
+  {
+   "word": "brief",
+   "translation": "موجز",
+   "level": "B2"
+  },
+  {
+   "word": "minister",
+   "translation": "وزير",
+   "level": "B2"
+  },
+  {
+   "word": "unload",
+   "translation": "يفرّغ الحمولة",
+   "level": "B2"
+  },
+  {
+   "word": "disconnect",
+   "translation": "يقطع الاتصال",
+   "level": "B2"
+  },
+  {
+   "word": "praise",
+   "translation": "ثناء",
+   "level": "B2"
+  },
+  {
+   "word": "relations",
+   "translation": "علاقات (بين دول)",
+   "level": "B2"
+  },
+  {
+   "word": "observe",
+   "translation": "يراقب",
+   "level": "B2"
+  },
+  {
+   "word": "resume",
+   "translation": "سيرة ذاتية",
+   "level": "B2"
+  },
+  {
+   "word": "trade",
+   "translation": "تجارة",
+   "level": "B1"
+  },
+  {
+   "word": "emergency",
+   "translation": "طوارئ",
+   "level": "B1"
+  },
+  {
+   "word": "court",
+   "translation": "محكمة",
+   "level": "B1"
+  },
+  {
+   "word": "official",
+   "translation": "رسمي",
+   "level": "B1"
+  },
+  {
+   "word": "security",
+   "translation": "أمن",
+   "level": "B1"
+  },
+  {
+   "word": "contain",
+   "translation": "يحتوي",
+   "level": "B1"
+  },
+  {
+   "word": "league",
+   "translation": "عصبة، رابطة",
+   "level": "B1"
+  },
+  {
+   "word": "general",
+   "translation": "عام",
+   "level": "B1"
+  },
+  {
+   "word": "peaceful",
+   "translation": "سلمي",
+   "level": "B1"
+  },
+  {
+   "word": "virus",
+   "translation": "فيروس",
+   "level": "B1"
+  },
+  {
+   "word": "predict",
+   "translation": "يتنبأ",
+   "level": "B1"
+  },
+  {
+   "word": "arrangement",
+   "translation": "ترتيب مسبق",
+   "level": "B1"
+  },
+  {
+   "word": "intend",
+   "translation": "ينوي",
+   "level": "B1"
+  },
+  {
+   "word": "arrival",
+   "translation": "وصول",
+   "level": "B1"
+  },
+  {
+   "word": "honestly",
+   "translation": "بصدق",
+   "level": "B1"
+  },
+  {
+   "word": "embarrass",
+   "translation": "يُحرج",
+   "level": "B1"
+  },
+  {
+   "word": "champion",
+   "translation": "بطل",
+   "level": "B1"
+  },
+  {
+   "word": "manage",
+   "translation": "يتدبر الأمر، يدير",
+   "level": "B1"
+  },
+  {
+   "word": "suggest",
+   "translation": "يقترح",
+   "level": "B1"
+  },
+  {
+   "word": "powerful",
+   "translation": "قوي، نافذ",
+   "level": "B1"
+  },
+  {
+   "word": "originally",
+   "translation": "في الأصل",
+   "level": "B1"
+  },
+  {
+   "word": "original",
+   "translation": "أصلي",
+   "level": "B1"
+  },
+  {
+   "word": "despite",
+   "translation": "على الرغم من",
+   "level": "B1"
+  },
+  {
+   "word": "though",
+   "translation": "مع أن",
+   "level": "B1"
+  },
+  {
+   "word": "concentrate",
+   "translation": "يركّز",
+   "level": "B1"
+  },
+  {
+   "word": "resource",
+   "translation": "مورد",
+   "level": "B1"
+  },
+  {
+   "word": "otherwise",
+   "translation": "بطريقة أخرى، وإلا",
+   "level": "B1"
+  },
+  {
+   "word": "statue",
+   "translation": "تمثال",
+   "level": "B1"
+  },
+  {
+   "word": "immediate",
+   "translation": "فوري",
+   "level": "B1"
+  },
+  {
+   "word": "conference",
+   "translation": "مؤتمر",
+   "level": "B1"
+  },
+  {
+   "word": "correction",
+   "translation": "تصحيح",
+   "level": "B1"
+  },
+  {
+   "word": "contract",
+   "translation": "عقد عمل",
+   "level": "B1"
+  },
+  {
+   "word": "pollution",
+   "translation": "تلوث بيئي",
+   "level": "B1"
+  },
+  {
+   "word": "talented",
+   "translation": "موهوب",
+   "level": "B1"
+  },
+  {
+   "word": "decoration",
+   "translation": "زينة",
+   "level": "B1"
+  },
+  {
+   "word": "border",
+   "translation": "حدود",
+   "level": "B1"
+  },
+  {
+   "word": "iron",
+   "translation": "حديد",
+   "level": "B1"
+  },
+  {
+   "word": "eastern",
+   "translation": "شرقي",
+   "level": "B1"
+  },
+  {
+   "word": "western",
+   "translation": "غربي",
+   "level": "B1"
+  },
+  {
+   "word": "connection",
+   "translation": "اتصال",
+   "level": "B1"
+  },
+  {
+   "word": "shoot",
+   "translation": "يطلق النار",
+   "level": "B1"
+  },
+  {
+   "word": "chase",
+   "translation": "يطارد",
+   "level": "B1"
+  },
+  {
+   "word": "item",
+   "translation": "بند",
+   "level": "B1"
+  },
+  {
+   "word": "contact",
+   "translation": "تواصل",
+   "level": "B1"
+  },
+  {
+   "word": "celebrate",
+   "translation": "يحتفل",
+   "level": "A2"
+  },
+  {
+   "word": "united",
+   "translation": "متحد",
+   "level": "A2"
+  },
+  {
+   "word": "peace",
+   "translation": "سلام",
+   "level": "A2"
+  },
+  {
+   "word": "possible",
+   "translation": "ممكن",
+   "level": "A2"
+  },
+  {
+   "word": "kilo",
+   "translation": "كيلوغرام",
+   "level": "A2"
+  },
+  {
+   "word": "timetable",
+   "translation": "جدول مواعيد",
+   "level": "A2"
+  },
+  {
+   "word": "arrange",
+   "translation": "يرتب",
+   "level": "A2"
+  },
+  {
+   "word": "lucky",
+   "translation": "محظوظ",
+   "level": "A2"
+  },
+  {
+   "word": "clever",
+   "translation": "ذكي، شاطر",
+   "level": "A2"
+  },
+  {
+   "word": "ski",
+   "translation": "يتزلج",
+   "level": "A2"
+  },
+  {
+   "word": "Christmas",
+   "translation": "عيد الميلاد",
+   "level": "A2"
+  },
+  {
+   "word": "unusual",
+   "translation": "غير مألوف",
+   "level": "A2"
+  },
+  {
+   "word": "van",
+   "translation": "شاحنة مغلقة صغيرة",
+   "level": "A2"
+  },
+  {
+   "word": "sale",
+   "translation": "بيع، مبيعات",
+   "level": "A2"
+  },
+  {
+   "word": "sir",
+   "translation": "سيدي",
+   "level": "A2"
+  },
+  {
+   "word": "fly",
+   "translation": "يطير، يسافر جواً",
+   "level": "A2"
+  },
+  {
+   "word": "everywhere",
+   "translation": "في كل مكان",
+   "level": "A2"
+  },
+  {
+   "word": "nearly",
+   "translation": "تقريباً",
+   "level": "A2"
+  },
+  {
+   "word": "lovely",
+   "translation": "جميل",
+   "level": "A2"
+  },
+  {
+   "word": "land",
+   "translation": "أرض، برّ",
+   "level": "A2"
+  },
+  {
+   "word": "laptop",
+   "translation": "حاسوب محمول",
+   "level": "A1"
+  },
+  {
+   "word": "cheap",
+   "translation": "رخيص",
+   "level": "A1"
+  },
+  {
+   "word": "airport",
+   "translation": "مطار",
+   "level": "A1"
+  },
+  {
+   "word": "bus",
+   "translation": "حافلة",
+   "level": "A1"
+  },
+  {
+   "word": "Monday",
+   "translation": "الاثنين",
+   "level": "A1"
+  },
+  {
+   "word": "June",
+   "translation": "حزيران",
+   "level": "A1"
+  },
+  {
+   "word": "August",
+   "translation": "آب",
+   "level": "A1"
+  },
+  {
+   "word": "October",
+   "translation": "تشرين الأول",
+   "level": "A1"
+  },
+  {
+   "word": "dog",
+   "translation": "كلب",
+   "level": "A1"
+  },
+  {
+   "word": "hobby",
+   "translation": "هواية",
+   "level": "A1"
+  },
+  {
+   "word": "come along",
+   "translation": "يظهر، يطرأ",
+   "level": "Phrasal verb"
+  },
+  {
+   "word": "hand in",
+   "translation": "يسلّم، يقدّم",
+   "level": "Phrasal verb"
+  },
+  {
+   "word": "look after",
+   "translation": "يعتني بـ",
+   "level": "Phrasal verb"
+  },
+  {
+   "word": "run out",
+   "translation": "ينفد",
+   "level": "Phrasal verb"
+  },
+  {
+   "word": "stand for",
+   "translation": "يرمز إلى",
+   "level": "Phrasal verb"
+  },
+  {
+   "word": "take off",
+   "translation": "تُقلع (الطائرة)",
+   "level": "Phrasal verb"
+  },
+  {
+   "word": "advocate for",
+   "translation": "يناصر",
+   "level": "Phrasal verb"
+  },
+  {
+   "word": "agree with",
+   "translation": "يتفق مع",
+   "level": "Phrasal verb"
+  },
+  {
+   "word": "concentrate on",
+   "translation": "يركز على",
+   "level": "Phrasal verb"
+  },
+  {
+   "word": "interfere in",
+   "translation": "يتدخل في",
+   "level": "Phrasal verb"
+  },
+  {
+   "word": "provide with",
+   "translation": "يزود بـ",
+   "level": "Phrasal verb"
+  },
+  {
+   "word": "World Trade Organization (WTO)",
+   "translation": "منظمة التجارة العالمية",
+   "level": "Term"
+  },
+  {
+   "word": "World Health Organization (WHO)",
+   "translation": "منظمة الصحة العالمية",
+   "level": "Term"
+  },
+  {
+   "word": "UNHCR",
+   "translation": "المفوضية السامية لشؤون اللاجئين",
+   "level": "Term"
+  },
+  {
+   "word": "UNICEF",
+   "translation": "منظمة الأمم المتحدة للطفولة",
+   "level": "Term"
+  },
+  {
+   "word": "UNESCO",
+   "translation": "منظمة الأمم المتحدة للتربية والعلم والثقافة",
+   "level": "Term"
+  },
+  {
+   "word": "UNRWA",
+   "translation": "وكالة غوث وتشغيل اللاجئين (الأونروا)",
+   "level": "Term"
+  },
+  {
+   "word": "UNCRC",
+   "translation": "اتفاقية حقوق الطفل",
+   "level": "Term"
+  },
+  {
+   "word": "the Security Council",
+   "translation": "مجلس الأمن",
+   "level": "Term"
+  },
+  {
+   "word": "the General Assembly",
+   "translation": "الجمعية العامة",
+   "level": "Term"
+  },
+  {
+   "word": "the League of Nations",
+   "translation": "عصبة الأمم",
+   "level": "Term"
+  },
+  {
+   "word": "come into existence",
+   "translation": "يخرج إلى الوجود",
+   "level": "Term"
+  },
+  {
+   "word": "civil war",
+   "translation": "حرب أهلية",
+   "level": "Term"
+  },
+  {
+   "word": "civil society",
+   "translation": "المجتمع المدني",
+   "level": "Term"
+  },
+  {
+   "word": "private sector",
+   "translation": "القطاع الخاص",
+   "level": "Term"
+  },
+  {
+   "word": "social welfare",
+   "translation": "الرعاية الاجتماعية",
+   "level": "Term"
+  },
+  {
+   "word": "peaceful means",
+   "translation": "وسائل سلمية",
+   "level": "Term"
+  },
+  {
+   "word": "play a role",
+   "translation": "يؤدي دوراً",
+   "level": "Term"
+  },
+  {
+   "word": "assessed dues",
+   "translation": "الاشتراكات المقررة",
+   "level": "Term"
+  },
+  {
+   "word": "at-risk areas",
+   "translation": "المناطق المعرضة للخطر",
+   "level": "Term"
+  },
+  {
+   "word": "in need",
+   "translation": "محتاج",
+   "level": "Term"
+  },
+  {
+   "word": "in accordance with",
+   "translation": "وفقاً لـ",
+   "level": "Term"
+  },
+  {
+   "word": "at last",
+   "translation": "أخيراً",
+   "level": "Term"
+  },
+  {
+   "word": "word stress",
+   "translation": "نبر الكلمة",
+   "level": "Term"
+  },
+  {
+   "word": "as soon as",
+   "translation": "حالما",
+   "level": "Term"
+  },
+  {
+   "word": "as long as",
+   "translation": "طالما",
+   "level": "Term"
+  },
+  {
+   "word": "hold a meeting",
+   "translation": "يعقد اجتماعاً",
+   "level": "Term"
+  },
+  {
+   "word": "on top of the world",
+   "translation": "في غاية السعادة",
+   "level": "Term"
+  },
+  {
+   "word": "so far",
+   "translation": "حتى الآن",
+   "level": "Term"
+  },
+  {
+   "word": "a team effort",
+   "translation": "جهد جماعي",
+   "level": "Term"
+  },
+  {
+   "word": "come on",
+   "translation": "هيّا، بربك",
+   "level": "Term"
+  },
+  {
+   "word": "in the first place",
+   "translation": "من الأساس",
+   "level": "Term"
+  },
+  {
+   "word": "have nothing to do with",
+   "translation": "لا علاقة له بـ",
+   "level": "Term"
+  },
+  {
+   "word": "pretty much",
+   "translation": "تقريباً",
+   "level": "Term"
+  },
+  {
+   "word": "do’s and don’ts",
+   "translation": "المسموحات والممنوعات",
+   "level": "Term"
+  },
+  {
+   "word": "take place",
+   "translation": "يحدث",
+   "level": "Term"
+  },
+  {
+   "word": "come to mind",
+   "translation": "يخطر بالبال",
+   "level": "Term"
+  },
+  {
+   "word": "the Cold War",
+   "translation": "الحرب الباردة",
+   "level": "Term"
+  },
+  {
+   "word": "the Iron Curtain",
+   "translation": "الستار الحديدي",
+   "level": "Term"
+  },
+  {
+   "word": "curriculum vitae (CV)",
+   "translation": "السيرة الذاتية",
+   "level": "Term"
+  }
+ ],
+ "tables": []
+}
