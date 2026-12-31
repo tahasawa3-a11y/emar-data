@@ -1,0 +1,1040 @@
+{
+ "vocabulary": [
+  {
+   "word": "collocation",
+   "translation": "متلازمة لفظية",
+   "level": "C2"
+  },
+  {
+   "word": "decompose",
+   "translation": "يتحلل",
+   "level": "C2"
+  },
+  {
+   "word": "nitrogen",
+   "translation": "نيتروجين",
+   "level": "C2"
+  },
+  {
+   "word": "usable",
+   "translation": "قابل للاستخدام",
+   "level": "C2"
+  },
+  {
+   "word": "biochemical",
+   "translation": "كيميائي حيوي",
+   "level": "C2"
+  },
+  {
+   "word": "influenza",
+   "translation": "الإنفلونزا",
+   "level": "C2"
+  },
+  {
+   "word": "strep",
+   "translation": "المكورات العقدية",
+   "level": "C2"
+  },
+  {
+   "word": "swab",
+   "translation": "مسحة طبية",
+   "level": "C2"
+  },
+  {
+   "word": "alienate",
+   "translation": "يُنفّر",
+   "level": "C2"
+  },
+  {
+   "word": "mute",
+   "translation": "صامت، أبكم",
+   "level": "C2"
+  },
+  {
+   "word": "halfpenny",
+   "translation": "نصف بنس",
+   "level": "C2"
+  },
+  {
+   "word": "alight",
+   "translation": "مشتعل، يترجّل",
+   "level": "C2"
+  },
+  {
+   "word": "mnemonic",
+   "translation": "وسيلة تذكّر",
+   "level": "C2"
+  },
+  {
+   "word": "microbiologist",
+   "translation": "عالم أحياء دقيقة",
+   "level": "C2"
+  },
+  {
+   "word": "uncontaminated",
+   "translation": "غير ملوث",
+   "level": "C2"
+  },
+  {
+   "word": "amoxicillin",
+   "translation": "أموكسيسيلين",
+   "level": "C2"
+  },
+  {
+   "word": "gentamicin",
+   "translation": "جنتاميسين",
+   "level": "C2"
+  },
+  {
+   "word": "bacteriologist",
+   "translation": "عالم جراثيم",
+   "level": "C2"
+  },
+  {
+   "word": "hypothetical",
+   "translation": "افتراضي",
+   "level": "C2"
+  },
+  {
+   "word": "swampland",
+   "translation": "أرض مستنقعية",
+   "level": "C2"
+  },
+  {
+   "word": "microorganism",
+   "translation": "كائن دقيق",
+   "level": "C1"
+  },
+  {
+   "word": "infectious",
+   "translation": "مُعدٍ",
+   "level": "C1"
+  },
+  {
+   "word": "organism",
+   "translation": "كائن حي",
+   "level": "C1"
+  },
+  {
+   "word": "gut",
+   "translation": "الأمعاء",
+   "level": "C1"
+  },
+  {
+   "word": "digest",
+   "translation": "يهضم",
+   "level": "C1"
+  },
+  {
+   "word": "reproduce",
+   "translation": "يتكاثر",
+   "level": "C1"
+  },
+  {
+   "word": "hijack",
+   "translation": "يختطف، يستولي على",
+   "level": "C1"
+  },
+  {
+   "word": "viral",
+   "translation": "فيروسي",
+   "level": "C1"
+  },
+  {
+   "word": "bacterial",
+   "translation": "جرثومي",
+   "level": "C1"
+  },
+  {
+   "word": "arise",
+   "translation": "ينشأ",
+   "level": "C1"
+  },
+  {
+   "word": "urine",
+   "translation": "بول",
+   "level": "C1"
+  },
+  {
+   "word": "acute",
+   "translation": "حاد",
+   "level": "C1"
+  },
+  {
+   "word": "exhaust",
+   "translation": "يُنهك، عادم",
+   "level": "C1"
+  },
+  {
+   "word": "yolk",
+   "translation": "صفار البيض",
+   "level": "C1"
+  },
+  {
+   "word": "crumb",
+   "translation": "فتات",
+   "level": "C1"
+  },
+  {
+   "word": "foul",
+   "translation": "مخالفة (رياضية)",
+   "level": "C1"
+  },
+  {
+   "word": "hygienic",
+   "translation": "صحي، نظيف",
+   "level": "C1"
+  },
+  {
+   "word": "hygiene",
+   "translation": "النظافة الصحية",
+   "level": "C1"
+  },
+  {
+   "word": "prohibit",
+   "translation": "يحظر",
+   "level": "C1"
+  },
+  {
+   "word": "immune",
+   "translation": "مناعي",
+   "level": "C1"
+  },
+  {
+   "word": "excessive",
+   "translation": "مفرط",
+   "level": "C1"
+  },
+  {
+   "word": "spectrum",
+   "translation": "طيف",
+   "level": "C1"
+  },
+  {
+   "word": "penicillin",
+   "translation": "بنسلين",
+   "level": "C1"
+  },
+  {
+   "word": "swelling",
+   "translation": "تورّم",
+   "level": "C1"
+  },
+  {
+   "word": "overuse",
+   "translation": "يفرط في الاستخدام",
+   "level": "C1"
+  },
+  {
+   "word": "resistant",
+   "translation": "مقاوم",
+   "level": "C1"
+  },
+  {
+   "word": "resistance",
+   "translation": "مقاومة",
+   "level": "C1"
+  },
+  {
+   "word": "fulfil",
+   "translation": "يُنجز، يحقق",
+   "level": "C1"
+  },
+  {
+   "word": "strive",
+   "translation": "يسعى جاهداً",
+   "level": "C1"
+  },
+  {
+   "word": "fluency",
+   "translation": "طلاقة",
+   "level": "C1"
+  },
+  {
+   "word": "imaginative",
+   "translation": "تخيّلي",
+   "level": "C1"
+  },
+  {
+   "word": "contaminate",
+   "translation": "يلوّث",
+   "level": "C1"
+  },
+  {
+   "word": "bacterium",
+   "translation": "جرثومة (مفرد bacteria)",
+   "level": "B2"
+  },
+  {
+   "word": "conditional",
+   "translation": "شرطي",
+   "level": "B2"
+  },
+  {
+   "word": "naked",
+   "translation": "عارٍ، مجرّد",
+   "level": "B2"
+  },
+  {
+   "word": "symptom",
+   "translation": "عَرَض مرضي",
+   "level": "B2"
+  },
+  {
+   "word": "survive",
+   "translation": "ينجو، يبقى حياً",
+   "level": "B2"
+  },
+  {
+   "word": "soil",
+   "translation": "تربة",
+   "level": "B2"
+  },
+  {
+   "word": "harmful",
+   "translation": "ضارّ",
+   "level": "B2"
+  },
+  {
+   "word": "organic",
+   "translation": "عضوي",
+   "level": "B2"
+  },
+  {
+   "word": "convert",
+   "translation": "يحوّل",
+   "level": "B2"
+  },
+  {
+   "word": "multiply",
+   "translation": "يتكاثر، يتضاعف",
+   "level": "B2"
+  },
+  {
+   "word": "infect",
+   "translation": "يُعدي",
+   "level": "B2"
+  },
+  {
+   "word": "whereas",
+   "translation": "بينما",
+   "level": "B2"
+  },
+  {
+   "word": "poisoning",
+   "translation": "تسمم",
+   "level": "B2"
+  },
+  {
+   "word": "lung",
+   "translation": "رئة",
+   "level": "B2"
+  },
+  {
+   "word": "substance",
+   "translation": "مادة",
+   "level": "B2"
+  },
+  {
+   "word": "corresponding",
+   "translation": "المقابل، الموافق",
+   "level": "B2"
+  },
+  {
+   "word": "temper",
+   "translation": "مزاج، أعصاب",
+   "level": "B2"
+  },
+  {
+   "word": "logically",
+   "translation": "منطقياً",
+   "level": "B2"
+  },
+  {
+   "word": "sword",
+   "translation": "سيف",
+   "level": "B2"
+  },
+  {
+   "word": "wrist",
+   "translation": "معصم",
+   "level": "B2"
+  },
+  {
+   "word": "rhyme",
+   "translation": "قافية",
+   "level": "B2"
+  },
+  {
+   "word": "knot",
+   "translation": "عقدة",
+   "level": "B2"
+  },
+  {
+   "word": "choir",
+   "translation": "جوقة",
+   "level": "B2"
+  },
+  {
+   "word": "infinitive",
+   "translation": "المصدر (في النحو)",
+   "level": "B2"
+  },
+  {
+   "word": "penalty",
+   "translation": "ركلة جزاء، عقوبة",
+   "level": "B2"
+  },
+  {
+   "word": "diploma",
+   "translation": "دبلوم",
+   "level": "B2"
+  },
+  {
+   "word": "generously",
+   "translation": "بسخاء",
+   "level": "B2"
+  },
+  {
+   "word": "caller",
+   "translation": "المتصل",
+   "level": "B2"
+  },
+  {
+   "word": "typically",
+   "translation": "عادةً",
+   "level": "B2"
+  },
+  {
+   "word": "cautious",
+   "translation": "حذر",
+   "level": "B2"
+  },
+  {
+   "word": "dose",
+   "translation": "جرعة",
+   "level": "B2"
+  },
+  {
+   "word": "incorrectly",
+   "translation": "بشكل خاطئ",
+   "level": "B2"
+  },
+  {
+   "word": "threat",
+   "translation": "تهديد",
+   "level": "B2"
+  },
+  {
+   "word": "reasonable",
+   "translation": "معقول",
+   "level": "B2"
+  },
+  {
+   "word": "effective",
+   "translation": "فعّال",
+   "level": "B2"
+  },
+  {
+   "word": "invest",
+   "translation": "يستثمر",
+   "level": "B2"
+  },
+  {
+   "word": "kit",
+   "translation": "عُدّة",
+   "level": "B2"
+  },
+  {
+   "word": "truly",
+   "translation": "حقاً",
+   "level": "B2"
+  },
+  {
+   "word": "fasten",
+   "translation": "يربط، يثبّت",
+   "level": "B2"
+  },
+  {
+   "word": "operator",
+   "translation": "عامل المقسم",
+   "level": "B2"
+  },
+  {
+   "word": "extension",
+   "translation": "رقم داخلي، تمديد",
+   "level": "B2"
+  },
+  {
+   "word": "cart",
+   "translation": "عربة",
+   "level": "B2"
+  },
+  {
+   "word": "qualification",
+   "translation": "مؤهل",
+   "level": "B2"
+  },
+  {
+   "word": "range",
+   "translation": "مجموعة متنوعة، مدى",
+   "level": "B2"
+  },
+  {
+   "word": "silent",
+   "translation": "صامت",
+   "level": "B1"
+  },
+  {
+   "word": "differ",
+   "translation": "يختلف",
+   "level": "B1"
+  },
+  {
+   "word": "throat",
+   "translation": "حلق",
+   "level": "B1"
+  },
+  {
+   "word": "tube",
+   "translation": "أنبوب",
+   "level": "B1"
+  },
+  {
+   "word": "muscle",
+   "translation": "عضلة",
+   "level": "B1"
+  },
+  {
+   "word": "calm",
+   "translation": "هادئ",
+   "level": "B1"
+  },
+  {
+   "word": "ghost",
+   "translation": "شبح",
+   "level": "B1"
+  },
+  {
+   "word": "whale",
+   "translation": "حوت",
+   "level": "B1"
+  },
+  {
+   "word": "bomb",
+   "translation": "قنبلة",
+   "level": "B1"
+  },
+  {
+   "word": "salmon",
+   "translation": "سمك السلمون",
+   "level": "B1"
+  },
+  {
+   "word": "comb",
+   "translation": "مشط",
+   "level": "B1"
+  },
+  {
+   "word": "thumb",
+   "translation": "إبهام",
+   "level": "B1"
+  },
+  {
+   "word": "label",
+   "translation": "يضع اسماً، ملصق",
+   "level": "B1"
+  },
+  {
+   "word": "imaginary",
+   "translation": "خيالي",
+   "level": "B1"
+  },
+  {
+   "word": "referee",
+   "translation": "حَكَم",
+   "level": "B1"
+  },
+  {
+   "word": "kick",
+   "translation": "ركلة",
+   "level": "B1"
+  },
+  {
+   "word": "receptionist",
+   "translation": "موظف استقبال",
+   "level": "B1"
+  },
+  {
+   "word": "engaged",
+   "translation": "مشغول (الخط)",
+   "level": "B1"
+  },
+  {
+   "word": "neighbourhood",
+   "translation": "حيّ",
+   "level": "B1"
+  },
+  {
+   "word": "environment",
+   "translation": "بيئة",
+   "level": "B1"
+  },
+  {
+   "word": "breathe",
+   "translation": "يتنفس",
+   "level": "B1"
+  },
+  {
+   "word": "variety",
+   "translation": "تنوّع",
+   "level": "B1"
+  },
+  {
+   "word": "narrow",
+   "translation": "ضيق",
+   "level": "B1"
+  },
+  {
+   "word": "tongue",
+   "translation": "لسان",
+   "level": "B1"
+  },
+  {
+   "word": "behaviour",
+   "translation": "سلوك",
+   "level": "B1"
+  },
+  {
+   "word": "remain",
+   "translation": "يبقى",
+   "level": "B1"
+  },
+  {
+   "word": "discovery",
+   "translation": "اكتشاف",
+   "level": "B1"
+  },
+  {
+   "word": "magic",
+   "translation": "سحر",
+   "level": "B1"
+  },
+  {
+   "word": "rat",
+   "translation": "جرذ",
+   "level": "B1"
+  },
+  {
+   "word": "millionaire",
+   "translation": "مليونير",
+   "level": "B1"
+  },
+  {
+   "word": "likely",
+   "translation": "مرجّح",
+   "level": "B1"
+  },
+  {
+   "word": "poetry",
+   "translation": "شِعر",
+   "level": "B1"
+  },
+  {
+   "word": "mall",
+   "translation": "مركز تسوق",
+   "level": "B1"
+  },
+  {
+   "word": "trolley",
+   "translation": "عربة تسوق",
+   "level": "B1"
+  },
+  {
+   "word": "flu",
+   "translation": "زكام، إنفلونزا",
+   "level": "A2"
+  },
+  {
+   "word": "stomach",
+   "translation": "معدة",
+   "level": "A2"
+  },
+  {
+   "word": "fan",
+   "translation": "معجب",
+   "level": "A2"
+  },
+  {
+   "word": "climb",
+   "translation": "يتسلق",
+   "level": "A2"
+  },
+  {
+   "word": "business",
+   "translation": "عمل تجاري",
+   "level": "A2"
+  },
+  {
+   "word": "knee",
+   "translation": "ركبة",
+   "level": "A2"
+  },
+  {
+   "word": "scissors",
+   "translation": "مقص",
+   "level": "A2"
+  },
+  {
+   "word": "balloon",
+   "translation": "بالون",
+   "level": "A2"
+  },
+  {
+   "word": "whole",
+   "translation": "كامل",
+   "level": "A2"
+  },
+  {
+   "word": "circle",
+   "translation": "يضع دائرة",
+   "level": "A2"
+  },
+  {
+   "word": "unhappy",
+   "translation": "غير سعيد",
+   "level": "A2"
+  },
+  {
+   "word": "kill",
+   "translation": "يقتل",
+   "level": "A2"
+  },
+  {
+   "word": "percent",
+   "translation": "بالمئة",
+   "level": "A2"
+  },
+  {
+   "word": "quiz",
+   "translation": "اختبار قصير",
+   "level": "A2"
+  },
+  {
+   "word": "invitation",
+   "translation": "دعوة",
+   "level": "A2"
+  },
+  {
+   "word": "model",
+   "translation": "عارض أزياء، نموذج",
+   "level": "A2"
+  },
+  {
+   "word": "fireman",
+   "translation": "رجل إطفاء",
+   "level": "A2"
+  },
+  {
+   "word": "thief",
+   "translation": "لص",
+   "level": "A2"
+  },
+  {
+   "word": "crowded",
+   "translation": "مزدحم",
+   "level": "A2"
+  },
+  {
+   "word": "glove",
+   "translation": "قفاز",
+   "level": "A2"
+  },
+  {
+   "word": "touch",
+   "translation": "يلمس",
+   "level": "A2"
+  },
+  {
+   "word": "ear",
+   "translation": "أذن",
+   "level": "A1"
+  },
+  {
+   "word": "autumn",
+   "translation": "الخريف",
+   "level": "A1"
+  },
+  {
+   "word": "Wednesday",
+   "translation": "الأربعاء",
+   "level": "A1"
+  },
+  {
+   "word": "postcard",
+   "translation": "بطاقة بريدية",
+   "level": "A1"
+  },
+  {
+   "word": "message",
+   "translation": "رسالة",
+   "level": "A1"
+  },
+  {
+   "word": "welcome",
+   "translation": "يرحّب",
+   "level": "A1"
+  },
+  {
+   "word": "bicycle",
+   "translation": "دراجة هوائية",
+   "level": "A1"
+  },
+  {
+   "word": "airplane",
+   "translation": "طائرة",
+   "level": "A1"
+  },
+  {
+   "word": "park",
+   "translation": "حديقة عامة",
+   "level": "A1"
+  },
+  {
+   "word": "hat",
+   "translation": "قبعة",
+   "level": "A1"
+  },
+  {
+   "word": "winter",
+   "translation": "الشتاء",
+   "level": "A1"
+  },
+  {
+   "word": "aunt",
+   "translation": "عمة، خالة",
+   "level": "A1"
+  },
+  {
+   "word": "bye",
+   "translation": "وداعاً",
+   "level": "A1"
+  },
+  {
+   "word": "thank",
+   "translation": "يشكر",
+   "level": "A1"
+  },
+  {
+   "word": "toilet",
+   "translation": "مرحاض",
+   "level": "A1"
+  },
+  {
+   "word": "carry out",
+   "translation": "يُجري، ينفّذ",
+   "level": "Phrasal verb"
+  },
+  {
+   "word": "hold on",
+   "translation": "انتظر على الخط",
+   "level": "Phrasal verb"
+  },
+  {
+   "word": "put through",
+   "translation": "يحوّل المكالمة",
+   "level": "Phrasal verb"
+  },
+  {
+   "word": "ring back",
+   "translation": "يعاود الاتصال",
+   "level": "Phrasal verb"
+  },
+  {
+   "word": "move up",
+   "translation": "يرتقي",
+   "level": "Phrasal verb"
+  },
+  {
+   "word": "convert to",
+   "translation": "يحوّل إلى",
+   "level": "Phrasal verb"
+  },
+  {
+   "word": "differ in",
+   "translation": "يختلف في",
+   "level": "Phrasal verb"
+  },
+  {
+   "word": "resistant to",
+   "translation": "مقاوم لـ",
+   "level": "Phrasal verb"
+  },
+  {
+   "word": "the naked eye",
+   "translation": "العين المجردة",
+   "level": "Term"
+  },
+  {
+   "word": "on its own",
+   "translation": "بمفرده",
+   "level": "Term"
+  },
+  {
+   "word": "common cold",
+   "translation": "الزكام العادي",
+   "level": "Term"
+  },
+  {
+   "word": "strep throat",
+   "translation": "التهاب الحلق العقدي",
+   "level": "Term"
+  },
+  {
+   "word": "ear infection",
+   "translation": "التهاب الأذن",
+   "level": "Term"
+  },
+  {
+   "word": "food poisoning",
+   "translation": "التسمم الغذائي",
+   "level": "Term"
+  },
+  {
+   "word": "immune system",
+   "translation": "الجهاز المناعي",
+   "level": "Term"
+  },
+  {
+   "word": "broad spectrum",
+   "translation": "واسع الطيف",
+   "level": "Term"
+  },
+  {
+   "word": "narrow spectrum",
+   "translation": "ضيق الطيف",
+   "level": "Term"
+  },
+  {
+   "word": "lose one’s temper",
+   "translation": "يفقد أعصابه",
+   "level": "Term"
+  },
+  {
+   "word": "meet expectations",
+   "translation": "يلبي التوقعات",
+   "level": "Term"
+  },
+  {
+   "word": "make an effort",
+   "translation": "يبذل جهداً",
+   "level": "Term"
+  },
+  {
+   "word": "raise taxes",
+   "translation": "يرفع الضرائب",
+   "level": "Term"
+  },
+  {
+   "word": "run the risk of",
+   "translation": "يخاطر بـ",
+   "level": "Term"
+  },
+  {
+   "word": "give someone a lift",
+   "translation": "يوصل شخصاً",
+   "level": "Term"
+  },
+  {
+   "word": "top-quality",
+   "translation": "عالي الجودة",
+   "level": "Term"
+  },
+  {
+   "word": "silent letter",
+   "translation": "حرف لا يُلفظ",
+   "level": "Term"
+  },
+  {
+   "word": "take a message",
+   "translation": "يأخذ رسالة",
+   "level": "Term"
+  },
+  {
+   "word": "ASAP (as soon as possible)",
+   "translation": "بأسرع وقت ممكن",
+   "level": "Term"
+  },
+  {
+   "word": "steering wheel",
+   "translation": "مقود السيارة",
+   "level": "Term"
+  },
+  {
+   "word": "hand brake",
+   "translation": "مكبح اليد",
+   "level": "Term"
+  },
+  {
+   "word": "at the wheel",
+   "translation": "أثناء القيادة",
+   "level": "Term"
+  },
+  {
+   "word": "seat belt",
+   "translation": "حزام الأمان",
+   "level": "Term"
+  },
+  {
+   "word": "public transport",
+   "translation": "النقل العام",
+   "level": "Term"
+  },
+  {
+   "word": "germ-free",
+   "translation": "خالٍ من الجراثيم",
+   "level": "Term"
+  },
+  {
+   "word": "environmental health",
+   "translation": "الصحة البيئية",
+   "level": "Term"
+  },
+  {
+   "word": "environmentally friendly",
+   "translation": "صديق للبيئة",
+   "level": "Term"
+  },
+  {
+   "word": "environmental science",
+   "translation": "علم البيئة",
+   "level": "Term"
+  },
+  {
+   "word": "shopping trolley",
+   "translation": "عربة التسوق",
+   "level": "Term"
+  },
+  {
+   "word": "general knowledge",
+   "translation": "المعلومات العامة",
+   "level": "Term"
+  },
+  {
+   "word": "burn to ashes",
+   "translation": "يحترق حتى الرماد",
+   "level": "Term"
+  },
+  {
+   "word": "in time",
+   "translation": "في الوقت المناسب",
+   "level": "Term"
+  },
+  {
+   "word": "on time",
+   "translation": "في الموعد المحدد",
+   "level": "Term"
+  }
+ ],
+ "tables": []
+}
