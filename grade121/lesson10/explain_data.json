@@ -1,0 +1,950 @@
+{
+ "vocabulary": [
+  {
+   "word": "intonation",
+   "translation": "تنغيم الصوت",
+   "level": "C2"
+  },
+  {
+   "word": "homesickness",
+   "translation": "الحنين إلى الوطن",
+   "level": "C2"
+  },
+  {
+   "word": "romanticise",
+   "translation": "يُضفي صورة مثالية",
+   "level": "C2"
+  },
+  {
+   "word": "ill-will",
+   "translation": "سوء النية",
+   "level": "C2"
+  },
+  {
+   "word": "displease",
+   "translation": "يُغضب، يُستاء منه",
+   "level": "C2"
+  },
+  {
+   "word": "slurp",
+   "translation": "يرتشف بصوت",
+   "level": "C2"
+  },
+  {
+   "word": "maple",
+   "translation": "شجر القيقب",
+   "level": "C2"
+  },
+  {
+   "word": "sap",
+   "translation": "عُصارة الشجر",
+   "level": "C2"
+  },
+  {
+   "word": "shack",
+   "translation": "كوخ",
+   "level": "C2"
+  },
+  {
+   "word": "bagel",
+   "translation": "كعك البيغل",
+   "level": "C2"
+  },
+  {
+   "word": "misconception",
+   "translation": "مفهوم خاطئ",
+   "level": "C2"
+  },
+  {
+   "word": "disturbance",
+   "translation": "اضطراب",
+   "level": "C1"
+  },
+  {
+   "word": "rejection",
+   "translation": "رفض",
+   "level": "C1"
+  },
+  {
+   "word": "adjustment",
+   "translation": "تكيّف، تعديل",
+   "level": "C1"
+  },
+  {
+   "word": "adaptation",
+   "translation": "تأقلم",
+   "level": "C1"
+  },
+  {
+   "word": "integration",
+   "translation": "اندماج",
+   "level": "C1"
+  },
+  {
+   "word": "invaluable",
+   "translation": "لا يُقدَّر بثمن",
+   "level": "C1"
+  },
+  {
+   "word": "supposedly",
+   "translation": "على حد الزعم",
+   "level": "C1"
+  },
+  {
+   "word": "prose",
+   "translation": "نثر",
+   "level": "C1"
+  },
+  {
+   "word": "gratitude",
+   "translation": "امتنان",
+   "level": "C1"
+  },
+  {
+   "word": "punctual",
+   "translation": "دقيق في مواعيده",
+   "level": "C1"
+  },
+  {
+   "word": "supplier",
+   "translation": "مُورِّد",
+   "level": "C1"
+  },
+  {
+   "word": "offend",
+   "translation": "يُسيء إلى",
+   "level": "C1"
+  },
+  {
+   "word": "Mandarin",
+   "translation": "اللغة الصينية (الماندرين)",
+   "level": "C1"
+  },
+  {
+   "word": "syrup",
+   "translation": "شراب كثيف",
+   "level": "C1"
+  },
+  {
+   "word": "output",
+   "translation": "إنتاج",
+   "level": "C1"
+  },
+  {
+   "word": "depict",
+   "translation": "يصوّر",
+   "level": "C1"
+  },
+  {
+   "word": "Mediterranean",
+   "translation": "متوسطي",
+   "level": "C1"
+  },
+  {
+   "word": "digit",
+   "translation": "خانة عددية",
+   "level": "C1"
+  },
+  {
+   "word": "chilly",
+   "translation": "بارد قليلاً",
+   "level": "C1"
+  },
+  {
+   "word": "beneath",
+   "translation": "تحت",
+   "level": "C1"
+  },
+  {
+   "word": "tart",
+   "translation": "فطيرة صغيرة",
+   "level": "C1"
+  },
+  {
+   "word": "affirmative",
+   "translation": "مُثبَت",
+   "level": "C1"
+  },
+  {
+   "word": "prohibition",
+   "translation": "حظر",
+   "level": "C1"
+  },
+  {
+   "word": "impose",
+   "translation": "يفرض",
+   "level": "C1"
+  },
+  {
+   "word": "deduction",
+   "translation": "استنتاج",
+   "level": "C1"
+  },
+  {
+   "word": "transition",
+   "translation": "انتقال",
+   "level": "B2"
+  },
+  {
+   "word": "boredom",
+   "translation": "ملل",
+   "level": "B2"
+  },
+  {
+   "word": "honeymoon",
+   "translation": "شهر العسل",
+   "level": "B2"
+  },
+  {
+   "word": "frustration",
+   "translation": "إحباط",
+   "level": "B2"
+  },
+  {
+   "word": "initially",
+   "translation": "في البداية",
+   "level": "B2"
+  },
+  {
+   "word": "incredibly",
+   "translation": "بشكل لا يصدّق",
+   "level": "B2"
+  },
+  {
+   "word": "incredible",
+   "translation": "مذهل",
+   "level": "B2"
+  },
+  {
+   "word": "physically",
+   "translation": "جسدياً",
+   "level": "B2"
+  },
+  {
+   "word": "disrespectful",
+   "translation": "غير محترم",
+   "level": "B2"
+  },
+  {
+   "word": "certainty",
+   "translation": "يقين",
+   "level": "B2"
+  },
+  {
+   "word": "lack",
+   "translation": "انعدام، نقص",
+   "level": "B2"
+  },
+  {
+   "word": "squash",
+   "translation": "رياضة الإسكواش",
+   "level": "B2"
+  },
+  {
+   "word": "canteen",
+   "translation": "مقصف",
+   "level": "B2"
+  },
+  {
+   "word": "apparently",
+   "translation": "على ما يبدو",
+   "level": "B2"
+  },
+  {
+   "word": "dine",
+   "translation": "يتناول العشاء",
+   "level": "B2"
+  },
+  {
+   "word": "insulting",
+   "translation": "مُهين",
+   "level": "B2"
+  },
+  {
+   "word": "greedy",
+   "translation": "جشع",
+   "level": "B2"
+  },
+  {
+   "word": "inconvenience",
+   "translation": "إزعاج",
+   "level": "B2"
+  },
+  {
+   "word": "regards",
+   "translation": "تحيات",
+   "level": "B2"
+  },
+  {
+   "word": "handkerchief",
+   "translation": "منديل",
+   "level": "B2"
+  },
+  {
+   "word": "straw",
+   "translation": "قشّ",
+   "level": "B2"
+  },
+  {
+   "word": "funeral",
+   "translation": "جنازة",
+   "level": "B2"
+  },
+  {
+   "word": "province",
+   "translation": "مقاطعة، محافظة",
+   "level": "B2"
+  },
+  {
+   "word": "producer",
+   "translation": "منتِج",
+   "level": "B2"
+  },
+  {
+   "word": "passage",
+   "translation": "مقطع نصي",
+   "level": "B2"
+  },
+  {
+   "word": "mild",
+   "translation": "معتدل",
+   "level": "B2"
+  },
+  {
+   "word": "tunnel",
+   "translation": "نفق",
+   "level": "B2"
+  },
+  {
+   "word": "caramel",
+   "translation": "كراميل",
+   "level": "B2"
+  },
+  {
+   "word": "judgement",
+   "translation": "حُكم، تقدير",
+   "level": "B2"
+  },
+  {
+   "word": "immigrant",
+   "translation": "مهاجر",
+   "level": "B2"
+  },
+  {
+   "word": "bond",
+   "translation": "رابطة",
+   "level": "B2"
+  },
+  {
+   "word": "incident",
+   "translation": "حادثة",
+   "level": "B2"
+  },
+  {
+   "word": "criticise",
+   "translation": "ينتقد",
+   "level": "B2"
+  },
+  {
+   "word": "smartly",
+   "translation": "بأناقة",
+   "level": "B2"
+  },
+  {
+   "word": "reserve",
+   "translation": "يحجز",
+   "level": "B2"
+  },
+  {
+   "word": "antique",
+   "translation": "قطعة أثرية",
+   "level": "B2"
+  },
+  {
+   "word": "dye",
+   "translation": "يصبغ",
+   "level": "B2"
+  },
+  {
+   "word": "ridiculous",
+   "translation": "سخيف، مضحك",
+   "level": "B2"
+  },
+  {
+   "word": "fool",
+   "translation": "يخدع",
+   "level": "B2"
+  },
+  {
+   "word": "crust",
+   "translation": "قشرة العجين",
+   "level": "B2"
+  },
+  {
+   "word": "foreign",
+   "translation": "أجنبي",
+   "level": "B1"
+  },
+  {
+   "word": "custom",
+   "translation": "عادة، تقليد",
+   "level": "B1"
+  },
+  {
+   "word": "anger",
+   "translation": "غضب",
+   "level": "B1"
+  },
+  {
+   "word": "extreme",
+   "translation": "شديد",
+   "level": "B1"
+  },
+  {
+   "word": "extremely",
+   "translation": "للغاية",
+   "level": "B1"
+  },
+  {
+   "word": "relaxed",
+   "translation": "مسترخٍ",
+   "level": "B1"
+  },
+  {
+   "word": "pumpkin",
+   "translation": "يقطين",
+   "level": "B1"
+  },
+  {
+   "word": "content",
+   "translation": "محتوى",
+   "level": "B1"
+  },
+  {
+   "word": "tag",
+   "translation": "سؤال ذيلي، بطاقة",
+   "level": "B1"
+  },
+  {
+   "word": "backache",
+   "translation": "ألم الظهر",
+   "level": "B1"
+  },
+  {
+   "word": "disturb",
+   "translation": "يزعج",
+   "level": "B1"
+  },
+  {
+   "word": "amazing",
+   "translation": "مدهش",
+   "level": "B1"
+  },
+  {
+   "word": "ink",
+   "translation": "حبر",
+   "level": "B1"
+  },
+  {
+   "word": "visitor",
+   "translation": "زائر",
+   "level": "B1"
+  },
+  {
+   "word": "upset",
+   "translation": "منزعج، متضايق",
+   "level": "B1"
+  },
+  {
+   "word": "pleasure",
+   "translation": "سرور",
+   "level": "B1"
+  },
+  {
+   "word": "safely",
+   "translation": "بأمان",
+   "level": "B1"
+  },
+  {
+   "word": "sandal",
+   "translation": "صندل",
+   "level": "B1"
+  },
+  {
+   "word": "climate",
+   "translation": "مناخ",
+   "level": "B1"
+  },
+  {
+   "word": "snowy",
+   "translation": "مثلج",
+   "level": "B1"
+  },
+  {
+   "word": "heat",
+   "translation": "يسخّن",
+   "level": "B1"
+  },
+  {
+   "word": "metro",
+   "translation": "مترو الأنفاق",
+   "level": "B1"
+  },
+  {
+   "word": "stick",
+   "translation": "عود، عصا",
+   "level": "B1"
+  },
+  {
+   "word": "destination",
+   "translation": "وِجهة",
+   "level": "B1"
+  },
+  {
+   "word": "publish",
+   "translation": "ينشر",
+   "level": "B1"
+  },
+  {
+   "word": "passenger",
+   "translation": "راكب",
+   "level": "B1"
+  },
+  {
+   "word": "old-fashioned",
+   "translation": "تقليدي الطراز",
+   "level": "B1"
+  },
+  {
+   "word": "switch",
+   "translation": "يبدّل، مفتاح تشغيل",
+   "level": "B1"
+  },
+  {
+   "word": "entry",
+   "translation": "دخول",
+   "level": "B1"
+  },
+  {
+   "word": "fare",
+   "translation": "أجرة الركوب",
+   "level": "B1"
+  },
+  {
+   "word": "totally",
+   "translation": "تماماً",
+   "level": "B1"
+  },
+  {
+   "word": "noodles",
+   "translation": "معكرونة رقيقة (نودلز)",
+   "level": "B1"
+  },
+  {
+   "word": "greeting",
+   "translation": "تحية",
+   "level": "B1"
+  },
+  {
+   "word": "exciting",
+   "translation": "مثير",
+   "level": "A2"
+  },
+  {
+   "word": "worried",
+   "translation": "قلق",
+   "level": "A2"
+  },
+  {
+   "word": "unfortunately",
+   "translation": "للأسف",
+   "level": "A2"
+  },
+  {
+   "word": "gas",
+   "translation": "غاز، وقود",
+   "level": "A2"
+  },
+  {
+   "word": "cash",
+   "translation": "نقد",
+   "level": "A2"
+  },
+  {
+   "word": "card",
+   "translation": "بطاقة",
+   "level": "A2"
+  },
+  {
+   "word": "shower",
+   "translation": "دُش",
+   "level": "A2"
+  },
+  {
+   "word": "rose",
+   "translation": "وردة",
+   "level": "A2"
+  },
+  {
+   "word": "vacation",
+   "translation": "عطلة",
+   "level": "A2"
+  },
+  {
+   "word": "leaf",
+   "translation": "ورقة شجر",
+   "level": "A2"
+  },
+  {
+   "word": "flag",
+   "translation": "عَلَم",
+   "level": "A2"
+  },
+  {
+   "word": "diary",
+   "translation": "مفكرة يومية",
+   "level": "A2"
+  },
+  {
+   "word": "rainy",
+   "translation": "ماطر",
+   "level": "A2"
+  },
+  {
+   "word": "delicious",
+   "translation": "لذيذ",
+   "level": "A2"
+  },
+  {
+   "word": "butter",
+   "translation": "زبدة",
+   "level": "A2"
+  },
+  {
+   "word": "boil",
+   "translation": "يغلي",
+   "level": "A2"
+  },
+  {
+   "word": "degree",
+   "translation": "درجة",
+   "level": "A2"
+  },
+  {
+   "word": "candy",
+   "translation": "حلوى سكرية",
+   "level": "A2"
+  },
+  {
+   "word": "map",
+   "translation": "خريطة",
+   "level": "A2"
+  },
+  {
+   "word": "uniform",
+   "translation": "زي موحد",
+   "level": "A2"
+  },
+  {
+   "word": "shelf",
+   "translation": "رفّ",
+   "level": "A2"
+  },
+  {
+   "word": "concert",
+   "translation": "حفلة موسيقية",
+   "level": "A2"
+  },
+  {
+   "word": "driver",
+   "translation": "سائق",
+   "level": "A2"
+  },
+  {
+   "word": "double",
+   "translation": "ضِعف، مزدوج",
+   "level": "A2"
+  },
+  {
+   "word": "pie",
+   "translation": "فطيرة",
+   "level": "A2"
+  },
+  {
+   "word": "bread",
+   "translation": "خبز",
+   "level": "A1"
+  },
+  {
+   "word": "tonight",
+   "translation": "الليلة",
+   "level": "A1"
+  },
+  {
+   "word": "pen",
+   "translation": "قلم حبر",
+   "level": "A1"
+  },
+  {
+   "word": "tall",
+   "translation": "طويل القامة",
+   "level": "A1"
+  },
+  {
+   "word": "museum",
+   "translation": "متحف",
+   "level": "A1"
+  },
+  {
+   "word": "ball",
+   "translation": "كرة",
+   "level": "A1"
+  },
+  {
+   "word": "yellow",
+   "translation": "أصفر",
+   "level": "A1"
+  },
+  {
+   "word": "orange",
+   "translation": "برتقالي",
+   "level": "A1"
+  },
+  {
+   "word": "mom",
+   "translation": "أمي",
+   "level": "A1"
+  },
+  {
+   "word": "jeans",
+   "translation": "بنطال جينز",
+   "level": "A1"
+  },
+  {
+   "word": "library",
+   "translation": "مكتبة عامة",
+   "level": "A1"
+  },
+  {
+   "word": "Saturday",
+   "translation": "السبت",
+   "level": "A1"
+  },
+  {
+   "word": "Sunday",
+   "translation": "الأحد",
+   "level": "A1"
+  },
+  {
+   "word": "date",
+   "translation": "تاريخ، موعد",
+   "level": "A1"
+  },
+  {
+   "word": "taxi",
+   "translation": "سيارة أجرة",
+   "level": "A1"
+  },
+  {
+   "word": "soup",
+   "translation": "حساء",
+   "level": "A1"
+  },
+  {
+   "word": "pasta",
+   "translation": "معكرونة",
+   "level": "A1"
+  },
+  {
+   "word": "chips",
+   "translation": "بطاطا مقلية",
+   "level": "A1"
+  },
+  {
+   "word": "get back",
+   "translation": "يعود إلى مكانه",
+   "level": "Phrasal verb"
+  },
+  {
+   "word": "leave behind",
+   "translation": "يترك خلفه",
+   "level": "Phrasal verb"
+  },
+  {
+   "word": "stay up",
+   "translation": "يسهر",
+   "level": "Phrasal verb"
+  },
+  {
+   "word": "switch off",
+   "translation": "يُطفئ",
+   "level": "Phrasal verb"
+  },
+  {
+   "word": "turn down",
+   "translation": "يرفض",
+   "level": "Phrasal verb"
+  },
+  {
+   "word": "aware of",
+   "translation": "مدرك لـ",
+   "level": "Phrasal verb"
+  },
+  {
+   "word": "head to",
+   "translation": "يتجه إلى",
+   "level": "Phrasal verb"
+  },
+  {
+   "word": "move to",
+   "translation": "ينتقل إلى",
+   "level": "Phrasal verb"
+  },
+  {
+   "word": "culture shock",
+   "translation": "الصدمة الثقافية",
+   "level": "Term"
+  },
+  {
+   "word": "transition shock",
+   "translation": "صدمة الانتقال",
+   "level": "Term"
+  },
+  {
+   "word": "host culture",
+   "translation": "ثقافة البلد المضيف",
+   "level": "Term"
+  },
+  {
+   "word": "well liked",
+   "translation": "محبوب",
+   "level": "Term"
+  },
+  {
+   "word": "have a wide face",
+   "translation": "له أصدقاء كثيرون ومحبوب",
+   "level": "Term"
+  },
+  {
+   "word": "lose face",
+   "translation": "يفقد ماء وجهه",
+   "level": "Term"
+  },
+  {
+   "word": "save face",
+   "translation": "يحفظ ماء وجهه",
+   "level": "Term"
+  },
+  {
+   "word": "give someone pumpkins",
+   "translation": "يرفضه أو يخيّب أمله",
+   "level": "Term"
+  },
+  {
+   "word": "break bread with",
+   "translation": "يصاحب عن قرب",
+   "level": "Term"
+  },
+  {
+   "word": "question tag",
+   "translation": "السؤال الذيلي",
+   "level": "Term"
+  },
+  {
+   "word": "gas station",
+   "translation": "محطة وقود",
+   "level": "Term"
+  },
+  {
+   "word": "credit card",
+   "translation": "بطاقة ائتمان",
+   "level": "Term"
+  },
+  {
+   "word": "in cash",
+   "translation": "نقداً",
+   "level": "Term"
+  },
+  {
+   "word": "Good for him!",
+   "translation": "هنيئاً له",
+   "level": "Term"
+  },
+  {
+   "word": "You’re kidding!",
+   "translation": "أنت تمزح!",
+   "level": "Term"
+  },
+  {
+   "word": "When in Rome, do as the Romans do",
+   "translation": "إذا كنت في قوم فاحلب في إنائهم",
+   "level": "Term"
+  },
+  {
+   "word": "kind of",
+   "translation": "نوعاً ما",
+   "level": "Term"
+  },
+  {
+   "word": "all the best",
+   "translation": "مع أطيب التمنيات",
+   "level": "Term"
+  },
+  {
+   "word": "thank-you card",
+   "translation": "بطاقة شكر",
+   "level": "Term"
+  },
+  {
+   "word": "maple syrup",
+   "translation": "شراب القيقب",
+   "level": "Term"
+  },
+  {
+   "word": "sugar shack",
+   "translation": "كوخ إنتاج السكر",
+   "level": "Term"
+  },
+  {
+   "word": "get used to",
+   "translation": "يعتاد على",
+   "level": "Term"
+  },
+  {
+   "word": "right away",
+   "translation": "فوراً",
+   "level": "Term"
+  },
+  {
+   "word": "for ages",
+   "translation": "منذ زمن طويل",
+   "level": "Term"
+  },
+  {
+   "word": "feel free",
+   "translation": "تفضّل بحرية",
+   "level": "Term"
+  },
+  {
+   "word": "on duty",
+   "translation": "في الخدمة",
+   "level": "Term"
+  },
+  {
+   "word": "take someone’s word for it",
+   "translation": "يصدّق كلامه",
+   "level": "Term"
+  },
+  {
+   "word": "No wonder",
+   "translation": "لا عجب",
+   "level": "Term"
+  },
+  {
+   "word": "New Year’s Day",
+   "translation": "رأس السنة",
+   "level": "Term"
+  }
+ ],
+ "tables": []
+}
