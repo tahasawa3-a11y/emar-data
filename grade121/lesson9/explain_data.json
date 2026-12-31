@@ -1,0 +1,815 @@
+{
+ "vocabulary": [
+  {
+   "word": "homograph",
+   "translation": "كلمة متماثلة الكتابة",
+   "level": "C2"
+  },
+  {
+   "word": "vested",
+   "translation": "مخوَّل، ممنوح",
+   "level": "C2"
+  },
+  {
+   "word": "crystallise",
+   "translation": "يتبلور",
+   "level": "C2"
+  },
+  {
+   "word": "unilaterally",
+   "translation": "من طرف واحد",
+   "level": "C2"
+  },
+  {
+   "word": "patriotism",
+   "translation": "حب الوطن",
+   "level": "C2"
+  },
+  {
+   "word": "unsalaried",
+   "translation": "بلا راتب",
+   "level": "C2"
+  },
+  {
+   "word": "ward",
+   "translation": "حراسة",
+   "level": "C2"
+  },
+  {
+   "word": "solidarity",
+   "translation": "تضامن",
+   "level": "C2"
+  },
+  {
+   "word": "ripple",
+   "translation": "يمتد أثره كالتموجات",
+   "level": "C2"
+  },
+  {
+   "word": "harmonious",
+   "translation": "متناغم",
+   "level": "C2"
+  },
+  {
+   "word": "tapestry",
+   "translation": "نسيج مزخرف",
+   "level": "C2"
+  },
+  {
+   "word": "safeguard",
+   "translation": "يصون",
+   "level": "C2"
+  },
+  {
+   "word": "cohesion",
+   "translation": "تماسك",
+   "level": "C2"
+  },
+  {
+   "word": "static",
+   "translation": "ساكن، ثابت",
+   "level": "C1"
+  },
+  {
+   "word": "enrich",
+   "translation": "يُثري",
+   "level": "C1"
+  },
+  {
+   "word": "instruct",
+   "translation": "يُعلّم، يوجّه",
+   "level": "C1"
+  },
+  {
+   "word": "willingly",
+   "translation": "طوعاً",
+   "level": "C1"
+  },
+  {
+   "word": "civic",
+   "translation": "مدني، وطني",
+   "level": "C1"
+  },
+  {
+   "word": "devotion",
+   "translation": "إخلاص",
+   "level": "C1"
+  },
+  {
+   "word": "archer",
+   "translation": "رامي السهام",
+   "level": "C1"
+  },
+  {
+   "word": "municipal",
+   "translation": "بلدي",
+   "level": "C1"
+  },
+  {
+   "word": "parallel",
+   "translation": "متوازٍ",
+   "level": "C1"
+  },
+  {
+   "word": "betray",
+   "translation": "يخون",
+   "level": "C1"
+  },
+  {
+   "word": "considerate",
+   "translation": "مراعٍ لمشاعر الآخرين",
+   "level": "C1"
+  },
+  {
+   "word": "identification",
+   "translation": "انتماء، تحديد الهوية",
+   "level": "C1"
+  },
+  {
+   "word": "republic",
+   "translation": "جمهورية",
+   "level": "C1"
+  },
+  {
+   "word": "execution",
+   "translation": "تنفيذ",
+   "level": "C1"
+  },
+  {
+   "word": "empower",
+   "translation": "يمكّن",
+   "level": "C1"
+  },
+  {
+   "word": "compassion",
+   "translation": "رحمة، شفقة",
+   "level": "C1"
+  },
+  {
+   "word": "hardship",
+   "translation": "مشقة",
+   "level": "C1"
+  },
+  {
+   "word": "stability",
+   "translation": "استقرار",
+   "level": "C1"
+  },
+  {
+   "word": "collective",
+   "translation": "جماعي",
+   "level": "C1"
+  },
+  {
+   "word": "ultimately",
+   "translation": "في النهاية",
+   "level": "C1"
+  },
+  {
+   "word": "embrace",
+   "translation": "يتقبّل، يعتنق",
+   "level": "C1"
+  },
+  {
+   "word": "weave",
+   "translation": "ينسج",
+   "level": "C1"
+  },
+  {
+   "word": "chaos",
+   "translation": "فوضى",
+   "level": "C1"
+  },
+  {
+   "word": "infrastructure",
+   "translation": "بنية تحتية",
+   "level": "C1"
+  },
+  {
+   "word": "mutual",
+   "translation": "متبادل",
+   "level": "C1"
+  },
+  {
+   "word": "doctorate",
+   "translation": "دكتوراه",
+   "level": "C1"
+  },
+  {
+   "word": "paired",
+   "translation": "مزدوج، ثنائي",
+   "level": "B2"
+  },
+  {
+   "word": "decline",
+   "translation": "يرفض بلطف",
+   "level": "B2"
+  },
+  {
+   "word": "constantly",
+   "translation": "باستمرار",
+   "level": "B2"
+  },
+  {
+   "word": "considerably",
+   "translation": "بشكل كبير",
+   "level": "B2"
+  },
+  {
+   "word": "military",
+   "translation": "عسكري",
+   "level": "B2"
+  },
+  {
+   "word": "guideline",
+   "translation": "إرشاد توجيهي",
+   "level": "B2"
+  },
+  {
+   "word": "preserve",
+   "translation": "يحافظ على",
+   "level": "B2"
+  },
+  {
+   "word": "optional",
+   "translation": "اختياري",
+   "level": "B2"
+  },
+  {
+   "word": "demonstrate",
+   "translation": "يُظهر، يبرهن",
+   "level": "B2"
+  },
+  {
+   "word": "unpaid",
+   "translation": "غير مدفوع الأجر",
+   "level": "B2"
+  },
+  {
+   "word": "keen",
+   "translation": "شغوف",
+   "level": "B2"
+  },
+  {
+   "word": "bow",
+   "translation": "قوس، انحناءة",
+   "level": "B2"
+  },
+  {
+   "word": "gesture",
+   "translation": "إيماءة، لفتة",
+   "level": "B2"
+  },
+  {
+   "word": "curve",
+   "translation": "منحنى",
+   "level": "B2"
+  },
+  {
+   "word": "emphasis",
+   "translation": "تأكيد",
+   "level": "B2"
+  },
+  {
+   "word": "misunderstood",
+   "translation": "مَن أُسيء فهمه",
+   "level": "B2"
+  },
+  {
+   "word": "ginger",
+   "translation": "زنجبيل",
+   "level": "B2"
+  },
+  {
+   "word": "angel",
+   "translation": "ملاك",
+   "level": "B2"
+  },
+  {
+   "word": "pedestrian",
+   "translation": "مشاة",
+   "level": "B2"
+  },
+  {
+   "word": "acceptable",
+   "translation": "مقبول",
+   "level": "B2"
+  },
+  {
+   "word": "horn",
+   "translation": "بوق السيارة",
+   "level": "B2"
+  },
+  {
+   "word": "equally",
+   "translation": "بالتساوي",
+   "level": "B2"
+  },
+  {
+   "word": "unofficial",
+   "translation": "غير رسمي",
+   "level": "B2"
+  },
+  {
+   "word": "continual",
+   "translation": "متواصل",
+   "level": "B2"
+  },
+  {
+   "word": "participation",
+   "translation": "مشاركة",
+   "level": "B2"
+  },
+  {
+   "word": "maintain",
+   "translation": "يحافظ على",
+   "level": "B2"
+  },
+  {
+   "word": "thoughtful",
+   "translation": "مدروس، مراعٍ",
+   "level": "B2"
+  },
+  {
+   "word": "rely",
+   "translation": "يعتمد",
+   "level": "B2"
+  },
+  {
+   "word": "distract",
+   "translation": "يشتّت الانتباه",
+   "level": "B2"
+  },
+  {
+   "word": "twist",
+   "translation": "يلفّ، يلوي",
+   "level": "B2"
+  },
+  {
+   "word": "tutor",
+   "translation": "يعطي دروساً خصوصية",
+   "level": "B2"
+  },
+  {
+   "word": "unwilling",
+   "translation": "غير راغب",
+   "level": "B2"
+  },
+  {
+   "word": "tobacco",
+   "translation": "تبغ",
+   "level": "B2"
+  },
+  {
+   "word": "pattern",
+   "translation": "نمط",
+   "level": "B1"
+  },
+  {
+   "word": "agreement",
+   "translation": "اتفاق",
+   "level": "B1"
+  },
+  {
+   "word": "national",
+   "translation": "وطني",
+   "level": "B1"
+  },
+  {
+   "word": "economics",
+   "translation": "علم الاقتصاد",
+   "level": "B1"
+  },
+  {
+   "word": "employment",
+   "translation": "توظيف، عمل",
+   "level": "B1"
+  },
+  {
+   "word": "careless",
+   "translation": "مهمل",
+   "level": "B1"
+  },
+  {
+   "word": "grateful",
+   "translation": "ممتن",
+   "level": "B1"
+  },
+  {
+   "word": "cruel",
+   "translation": "قاسٍ",
+   "level": "B1"
+  },
+  {
+   "word": "bull",
+   "translation": "ثور",
+   "level": "B1"
+  },
+  {
+   "word": "grand",
+   "translation": "فخم، مهيب",
+   "level": "B1"
+  },
+  {
+   "word": "audience",
+   "translation": "جمهور",
+   "level": "B1"
+  },
+  {
+   "word": "bend",
+   "translation": "ينحني",
+   "level": "B1"
+  },
+  {
+   "word": "waist",
+   "translation": "خصر",
+   "level": "B1"
+  },
+  {
+   "word": "weapon",
+   "translation": "سلاح",
+   "level": "B1"
+  },
+  {
+   "word": "arrow",
+   "translation": "سهم",
+   "level": "B1"
+  },
+  {
+   "word": "metal",
+   "translation": "معدن",
+   "level": "B1"
+  },
+  {
+   "word": "softly",
+   "translation": "بلطف",
+   "level": "B1"
+  },
+  {
+   "word": "valley",
+   "translation": "وادٍ",
+   "level": "B1"
+  },
+  {
+   "word": "neither",
+   "translation": "ولا أي منهما",
+   "level": "B1"
+  },
+  {
+   "word": "nor",
+   "translation": "ولا",
+   "level": "B1"
+  },
+  {
+   "word": "plural",
+   "translation": "جمع",
+   "level": "B1"
+  },
+  {
+   "word": "singular",
+   "translation": "مفرد",
+   "level": "B1"
+  },
+  {
+   "word": "fox",
+   "translation": "ثعلب",
+   "level": "B1"
+  },
+  {
+   "word": "disappointed",
+   "translation": "خائب الأمل",
+   "level": "B1"
+  },
+  {
+   "word": "caring",
+   "translation": "حنون، مهتم",
+   "level": "B1"
+  },
+  {
+   "word": "crisps",
+   "translation": "رقائق البطاطا",
+   "level": "B1"
+  },
+  {
+   "word": "trash",
+   "translation": "قمامة",
+   "level": "B1"
+  },
+  {
+   "word": "recycling",
+   "translation": "إعادة التدوير",
+   "level": "B1"
+  },
+  {
+   "word": "kindness",
+   "translation": "لطف",
+   "level": "B1"
+  },
+  {
+   "word": "liquid",
+   "translation": "سائل",
+   "level": "B1"
+  },
+  {
+   "word": "cathedral",
+   "translation": "كاتدرائية",
+   "level": "B1"
+  },
+  {
+   "word": "request",
+   "translation": "طلب",
+   "level": "B1"
+  },
+  {
+   "word": "fax",
+   "translation": "فاكس",
+   "level": "B1"
+  },
+  {
+   "word": "forward",
+   "translation": "يعيد توجيه",
+   "level": "B1"
+  },
+  {
+   "word": "photocopy",
+   "translation": "ينسخ (تصويراً)",
+   "level": "B1"
+  },
+  {
+   "word": "chess",
+   "translation": "شطرنج",
+   "level": "A2"
+  },
+  {
+   "word": "spell",
+   "translation": "يتهجّى",
+   "level": "A2"
+  },
+  {
+   "word": "shut",
+   "translation": "يغلق",
+   "level": "A2"
+  },
+  {
+   "word": "surprise",
+   "translation": "مفاجأة",
+   "level": "A2"
+  },
+  {
+   "word": "wood",
+   "translation": "خشب، (woods) غابة صغيرة",
+   "level": "A2"
+  },
+  {
+   "word": "bear",
+   "translation": "دب",
+   "level": "A2"
+  },
+  {
+   "word": "quarter",
+   "translation": "ربع، فصل (ربع سنة)",
+   "level": "A2"
+  },
+  {
+   "word": "biscuit",
+   "translation": "بسكويت",
+   "level": "A2"
+  },
+  {
+   "word": "dish",
+   "translation": "طبق طعام",
+   "level": "A2"
+  },
+  {
+   "word": "hungry",
+   "translation": "جائع",
+   "level": "A2"
+  },
+  {
+   "word": "drop",
+   "translation": "قطرة، يُسقط",
+   "level": "A2"
+  },
+  {
+   "word": "translate",
+   "translation": "يترجم",
+   "level": "A2"
+  },
+  {
+   "word": "tea",
+   "translation": "شاي",
+   "level": "A1"
+  },
+  {
+   "word": "milk",
+   "translation": "حليب",
+   "level": "A1"
+  },
+  {
+   "word": "lemon",
+   "translation": "ليمون",
+   "level": "A1"
+  },
+  {
+   "word": "sugar",
+   "translation": "سكر",
+   "level": "A1"
+  },
+  {
+   "word": "newspaper",
+   "translation": "جريدة",
+   "level": "A1"
+  },
+  {
+   "word": "vegetable",
+   "translation": "خضار",
+   "level": "A1"
+  },
+  {
+   "word": "chocolate",
+   "translation": "شوكولاتة",
+   "level": "A1"
+  },
+  {
+   "word": "fruit",
+   "translation": "فاكهة",
+   "level": "A1"
+  },
+  {
+   "word": "pencil",
+   "translation": "قلم رصاص",
+   "level": "A1"
+  },
+  {
+   "word": "pass along",
+   "translation": "ينقل إلى",
+   "level": "Phrasal verb"
+  },
+  {
+   "word": "afraid of",
+   "translation": "خائف من",
+   "level": "Phrasal verb"
+  },
+  {
+   "word": "angry with",
+   "translation": "غاضب من",
+   "level": "Phrasal verb"
+  },
+  {
+   "word": "good at",
+   "translation": "بارع في",
+   "level": "Phrasal verb"
+  },
+  {
+   "word": "keen on",
+   "translation": "مولع بـ",
+   "level": "Phrasal verb"
+  },
+  {
+   "word": "busy with",
+   "translation": "مشغول بـ",
+   "level": "Phrasal verb"
+  },
+  {
+   "word": "careless with",
+   "translation": "مهمل في",
+   "level": "Phrasal verb"
+  },
+  {
+   "word": "grateful for",
+   "translation": "ممتن لـ",
+   "level": "Phrasal verb"
+  },
+  {
+   "word": "sure about",
+   "translation": "متأكد من",
+   "level": "Phrasal verb"
+  },
+  {
+   "word": "cruel to",
+   "translation": "قاسٍ على",
+   "level": "Phrasal verb"
+  },
+  {
+   "word": "sick of",
+   "translation": "ضَجِر من",
+   "level": "Phrasal verb"
+  },
+  {
+   "word": "rely on",
+   "translation": "يعتمد على",
+   "level": "Phrasal verb"
+  },
+  {
+   "word": "commit to",
+   "translation": "يلتزم بـ",
+   "level": "Phrasal verb"
+  },
+  {
+   "word": "pride oneself on",
+   "translation": "يفتخر بـ",
+   "level": "Phrasal verb"
+  },
+  {
+   "word": "paired conjunctions",
+   "translation": "أدوات الربط المزدوجة",
+   "level": "Term"
+  },
+  {
+   "word": "city-state",
+   "translation": "دولة المدينة",
+   "level": "Term"
+  },
+  {
+   "word": "either... or",
+   "translation": "إما... أو",
+   "level": "Term"
+  },
+  {
+   "word": "neither... nor",
+   "translation": "لا... ولا",
+   "level": "Term"
+  },
+  {
+   "word": "both... and",
+   "translation": "كلٌّ من... و",
+   "level": "Term"
+  },
+  {
+   "word": "help yourself",
+   "translation": "تفضّل، خذ ما تشاء",
+   "level": "Term"
+  },
+  {
+   "word": "Would you care for...?",
+   "translation": "هل تودّ...؟",
+   "level": "Term"
+  },
+  {
+   "word": "if you wouldn’t mind",
+   "translation": "إن لم يكن لديك مانع",
+   "level": "Term"
+  },
+  {
+   "word": "not at all",
+   "translation": "لا شكر على واجب",
+   "level": "Term"
+  },
+  {
+   "word": "offer a hand",
+   "translation": "يمدّ يد العون",
+   "level": "Term"
+  },
+  {
+   "word": "take turns",
+   "translation": "يتناوب",
+   "level": "Term"
+  },
+  {
+   "word": "next to",
+   "translation": "بجانب",
+   "level": "Term"
+  },
+  {
+   "word": "angel cake",
+   "translation": "كعكة إسفنجية خفيفة",
+   "level": "Term"
+  },
+  {
+   "word": "the common good",
+   "translation": "الصالح العام",
+   "level": "Term"
+  },
+  {
+   "word": "natural resources",
+   "translation": "الموارد الطبيعية",
+   "level": "Term"
+  },
+  {
+   "word": "cell phone",
+   "translation": "هاتف خلوي",
+   "level": "Term"
+  },
+  {
+   "word": "break the silence",
+   "translation": "يكسر الصمت",
+   "level": "Term"
+  },
+  {
+   "word": "tax collector",
+   "translation": "جابي الضرائب",
+   "level": "Term"
+  },
+  {
+   "word": "keep watch and ward",
+   "translation": "يحرس ويسهر",
+   "level": "Term"
+  },
+  {
+   "word": "no matter where",
+   "translation": "أينما كان",
+   "level": "Term"
+  }
+ ],
+ "tables": []
+}
