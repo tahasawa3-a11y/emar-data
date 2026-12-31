@@ -1,0 +1,770 @@
+{
+ "vocabulary": [
+  {
+   "word": "actuate",
+   "translation": "يُشغّل، يُحرّك",
+   "level": "C2"
+  },
+  {
+   "word": "linguistics",
+   "translation": "علم اللغويات",
+   "level": "C2"
+  },
+  {
+   "word": "neutrality",
+   "translation": "حياد",
+   "level": "C2"
+  },
+  {
+   "word": "hurdle",
+   "translation": "عقبة",
+   "level": "C2"
+  },
+  {
+   "word": "personalisation",
+   "translation": "تخصيص حسب الشخص",
+   "level": "C2"
+  },
+  {
+   "word": "harmonic",
+   "translation": "متناغم",
+   "level": "C2"
+  },
+  {
+   "word": "hinder",
+   "translation": "يعيق",
+   "level": "C2"
+  },
+  {
+   "word": "flourish",
+   "translation": "يزدهر",
+   "level": "C2"
+  },
+  {
+   "word": "interchange",
+   "translation": "تبادل",
+   "level": "C2"
+  },
+  {
+   "word": "dissect",
+   "translation": "يشرّح",
+   "level": "C2"
+  },
+  {
+   "word": "flaw",
+   "translation": "عيب، ثغرة",
+   "level": "C2"
+  },
+  {
+   "word": "zoologist",
+   "translation": "عالم حيوان",
+   "level": "C2"
+  },
+  {
+   "word": "schwa",
+   "translation": "صوت العلة المحايد",
+   "level": "C2"
+  },
+  {
+   "word": "tirelessly",
+   "translation": "بلا كلل",
+   "level": "C2"
+  },
+  {
+   "word": "robotisation",
+   "translation": "الأتمتة بالروبوتات",
+   "level": "C2"
+  },
+  {
+   "word": "heavy-duty",
+   "translation": "شاقّ",
+   "level": "C2"
+  },
+  {
+   "word": "repeatability",
+   "translation": "القدرة على التكرار",
+   "level": "C2"
+  },
+  {
+   "word": "adaptability",
+   "translation": "القدرة على التكيف",
+   "level": "C2"
+  },
+  {
+   "word": "interrogative",
+   "translation": "استفهامي",
+   "level": "C2"
+  },
+  {
+   "word": "auxiliary",
+   "translation": "(فعل) مساعد",
+   "level": "C1"
+  },
+  {
+   "word": "tactful",
+   "translation": "لبق",
+   "level": "C1"
+  },
+  {
+   "word": "imitate",
+   "translation": "يقلّد",
+   "level": "C1"
+  },
+  {
+   "word": "aviation",
+   "translation": "الطيران",
+   "level": "C1"
+  },
+  {
+   "word": "spark",
+   "translation": "شرارة",
+   "level": "C1"
+  },
+  {
+   "word": "rational",
+   "translation": "عقلاني",
+   "level": "C1"
+  },
+  {
+   "word": "sustain",
+   "translation": "يُديم",
+   "level": "C1"
+  },
+  {
+   "word": "systematic",
+   "translation": "منهجي",
+   "level": "C1"
+  },
+  {
+   "word": "utilise",
+   "translation": "يستخدم",
+   "level": "C1"
+  },
+  {
+   "word": "rotate",
+   "translation": "يدور",
+   "level": "C1"
+  },
+  {
+   "word": "symbolic",
+   "translation": "رمزي",
+   "level": "C1"
+  },
+  {
+   "word": "soften",
+   "translation": "يلطّف",
+   "level": "C1"
+  },
+  {
+   "word": "domain",
+   "translation": "مجال",
+   "level": "C1"
+  },
+  {
+   "word": "privilege",
+   "translation": "امتياز",
+   "level": "C1"
+  },
+  {
+   "word": "endlessly",
+   "translation": "بلا نهاية",
+   "level": "C1"
+  },
+  {
+   "word": "generalised",
+   "translation": "عام، معمّم",
+   "level": "C1"
+  },
+  {
+   "word": "extensive",
+   "translation": "واسع",
+   "level": "C1"
+  },
+  {
+   "word": "operational",
+   "translation": "تشغيلي",
+   "level": "C1"
+  },
+  {
+   "word": "robotics",
+   "translation": "علم الروبوتات",
+   "level": "C1"
+  },
+  {
+   "word": "efficiency",
+   "translation": "كفاءة",
+   "level": "C1"
+  },
+  {
+   "word": "motivational",
+   "translation": "تحفيزي",
+   "level": "C1"
+  },
+  {
+   "word": "intellectual",
+   "translation": "فكري",
+   "level": "C1"
+  },
+  {
+   "word": "ongoing",
+   "translation": "مستمر",
+   "level": "C1"
+  },
+  {
+   "word": "superior",
+   "translation": "متفوّق",
+   "level": "C1"
+  },
+  {
+   "word": "adverbial",
+   "translation": "ظرفي",
+   "level": "C1"
+  },
+  {
+   "word": "invert",
+   "translation": "يقلب",
+   "level": "C1"
+  },
+  {
+   "word": "omit",
+   "translation": "يحذف",
+   "level": "C1"
+  },
+  {
+   "word": "frankly",
+   "translation": "بصراحة",
+   "level": "C1"
+  },
+  {
+   "word": "minimal",
+   "translation": "ضئيل جداً",
+   "level": "C1"
+  },
+  {
+   "word": "interact",
+   "translation": "يتفاعل",
+   "level": "B2"
+  },
+  {
+   "word": "multimedia",
+   "translation": "الوسائط المتعددة",
+   "level": "B2"
+  },
+  {
+   "word": "expand",
+   "translation": "يتوسّع",
+   "level": "B2"
+  },
+  {
+   "word": "recognition",
+   "translation": "تعرّف، تمييز",
+   "level": "B2"
+  },
+  {
+   "word": "assistance",
+   "translation": "مساعدة",
+   "level": "B2"
+  },
+  {
+   "word": "equivalent",
+   "translation": "مكافئ",
+   "level": "B2"
+  },
+  {
+   "word": "application",
+   "translation": "تطبيق",
+   "level": "B2"
+  },
+  {
+   "word": "motivate",
+   "translation": "يحفّز",
+   "level": "B2"
+  },
+  {
+   "word": "man-made",
+   "translation": "من صنع الإنسان",
+   "level": "B2"
+  },
+  {
+   "word": "controller",
+   "translation": "متحكّم",
+   "level": "B2"
+  },
+  {
+   "word": "neutral",
+   "translation": "محايد",
+   "level": "B2"
+  },
+  {
+   "word": "disagreement",
+   "translation": "خلاف",
+   "level": "B2"
+  },
+  {
+   "word": "vet",
+   "translation": "طبيب بيطري",
+   "level": "B2"
+  },
+  {
+   "word": "conclude",
+   "translation": "يستنتج",
+   "level": "B2"
+  },
+  {
+   "word": "install",
+   "translation": "يثبّت (برنامجاً)",
+   "level": "B2"
+  },
+  {
+   "word": "sour",
+   "translation": "حامض",
+   "level": "B2"
+  },
+  {
+   "word": "gadget",
+   "translation": "أداة إلكترونية صغيرة",
+   "level": "B2"
+  },
+  {
+   "word": "capacity",
+   "translation": "قدرة، سعة",
+   "level": "B2"
+  },
+  {
+   "word": "accompany",
+   "translation": "يرافق",
+   "level": "B2"
+  },
+  {
+   "word": "planner",
+   "translation": "مخطّط",
+   "level": "B2"
+  },
+  {
+   "word": "storage",
+   "translation": "تخزين",
+   "level": "B2"
+  },
+  {
+   "word": "consequently",
+   "translation": "ونتيجةً لذلك",
+   "level": "B2"
+  },
+  {
+   "word": "productive",
+   "translation": "منتِج",
+   "level": "B2"
+  },
+  {
+   "word": "meanwhile",
+   "translation": "في غضون ذلك",
+   "level": "B2"
+  },
+  {
+   "word": "accuracy",
+   "translation": "دقّة",
+   "level": "B2"
+  },
+  {
+   "word": "creativity",
+   "translation": "إبداع",
+   "level": "B2"
+  },
+  {
+   "word": "innovative",
+   "translation": "مبتكَر",
+   "level": "B2"
+  },
+  {
+   "word": "combination",
+   "translation": "مزيج",
+   "level": "B2"
+  },
+  {
+   "word": "anxiety",
+   "translation": "قلق",
+   "level": "B2"
+  },
+  {
+   "word": "indirect",
+   "translation": "غير مباشر",
+   "level": "B2"
+  },
+  {
+   "word": "remark",
+   "translation": "ملاحظة، تعليق",
+   "level": "B2"
+  },
+  {
+   "word": "necessarily",
+   "translation": "بالضرورة",
+   "level": "B2"
+  },
+  {
+   "word": "possessive",
+   "translation": "(في النحو) ملكيّة",
+   "level": "B2"
+  },
+  {
+   "word": "initial",
+   "translation": "أوّلي",
+   "level": "B2"
+  },
+  {
+   "word": "intelligent",
+   "translation": "ذكي",
+   "level": "B1"
+  },
+  {
+   "word": "advertising",
+   "translation": "الإعلان",
+   "level": "B1"
+  },
+  {
+   "word": "joy",
+   "translation": "فرح",
+   "level": "B1"
+  },
+  {
+   "word": "sadness",
+   "translation": "حزن",
+   "level": "B1"
+  },
+  {
+   "word": "fiction",
+   "translation": "خيال (أدبي)",
+   "level": "B1"
+  },
+  {
+   "word": "theory",
+   "translation": "نظرية",
+   "level": "B1"
+  },
+  {
+   "word": "press",
+   "translation": "يضغط",
+   "level": "B1"
+  },
+  {
+   "word": "button",
+   "translation": "زر",
+   "level": "B1"
+  },
+  {
+   "word": "flash",
+   "translation": "يومض",
+   "level": "B1"
+  },
+  {
+   "word": "disk",
+   "translation": "قرص",
+   "level": "B1"
+  },
+  {
+   "word": "download",
+   "translation": "ينزّل (من الإنترنت)",
+   "level": "B1"
+  },
+  {
+   "word": "necklace",
+   "translation": "قلادة",
+   "level": "B1"
+  },
+  {
+   "word": "attitude",
+   "translation": "موقف",
+   "level": "B1"
+  },
+  {
+   "word": "dislike",
+   "translation": "يكره، نفور",
+   "level": "B1"
+  },
+  {
+   "word": "conditioner",
+   "translation": "مكيّف",
+   "level": "B1"
+  },
+  {
+   "word": "clothing",
+   "translation": "ملابس",
+   "level": "B1"
+  },
+  {
+   "word": "slave",
+   "translation": "عبد",
+   "level": "B1"
+  },
+  {
+   "word": "emotion",
+   "translation": "عاطفة",
+   "level": "B1"
+  },
+  {
+   "word": "complicated",
+   "translation": "معقّد",
+   "level": "B1"
+  },
+  {
+   "word": "sort",
+   "translation": "نوع، صنف",
+   "level": "B1"
+  },
+  {
+   "word": "memory",
+   "translation": "ذاكرة",
+   "level": "B1"
+  },
+  {
+   "word": "designer",
+   "translation": "مصمّم",
+   "level": "B1"
+  },
+  {
+   "word": "breath",
+   "translation": "نَفَس",
+   "level": "B1"
+  },
+  {
+   "word": "absent",
+   "translation": "غائب",
+   "level": "B1"
+  },
+  {
+   "word": "detailed",
+   "translation": "مفصّل",
+   "level": "B1"
+  },
+  {
+   "word": "fancy",
+   "translation": "يرغب في",
+   "level": "B1"
+  },
+  {
+   "word": "horrible",
+   "translation": "مريع",
+   "level": "B1"
+  },
+  {
+   "word": "robot",
+   "translation": "روبوت",
+   "level": "A2"
+  },
+  {
+   "word": "printer",
+   "translation": "طابعة",
+   "level": "A2"
+  },
+  {
+   "word": "apartment",
+   "translation": "شقة",
+   "level": "A2"
+  },
+  {
+   "word": "smell",
+   "translation": "يشمّ، تفوح رائحته",
+   "level": "A2"
+  },
+  {
+   "word": "umbrella",
+   "translation": "مظلّة",
+   "level": "A2"
+  },
+  {
+   "word": "noon",
+   "translation": "الظهيرة",
+   "level": "A2"
+  },
+  {
+   "word": "funny",
+   "translation": "مضحك",
+   "level": "A2"
+  },
+  {
+   "word": "art",
+   "translation": "فن",
+   "level": "A1"
+  },
+  {
+   "word": "cat",
+   "translation": "قطة",
+   "level": "A1"
+  },
+  {
+   "word": "dark",
+   "translation": "داكن",
+   "level": "A1"
+  },
+  {
+   "word": "black",
+   "translation": "أسود",
+   "level": "A1"
+  },
+  {
+   "word": "fat",
+   "translation": "سمين",
+   "level": "A1"
+  },
+  {
+   "word": "go for",
+   "translation": "يختار",
+   "level": "Phrasal verb"
+  },
+  {
+   "word": "look into",
+   "translation": "يدرس، يتحرّى",
+   "level": "Phrasal verb"
+  },
+  {
+   "word": "turn on",
+   "translation": "يشغّل",
+   "level": "Phrasal verb"
+  },
+  {
+   "word": "interact with",
+   "translation": "يتفاعل مع",
+   "level": "Term"
+  },
+  {
+   "word": "based on",
+   "translation": "قائم على",
+   "level": "Term"
+  },
+  {
+   "word": "react with",
+   "translation": "يتفاعل (كيميائياً) مع",
+   "level": "Term"
+  },
+  {
+   "word": "accompanied with",
+   "translation": "مصحوب بـ",
+   "level": "Term"
+  },
+  {
+   "word": "superior to",
+   "translation": "متفوّق على",
+   "level": "Term"
+  },
+  {
+   "word": "artificial intelligence applications",
+   "translation": "تطبيقات الذكاء الاصطناعي",
+   "level": "Term"
+  },
+  {
+   "word": "reported speech",
+   "translation": "الكلام المنقول",
+   "level": "Term"
+  },
+  {
+   "word": "direct speech",
+   "translation": "الكلام المباشر",
+   "level": "Term"
+  },
+  {
+   "word": "inverted commas",
+   "translation": "علامتا التنصيص",
+   "level": "Term"
+  },
+  {
+   "word": "question mark",
+   "translation": "علامة الاستفهام",
+   "level": "Term"
+  },
+  {
+   "word": "strong and weak forms",
+   "translation": "الصيغ القوية والضعيفة للفظ",
+   "level": "Term"
+  },
+  {
+   "word": "computer science",
+   "translation": "علوم الحاسوب",
+   "level": "Term"
+  },
+  {
+   "word": "image recognition",
+   "translation": "التعرّف على الصور",
+   "level": "Term"
+  },
+  {
+   "word": "personal assistance",
+   "translation": "المساعدة الشخصية",
+   "level": "Term"
+  },
+  {
+   "word": "common sense",
+   "translation": "المنطق السليم",
+   "level": "Term"
+  },
+  {
+   "word": "science fiction",
+   "translation": "الخيال العلمي",
+   "level": "Term"
+  },
+  {
+   "word": "air conditioner",
+   "translation": "مكيّف الهواء",
+   "level": "Term"
+  },
+  {
+   "word": "keep in touch",
+   "translation": "يبقى على تواصل",
+   "level": "Term"
+  },
+  {
+   "word": "a helping hand",
+   "translation": "يد العون",
+   "level": "Term"
+  },
+  {
+   "word": "at present",
+   "translation": "في الوقت الحاضر",
+   "level": "Term"
+  },
+  {
+   "word": "pay close attention",
+   "translation": "ينتبه جيداً",
+   "level": "Term"
+  },
+  {
+   "word": "out of breath",
+   "translation": "منقطع النَّفَس",
+   "level": "Term"
+  },
+  {
+   "word": "face-to-face",
+   "translation": "وجهاً لوجه",
+   "level": "Term"
+  },
+  {
+   "word": "remote surgery",
+   "translation": "الجراحة عن بُعد",
+   "level": "Term"
+  },
+  {
+   "word": "could do with",
+   "translation": "يحسُن به لو",
+   "level": "Term"
+  },
+  {
+   "word": "sort of",
+   "translation": "نوعاً ما",
+   "level": "Term"
+  },
+  {
+   "word": "at times",
+   "translation": "أحياناً",
+   "level": "Term"
+  },
+  {
+   "word": "on the short side",
+   "translation": "قصير نوعاً ما",
+   "level": "Term"
+  },
+  {
+   "word": "get an early night",
+   "translation": "ينام باكراً",
+   "level": "Term"
+  }
+ ],
+ "tables": []
+}
