@@ -1,0 +1,360 @@
+{
+ "vocabulary": [
+  {
+   "word": "disobedience",
+   "translation": "عصيان",
+   "level": "C2"
+  },
+  {
+   "word": "nonviolence",
+   "translation": "اللاعنف",
+   "level": "C2"
+  },
+  {
+   "word": "eventual",
+   "translation": "نهائي، في آخر المطاف",
+   "level": "C1"
+  },
+  {
+   "word": "withdrawal",
+   "translation": "انسحاب",
+   "level": "C1"
+  },
+  {
+   "word": "preach",
+   "translation": "يعظ، يدعو إلى",
+   "level": "C1"
+  },
+  {
+   "word": "greed",
+   "translation": "جشع",
+   "level": "C1"
+  },
+  {
+   "word": "joyful",
+   "translation": "بهيج",
+   "level": "C1"
+  },
+  {
+   "word": "violinist",
+   "translation": "عازف كمان",
+   "level": "C1"
+  },
+  {
+   "word": "suspect",
+   "translation": "مشتبه به",
+   "level": "B2"
+  },
+  {
+   "word": "unfamiliar",
+   "translation": "غير مألوف",
+   "level": "B2"
+  },
+  {
+   "word": "uncooked",
+   "translation": "غير مطهو",
+   "level": "B2"
+  },
+  {
+   "word": "empire",
+   "translation": "إمبراطورية",
+   "level": "B2"
+  },
+  {
+   "word": "racial",
+   "translation": "عِرقي",
+   "level": "B2"
+  },
+  {
+   "word": "independence",
+   "translation": "استقلال",
+   "level": "B2"
+  },
+  {
+   "word": "leading",
+   "translation": "بارز، قيادي",
+   "level": "B2"
+  },
+  {
+   "word": "commitment",
+   "translation": "التزام",
+   "level": "B2"
+  },
+  {
+   "word": "protest",
+   "translation": "احتجاج",
+   "level": "B2"
+  },
+  {
+   "word": "protester",
+   "translation": "محتجّ",
+   "level": "B2"
+  },
+  {
+   "word": "violent",
+   "translation": "عنيف",
+   "level": "B2"
+  },
+  {
+   "word": "inherit",
+   "translation": "يرث",
+   "level": "B2"
+  },
+  {
+   "word": "spill",
+   "translation": "يسكب",
+   "level": "B2"
+  },
+  {
+   "word": "seahorse",
+   "translation": "حصان البحر",
+   "level": "B2"
+  },
+  {
+   "word": "downhill",
+   "translation": "منحدر، نزولاً",
+   "level": "B2"
+  },
+  {
+   "word": "psychology",
+   "translation": "علم النفس",
+   "level": "B2"
+  },
+  {
+   "word": "shall",
+   "translation": "سوف (رسمية)",
+   "level": "B1"
+  },
+  {
+   "word": "afterwards",
+   "translation": "بعد ذلك",
+   "level": "B1"
+  },
+  {
+   "word": "argue",
+   "translation": "يتجادل",
+   "level": "B1"
+  },
+  {
+   "word": "warn",
+   "translation": "يحذّر",
+   "level": "B1"
+  },
+  {
+   "word": "advertise",
+   "translation": "يعلن (دعائياً)",
+   "level": "B1"
+  },
+  {
+   "word": "campaign",
+   "translation": "حملة",
+   "level": "B1"
+  },
+  {
+   "word": "villa",
+   "translation": "فيلا",
+   "level": "B1"
+  },
+  {
+   "word": "surf",
+   "translation": "يتصفّح",
+   "level": "B1"
+  },
+  {
+   "word": "reward",
+   "translation": "مكافأة",
+   "level": "B1"
+  },
+  {
+   "word": "racket",
+   "translation": "مضرب",
+   "level": "B1"
+  },
+  {
+   "word": "female",
+   "translation": "أنثى، نسائي",
+   "level": "B1"
+  },
+  {
+   "word": "married",
+   "translation": "متزوج",
+   "level": "A2"
+  },
+  {
+   "word": "fantastic",
+   "translation": "رائع",
+   "level": "A2"
+  },
+  {
+   "word": "price",
+   "translation": "سعر",
+   "level": "A2"
+  },
+  {
+   "word": "drawer",
+   "translation": "دُرج",
+   "level": "A2"
+  },
+  {
+   "word": "throw",
+   "translation": "يرمي",
+   "level": "A2"
+  },
+  {
+   "word": "stupid",
+   "translation": "غبي",
+   "level": "A2"
+  },
+  {
+   "word": "invite",
+   "translation": "يدعو",
+   "level": "A2"
+  },
+  {
+   "word": "sheep",
+   "translation": "خروف",
+   "level": "A2"
+  },
+  {
+   "word": "salty",
+   "translation": "مالح",
+   "level": "A2"
+  },
+  {
+   "word": "violin",
+   "translation": "كمان",
+   "level": "A2"
+  },
+  {
+   "word": "grandparents",
+   "translation": "الجدّان",
+   "level": "A1"
+  },
+  {
+   "word": "village",
+   "translation": "قرية",
+   "level": "A1"
+  },
+  {
+   "word": "February",
+   "translation": "شباط",
+   "level": "A1"
+  },
+  {
+   "word": "south",
+   "translation": "جنوب",
+   "level": "A1"
+  },
+  {
+   "word": "station",
+   "translation": "محطة",
+   "level": "A1"
+  },
+  {
+   "word": "sad",
+   "translation": "حزين",
+   "level": "A1"
+  },
+  {
+   "word": "warm",
+   "translation": "دافئ",
+   "level": "A1"
+  },
+  {
+   "word": "pizza",
+   "translation": "بيتزا",
+   "level": "A1"
+  },
+  {
+   "word": "waiter",
+   "translation": "نادل",
+   "level": "A1"
+  },
+  {
+   "word": "fall over",
+   "translation": "يتعثر، يقع",
+   "level": "Phrasal verb"
+  },
+  {
+   "word": "throw off",
+   "translation": "يطرد، يلقي خارجاً",
+   "level": "Phrasal verb"
+  },
+  {
+   "word": "turn up",
+   "translation": "يحضر، يصل",
+   "level": "Phrasal verb"
+  },
+  {
+   "word": "repair man",
+   "translation": "عامل الصيانة",
+   "level": "Term"
+  },
+  {
+   "word": "talk highly about",
+   "translation": "يثني على",
+   "level": "Term"
+  },
+  {
+   "word": "live happily ever after",
+   "translation": "يعيشون في سعادة دائمة",
+   "level": "Term"
+  },
+  {
+   "word": "get married",
+   "translation": "يتزوج",
+   "level": "Term"
+  },
+  {
+   "word": "book a seat",
+   "translation": "يحجز مقعداً",
+   "level": "Term"
+  },
+  {
+   "word": "give someone a ring",
+   "translation": "يتصل بشخص",
+   "level": "Term"
+  },
+  {
+   "word": "if so",
+   "translation": "إن كان الأمر كذلك",
+   "level": "Term"
+  },
+  {
+   "word": "that’s why",
+   "translation": "لهذا السبب",
+   "level": "Term"
+  },
+  {
+   "word": "turning point",
+   "translation": "نقطة تحول",
+   "level": "Term"
+  },
+  {
+   "word": "back seat",
+   "translation": "المقعد الخلفي",
+   "level": "Term"
+  },
+  {
+   "word": "civil disobedience",
+   "translation": "العصيان المدني",
+   "level": "Term"
+  },
+  {
+   "word": "fun city",
+   "translation": "مدينة الملاهي",
+   "level": "Term"
+  },
+  {
+   "word": "all over the world",
+   "translation": "في جميع أنحاء العالم",
+   "level": "Term"
+  },
+  {
+   "word": "surf the Net",
+   "translation": "يتصفح الإنترنت",
+   "level": "Term"
+  }
+ ],
+ "tables": []
+}
