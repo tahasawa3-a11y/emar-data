@@ -1,0 +1,625 @@
+{
+ "vocabulary": [
+  {
+   "word": "inversion",
+   "translation": "قلب الترتيب (في النحو)",
+   "level": "C2"
+  },
+  {
+   "word": "workable",
+   "translation": "قابل للتطبيق",
+   "level": "C2"
+  },
+  {
+   "word": "liability",
+   "translation": "مسؤولية قانونية",
+   "level": "C2"
+  },
+  {
+   "word": "comprise",
+   "translation": "يتضمن، يتألف من",
+   "level": "C2"
+  },
+  {
+   "word": "idiomatic",
+   "translation": "اصطلاحي",
+   "level": "C2"
+  },
+  {
+   "word": "deprive",
+   "translation": "يحرم",
+   "level": "C2"
+  },
+  {
+   "word": "nag",
+   "translation": "يتذمر، يُلحّ",
+   "level": "C2"
+  },
+  {
+   "word": "interactivity",
+   "translation": "التفاعلية",
+   "level": "C2"
+  },
+  {
+   "word": "harmonisation",
+   "translation": "مواءمة، انسجام",
+   "level": "C2"
+  },
+  {
+   "word": "self-discipline",
+   "translation": "انضباط ذاتي",
+   "level": "C2"
+  },
+  {
+   "word": "whereby",
+   "translation": "الذي بموجبه",
+   "level": "C2"
+  },
+  {
+   "word": "acquainted",
+   "translation": "مُلمّ، على معرفة",
+   "level": "C2"
+  },
+  {
+   "word": "hummingbird",
+   "translation": "الطائر الطنّان",
+   "level": "C2"
+  },
+  {
+   "word": "literacy",
+   "translation": "محو الأمية، إلمام",
+   "level": "C1"
+  },
+  {
+   "word": "effectiveness",
+   "translation": "فعالية",
+   "level": "C1"
+  },
+  {
+   "word": "novelty",
+   "translation": "جِدَّة",
+   "level": "C1"
+  },
+  {
+   "word": "transaction",
+   "translation": "معاملة",
+   "level": "C1"
+  },
+  {
+   "word": "integrate",
+   "translation": "يدمج",
+   "level": "C1"
+  },
+  {
+   "word": "transparency",
+   "translation": "شفافية",
+   "level": "C1"
+  },
+  {
+   "word": "comprehensive",
+   "translation": "شامل",
+   "level": "C1"
+  },
+  {
+   "word": "restore",
+   "translation": "يستعيد",
+   "level": "C1"
+  },
+  {
+   "word": "initiative",
+   "translation": "مبادرة",
+   "level": "C1"
+  },
+  {
+   "word": "consultation",
+   "translation": "تشاور",
+   "level": "C1"
+  },
+  {
+   "word": "observer",
+   "translation": "مراقب",
+   "level": "C1"
+  },
+  {
+   "word": "literal",
+   "translation": "حرفي",
+   "level": "C1"
+  },
+  {
+   "word": "seldom",
+   "translation": "نادراً",
+   "level": "C1"
+  },
+  {
+   "word": "dental",
+   "translation": "متعلق بالأسنان",
+   "level": "C1"
+  },
+  {
+   "word": "virtual",
+   "translation": "افتراضي",
+   "level": "C1"
+  },
+  {
+   "word": "collaboratively",
+   "translation": "بشكل تعاوني",
+   "level": "C1"
+  },
+  {
+   "word": "simulation",
+   "translation": "محاكاة",
+   "level": "C1"
+  },
+  {
+   "word": "anyhow",
+   "translation": "بأي طريقة",
+   "level": "C1"
+  },
+  {
+   "word": "venue",
+   "translation": "مكان الانعقاد",
+   "level": "C1"
+  },
+  {
+   "word": "mode",
+   "translation": "نمط، أسلوب",
+   "level": "C1"
+  },
+  {
+   "word": "strain",
+   "translation": "إجهاد",
+   "level": "C1"
+  },
+  {
+   "word": "well-behaved",
+   "translation": "حسن السلوك",
+   "level": "C1"
+  },
+  {
+   "word": "administration",
+   "translation": "إدارة حكومية",
+   "level": "B2"
+  },
+  {
+   "word": "innovation",
+   "translation": "ابتكار",
+   "level": "B2"
+  },
+  {
+   "word": "efficient",
+   "translation": "كفؤ",
+   "level": "B2"
+  },
+  {
+   "word": "consumer",
+   "translation": "مستهلك",
+   "level": "B2"
+  },
+  {
+   "word": "simplify",
+   "translation": "يبسّط",
+   "level": "B2"
+  },
+  {
+   "word": "fee",
+   "translation": "رسم مالي",
+   "level": "B2"
+  },
+  {
+   "word": "hardly",
+   "translation": "بالكاد",
+   "level": "B2"
+  },
+  {
+   "word": "carriage",
+   "translation": "عربة قطار",
+   "level": "B2"
+  },
+  {
+   "word": "reference",
+   "translation": "مرجع",
+   "level": "B2"
+  },
+  {
+   "word": "evaluate",
+   "translation": "يقيّم",
+   "level": "B2"
+  },
+  {
+   "word": "storytelling",
+   "translation": "سرد القصص",
+   "level": "B2"
+  },
+  {
+   "word": "offline",
+   "translation": "غير متصل بالإنترنت",
+   "level": "B2"
+  },
+  {
+   "word": "graphics",
+   "translation": "رسوميات",
+   "level": "B2"
+  },
+  {
+   "word": "audio",
+   "translation": "صوتي",
+   "level": "B2"
+  },
+  {
+   "word": "outcome",
+   "translation": "نتيجة، مُخرَج",
+   "level": "B2"
+  },
+  {
+   "word": "remarkable",
+   "translation": "ملحوظ، رائع",
+   "level": "B2"
+  },
+  {
+   "word": "consume",
+   "translation": "يستهلك",
+   "level": "B2"
+  },
+  {
+   "word": "unlimited",
+   "translation": "غير محدود",
+   "level": "B2"
+  },
+  {
+   "word": "chief",
+   "translation": "رئيسي",
+   "level": "B2"
+  },
+  {
+   "word": "accommodation",
+   "translation": "إقامة، سكن",
+   "level": "B2"
+  },
+  {
+   "word": "convenient",
+   "translation": "ملائم",
+   "level": "B2"
+  },
+  {
+   "word": "waterproof",
+   "translation": "مقاوم للماء",
+   "level": "B2"
+  },
+  {
+   "word": "edition",
+   "translation": "طبعة",
+   "level": "B2"
+  },
+  {
+   "word": "astronomer",
+   "translation": "عالم فلك",
+   "level": "B2"
+  },
+  {
+   "word": "overtime",
+   "translation": "عمل إضافي",
+   "level": "B2"
+  },
+  {
+   "word": "skilful",
+   "translation": "بارع",
+   "level": "B2"
+  },
+  {
+   "word": "submit",
+   "translation": "يسلّم، يقدّم",
+   "level": "B2"
+  },
+  {
+   "word": "argument",
+   "translation": "حجة",
+   "level": "B2"
+  },
+  {
+   "word": "consideration",
+   "translation": "اعتبار",
+   "level": "B2"
+  },
+  {
+   "word": "link",
+   "translation": "رابط، يربط",
+   "level": "B1"
+  },
+  {
+   "word": "permission",
+   "translation": "إذن",
+   "level": "B1"
+  },
+  {
+   "word": "delivery",
+   "translation": "تقديم الخدمة، توصيل",
+   "level": "B1"
+  },
+  {
+   "word": "payment",
+   "translation": "دفعة مالية",
+   "level": "B1"
+  },
+  {
+   "word": "rarely",
+   "translation": "نادراً ما",
+   "level": "B1"
+  },
+  {
+   "word": "ceiling",
+   "translation": "سقف الغرفة",
+   "level": "B1"
+  },
+  {
+   "word": "media",
+   "translation": "وسائل الإعلام",
+   "level": "B1"
+  },
+  {
+   "word": "anywhere",
+   "translation": "في أي مكان",
+   "level": "B1"
+  },
+  {
+   "word": "anytime",
+   "translation": "في أي وقت",
+   "level": "B1"
+  },
+  {
+   "word": "location",
+   "translation": "موقع",
+   "level": "B1"
+  },
+  {
+   "word": "trainer",
+   "translation": "مدرّب",
+   "level": "B1"
+  },
+  {
+   "word": "tablet",
+   "translation": "جهاز لوحي",
+   "level": "B1"
+  },
+  {
+   "word": "lifestyle",
+   "translation": "نمط الحياة",
+   "level": "B1"
+  },
+  {
+   "word": "wallet",
+   "translation": "محفظة",
+   "level": "B1"
+  },
+  {
+   "word": "hint",
+   "translation": "تلميح",
+   "level": "B1"
+  },
+  {
+   "word": "fridge",
+   "translation": "ثلاجة",
+   "level": "A2"
+  },
+  {
+   "word": "towel",
+   "translation": "منشفة",
+   "level": "A2"
+  },
+  {
+   "word": "smartphone",
+   "translation": "هاتف ذكي",
+   "level": "A2"
+  },
+  {
+   "word": "app",
+   "translation": "تطبيق هاتف",
+   "level": "A2"
+  },
+  {
+   "word": "chat",
+   "translation": "محادثة، دردشة",
+   "level": "A2"
+  },
+  {
+   "word": "learner",
+   "translation": "متعلّم",
+   "level": "A2"
+  },
+  {
+   "word": "page",
+   "translation": "صفحة",
+   "level": "A1"
+  },
+  {
+   "word": "video",
+   "translation": "فيديو",
+   "level": "A1"
+  },
+  {
+   "word": "coat",
+   "translation": "معطف",
+   "level": "A1"
+  },
+  {
+   "word": "homework",
+   "translation": "واجب منزلي",
+   "level": "A1"
+  },
+  {
+   "word": "bring about",
+   "translation": "يسبب",
+   "level": "Phrasal verb"
+  },
+  {
+   "word": "come back",
+   "translation": "يعود",
+   "level": "Phrasal verb"
+  },
+  {
+   "word": "come back at",
+   "translation": "يرد بحدة",
+   "level": "Phrasal verb"
+  },
+  {
+   "word": "fall behind",
+   "translation": "يتأخر عن الركب",
+   "level": "Phrasal verb"
+  },
+  {
+   "word": "figure out",
+   "translation": "يجد حلاً، يفهم",
+   "level": "Phrasal verb"
+  },
+  {
+   "word": "get out",
+   "translation": "يُخرج، يُصدر",
+   "level": "Phrasal verb"
+  },
+  {
+   "word": "look up",
+   "translation": "يبحث عن معلومة، ينظر إلى الأعلى",
+   "level": "Phrasal verb"
+  },
+  {
+   "word": "sit down",
+   "translation": "يجلس",
+   "level": "Phrasal verb"
+  },
+  {
+   "word": "sum up",
+   "translation": "يلخص",
+   "level": "Phrasal verb"
+  },
+  {
+   "word": "acquainted with",
+   "translation": "ملم بـ",
+   "level": "Term"
+  },
+  {
+   "word": "deprive from",
+   "translation": "يحرم من",
+   "level": "Term"
+  },
+  {
+   "word": "look forward to",
+   "translation": "يتطلع إلى",
+   "level": "Term"
+  },
+  {
+   "word": "digital literacy",
+   "translation": "الثقافة الرقمية",
+   "level": "Term"
+  },
+  {
+   "word": "e-government",
+   "translation": "الحكومة الإلكترونية",
+   "level": "Term"
+  },
+  {
+   "word": "e-services",
+   "translation": "الخدمات الإلكترونية",
+   "level": "Term"
+  },
+  {
+   "word": "e-learning",
+   "translation": "التعلم الإلكتروني",
+   "level": "Term"
+  },
+  {
+   "word": "e-book",
+   "translation": "كتاب إلكتروني",
+   "level": "Term"
+  },
+  {
+   "word": "e-school",
+   "translation": "مدرسة إلكترونية",
+   "level": "Term"
+  },
+  {
+   "word": "ICT",
+   "translation": "تكنولوجيا المعلومات والاتصالات",
+   "level": "Term"
+  },
+  {
+   "word": "data entry",
+   "translation": "إدخال البيانات",
+   "level": "Term"
+  },
+  {
+   "word": "social media",
+   "translation": "وسائل التواصل الاجتماعي",
+   "level": "Term"
+  },
+  {
+   "word": "World Wide Web",
+   "translation": "الشبكة العالمية",
+   "level": "Term"
+  },
+  {
+   "word": "sound linking",
+   "translation": "ربط الأصوات",
+   "level": "Term"
+  },
+  {
+   "word": "phrasal verb",
+   "translation": "فعل مركب",
+   "level": "Term"
+  },
+  {
+   "word": "first of all",
+   "translation": "أولاً وقبل كل شيء",
+   "level": "Term"
+  },
+  {
+   "word": "no sooner... than",
+   "translation": "ما إن... حتى",
+   "level": "Term"
+  },
+  {
+   "word": "give a hand",
+   "translation": "يساعد",
+   "level": "Term"
+  },
+  {
+   "word": "as good as gold",
+   "translation": "غاية في حسن السلوك",
+   "level": "Term"
+  },
+  {
+   "word": "school night",
+   "translation": "ليلة يليها دوام مدرسي",
+   "level": "Term"
+  },
+  {
+   "word": "risk taker",
+   "translation": "المقدام على المخاطرة",
+   "level": "Term"
+  },
+  {
+   "word": "self-responsibility",
+   "translation": "المسؤولية الذاتية",
+   "level": "Term"
+  },
+  {
+   "word": "self-learning",
+   "translation": "التعلم الذاتي",
+   "level": "Term"
+  },
+  {
+   "word": "cost-effective",
+   "translation": "مجدٍ اقتصادياً",
+   "level": "Term"
+  },
+  {
+   "word": "and the like",
+   "translation": "وما شابه",
+   "level": "Term"
+  },
+  {
+   "word": "take into consideration",
+   "translation": "يأخذ بعين الاعتبار",
+   "level": "Term"
+  }
+ ],
+ "tables": []
+}
