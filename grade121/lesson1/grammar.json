@@ -154,7 +154,7 @@
   },
   {
    "id": "G121_U1_12",
-   "q": "Which …… should we use to (way / weigh) the goods?",
+   "q": "Which …… should we use to weigh the goods?",
    "o": [
     "way",
     "weigh",
@@ -168,7 +168,7 @@
   },
   {
    "id": "G121_U1_13",
-   "q": "Which (way / weigh) should we use to …… the goods?",
+   "q": "Which way should we use to …… the goods?",
    "o": [
     "way",
     "weight",
@@ -182,7 +182,7 @@
   },
   {
    "id": "G121_U1_14",
-   "q": "No one knows …… the (weather / whether) will be fine tomorrow.",
+   "q": "No one knows …… the weather will be fine tomorrow.",
    "o": [
     "weather",
     "whether",
@@ -196,7 +196,7 @@
   },
   {
    "id": "G121_U1_15",
-   "q": "No one knows (weather / whether) the …… will be fine tomorrow.",
+   "q": "No one knows whether the …… will be fine tomorrow.",
    "o": [
     "whether",
     "weather",
@@ -210,7 +210,7 @@
   },
   {
    "id": "G121_U1_16",
-   "q": "The cyclist …… his bike and set off quickly on the (road / rode).",
+   "q": "The cyclist …… his bike and set off quickly on the road .",
    "o": [
     "road",
     "ride",
@@ -224,7 +224,7 @@
   },
   {
    "id": "G121_U1_17",
-   "q": "The cyclist (road / rode) his bike and set off quickly on the …… .",
+   "q": "The cyclist rode his bike and set off quickly on the …… .",
    "o": [
     "rode",
     "roads",
@@ -238,7 +238,7 @@
   },
   {
    "id": "G121_U1_18",
-   "q": "The man is enjoying his time with his …… on the beach under the (son / sun).",
+   "q": "The man is enjoying his time with his …… on the beach under the sun.",
    "o": [
     "sun",
     "son",
@@ -252,7 +252,7 @@
   },
   {
    "id": "G121_U1_19",
-   "q": "The man is enjoying his time with his (son / sun) on the beach under the …… .",
+   "q": "The man is enjoying his time with his son on the beach under the …… .",
    "o": [
     "son",
     "soon",
@@ -266,7 +266,7 @@
   },
   {
    "id": "G121_U1_20",
-   "q": "I only …… a sandwich at (eight / ate) before I went to bed.",
+   "q": "I only …… a sandwich at eight before I went to bed.",
    "o": [
     "eight",
     "eat",
@@ -280,7 +280,7 @@
   },
   {
    "id": "G121_U1_21",
-   "q": "I only (eight / ate) a sandwich at …… before I went to bed.",
+   "q": "I only ate a sandwich at …… before I went to bed.",
    "o": [
     "ate",
     "eight",
@@ -294,7 +294,7 @@
   },
   {
    "id": "G121_U1_22",
-   "q": "The teacher asked the students to …… down the (right / write) answer.",
+   "q": "The teacher asked the students to …… down the right answer.",
    "o": [
     "right",
     "writing",
@@ -308,7 +308,7 @@
   },
   {
    "id": "G121_U1_23",
-   "q": "The teacher asked the students to (right / write) down the …… answer.",
+   "q": "The teacher asked the students to write down the …… answer.",
    "o": [
     "write",
     "rightly",
@@ -322,7 +322,7 @@
   },
   {
    "id": "G121_U1_24",
-   "q": "We usually …… our food from a shop (by / buy) the corner.",
+   "q": "We usually …… our food from a shop by the corner.",
    "o": [
     "by",
     "buying",
@@ -336,7 +336,7 @@
   },
   {
    "id": "G121_U1_25",
-   "q": "We usually (by / buy) our food from a shop …… the corner.",
+   "q": "We usually buy our food from a shop …… the corner.",
    "o": [
     "buy",
     "by",
@@ -350,7 +350,7 @@
   },
   {
    "id": "G121_U1_26",
-   "q": "I wanted to sit …… to be able to (here / hear) the speech well.",
+   "q": "I wanted to sit …… to be able to hear the speech well.",
    "o": [
     "hear",
     "heard",
@@ -364,7 +364,7 @@
   },
   {
    "id": "G121_U1_27",
-   "q": "I wanted to sit (here / hear) to be able to …… the speech well.",
+   "q": "I wanted to sit here to be able to …… the speech well.",
    "o": [
     "here",
     "hearing",
