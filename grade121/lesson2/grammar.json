@@ -2,17 +2,17 @@
  "questions": [
   {
    "id": "Q1",
-   "q": "His efforts didn’t work at all; his project is …… .",
+   "q": "His efforts didn’t work at all; his project …… .",
    "o": [
-    "on a roll",
-    "dead in the water",
-    "backing the wrong horse",
-    "joining the ranks"
+    "is on a roll",
+    "is dead in the water",
+    "backs the wrong horse",
+    "joins the ranks"
    ],
    "c": 1,
    "cat": "Vocabulary",
    "sub": "Success Idioms",
-   "exp": "✅ الإجابة الصحيحة: dead in the water"
+   "exp": "✅ الإجابة الصحيحة: is dead in the water"
   },
   {
    "id": "Q2",
@@ -30,17 +30,17 @@
   },
   {
    "id": "Q3",
-   "q": "I think we are making a lot of progress. Our team is …… . It has won ten out of our twelve matches this season.",
+   "q": "I think we are making a lot of progress. Our team …… . It has won ten out of our twelve matches this season.",
    "o": [
-    "on a roll",
-    "dead in the water",
-    "backing the wrong horse",
-    "joining the ranks"
+    "is on a roll",
+    "is dead in the water",
+    "backs the wrong horse",
+    "joins the ranks"
    ],
    "c": 0,
    "cat": "Vocabulary",
    "sub": "Success Idioms",
-   "exp": "✅ الإجابة الصحيحة: on a roll"
+   "exp": "✅ الإجابة الصحيحة: is on a roll"
   },
   {
    "id": "Q4",
@@ -72,10 +72,472 @@
   },
   {
    "id": "Q6",
+   "q": "The -ed ending in helped is pronounced:",
+   "o": [
+    "/d/",
+    "/ɪd/",
+    "/t/",
+    "/əd/"
+   ],
+   "c": 2,
+   "cat": "Pronunciation",
+   "sub": "-ed",
+   "exp": "✅ الإجابة الصحيحة: /t/"
+  },
+  {
+   "id": "Q7",
+   "q": "The -ed ending in believed is pronounced:",
+   "o": [
+    "/t/",
+    "/d/",
+    "/ɪd/",
+    "/əd/"
+   ],
+   "c": 1,
+   "cat": "Pronunciation",
+   "sub": "-ed",
+   "exp": "✅ الإجابة الصحيحة: /d/"
+  },
+  {
+   "id": "Q8",
+   "q": "The -ed ending in ended is pronounced:",
+   "o": [
+    "/ɪd/",
+    "/t/",
+    "/d/",
+    "/əd/"
+   ],
+   "c": 0,
+   "cat": "Pronunciation",
+   "sub": "-ed",
+   "exp": "✅ الإجابة الصحيحة: /ɪd/"
+  },
+  {
+   "id": "Q9",
+   "q": "The -ed ending in finished is pronounced:",
+   "o": [
+    "/d/",
+    "/ɪd/",
+    "/t/",
+    "/əd/"
+   ],
+   "c": 2,
+   "cat": "Pronunciation",
+   "sub": "-ed",
+   "exp": "✅ الإجابة الصحيحة: /t/"
+  },
+  {
+   "id": "Q10",
+   "q": "The -ed ending in called is pronounced:",
+   "o": [
+    "/ɪd/",
+    "/t/",
+    "/d/",
+    "/əd/"
+   ],
+   "c": 2,
+   "cat": "Pronunciation",
+   "sub": "-ed",
+   "exp": "✅ الإجابة الصحيحة: /d/"
+  },
+  {
+   "id": "Q11",
+   "q": "The -ed ending in wanted is pronounced:",
+   "o": [
+    "/t/",
+    "/d/",
+    "/ɪd/",
+    "/əd/"
+   ],
+   "c": 2,
+   "cat": "Pronunciation",
+   "sub": "-ed",
+   "exp": "✅ الإجابة الصحيحة: /ɪd/"
+  },
+  {
+   "id": "Q12",
+   "q": "The -ed ending in missed is pronounced:",
+   "o": [
+    "/d/",
+    "/t/",
+    "/ɪd/",
+    "/əd/"
+   ],
+   "c": 1,
+   "cat": "Pronunciation",
+   "sub": "-ed",
+   "exp": "✅ الإجابة الصحيحة: /t/"
+  },
+  {
+   "id": "Q13",
+   "q": "The -ed ending in ordered is pronounced:",
+   "o": [
+    "/d/",
+    "/ɪd/",
+    "/t/",
+    "/əd/"
+   ],
+   "c": 0,
+   "cat": "Pronunciation",
+   "sub": "-ed",
+   "exp": "✅ الإجابة الصحيحة: /d/"
+  },
+  {
+   "id": "Q14",
+   "q": "The -ed ending in educated is pronounced:",
+   "o": [
+    "/t/",
+    "/d/",
+    "/ɪd/",
+    "/əd/"
+   ],
+   "c": 2,
+   "cat": "Pronunciation",
+   "sub": "-ed",
+   "exp": "✅ الإجابة الصحيحة: /ɪd/"
+  },
+  {
+   "id": "Q15",
+   "q": "The -ed ending in washed is pronounced:",
+   "o": [
+    "/ɪd/",
+    "/d/",
+    "/t/",
+    "/əd/"
+   ],
+   "c": 2,
+   "cat": "Pronunciation",
+   "sub": "-ed",
+   "exp": "✅ الإجابة الصحيحة: /t/"
+  },
+  {
+   "id": "Q16",
+   "q": "The -ed ending in realized is pronounced:",
+   "o": [
+    "/d/",
+    "/t/",
+    "/ɪd/",
+    "/əd/"
+   ],
+   "c": 0,
+   "cat": "Pronunciation",
+   "sub": "-ed",
+   "exp": "✅ الإجابة الصحيحة: /d/"
+  },
+  {
+   "id": "Q17",
+   "q": "The -ed ending in needed is pronounced:",
+   "o": [
+    "/t/",
+    "/ɪd/",
+    "/d/",
+    "/əd/"
+   ],
+   "c": 1,
+   "cat": "Pronunciation",
+   "sub": "-ed",
+   "exp": "✅ الإجابة الصحيحة: /ɪd/"
+  },
+  {
+   "id": "Q18",
+   "q": "She …… as a waitress for three years when he met her.",
+   "o": [
+    "worked",
+    "had been working",
+    "had worked",
+    "was working"
+   ],
+   "c": 1,
+   "cat": "Grammar",
+   "sub": "Past tenses",
+   "exp": "✅ الإجابة الصحيحة: had been working"
+  },
+  {
+   "id": "Q19",
+   "q": "He bought all the ingredients he needed from the supermarket and …… went home to make her birthday cake.",
+   "o": [
+    "before",
+    "while",
+    "then",
+    "already"
+   ],
+   "c": 2,
+   "cat": "Grammar",
+   "sub": "Past tenses",
+   "exp": "✅ الإجابة الصحيحة: then"
+  },
+  {
+   "id": "Q20",
+   "q": "Scientists announced the launch of the new drug ……. They had been developing it for five years.",
+   "o": [
+    "tomorrow",
+    "last week",
+    "next week",
+    "every week"
+   ],
+   "c": 1,
+   "cat": "Grammar",
+   "sub": "Past tenses",
+   "exp": "✅ الإجابة الصحيحة: last week"
+  },
+  {
+   "id": "Q21",
+   "q": "Scientists announced the launch of the new drug last week. They had been developing it …… .",
+   "o": [
+    "since five years",
+    "during five years",
+    "for five years",
+    "five years ago"
+   ],
+   "c": 2,
+   "cat": "Grammar",
+   "sub": "Past tenses",
+   "exp": "✅ الإجابة الصحيحة: for five years"
+  },
+  {
+   "id": "Q22",
+   "q": "…… I got to the meeting, they had discussed the important issues and made the big decisions without me.",
+   "o": [
+    "By the time",
+    "While",
+    "After",
+    "As soon as"
+   ],
+   "c": 0,
+   "cat": "Grammar",
+   "sub": "Past tenses",
+   "exp": "✅ الإجابة الصحيحة: By the time"
+  },
+  {
+   "id": "Q23",
+   "q": "I looked terrible when I saw Joe …… because I had been running for over an hour.",
+   "o": [
+    "tomorrow",
+    "next night",
+    "last night",
+    "every night"
+   ],
+   "c": 2,
+   "cat": "Grammar",
+   "sub": "Past tenses",
+   "exp": "✅ الإجابة الصحيحة: last night"
+  },
+  {
+   "id": "Q24",
+   "q": "I had been running …… and I was exhausted.",
+   "o": [
+    "since an hour",
+    "for over an hour",
+    "an hour ago",
+    "during an hour"
+   ],
+   "c": 1,
+   "cat": "Grammar",
+   "sub": "Past tenses",
+   "exp": "✅ الإجابة الصحيحة: for over an hour"
+  },
+  {
+   "id": "Q25",
+   "q": "…… I heard the noise at the window, I knew that someone was trying to break into the house.",
+   "o": [
+    "While",
+    "By the time",
+    "After",
+    "When"
+   ],
+   "c": 3,
+   "cat": "Grammar",
+   "sub": "Past tenses",
+   "exp": "✅ الإجابة الصحيحة: When"
+  },
+  {
+   "id": "Q26",
+   "q": "The lecture had started …… they got there.",
+   "o": [
+    "while",
+    "by the time",
+    "during",
+    "since"
+   ],
+   "c": 1,
+   "cat": "Grammar",
+   "sub": "Past tenses",
+   "exp": "✅ الإجابة الصحيحة: by the time"
+  },
+  {
+   "id": "Q27",
+   "q": "They went on a big tour of Britain. ……, they stayed in London for a few days.",
+   "o": [
+    "Finally",
+    "Then",
+    "First",
+    "Already"
+   ],
+   "c": 2,
+   "cat": "Grammar",
+   "sub": "Past tenses",
+   "exp": "✅ الإجابة الصحيحة: First"
+  },
+  {
+   "id": "Q28",
+   "q": "First, they stayed in London for a few days. ……, they visited Cambridge.",
+   "o": [
+    "Then",
+    "Before",
+    "While",
+    "Since"
+   ],
+   "c": 0,
+   "cat": "Grammar",
+   "sub": "Past tenses",
+   "exp": "✅ الإجابة الصحيحة: Then"
+  },
+  {
+   "id": "Q29",
+   "q": "They stayed in London …… .",
+   "o": [
+    "since a few days",
+    "for a few days",
+    "a few days ago",
+    "during a few days"
+   ],
+   "c": 1,
+   "cat": "Grammar",
+   "sub": "Past tenses",
+   "exp": "✅ الإجابة الصحيحة: for a few days"
+  },
+  {
+   "id": "Q30",
+   "q": "…… I arrived, they had already left.",
+   "o": [
+    "While",
+    "During",
+    "By the time",
+    "Since"
+   ],
+   "c": 2,
+   "cat": "Grammar",
+   "sub": "Past tenses",
+   "exp": "✅ الإجابة الصحيحة: By the time"
+  },
+  {
+   "id": "Q31",
+   "q": "Maha was playing the guitar …… the phone rang.",
+   "o": [
+    "while",
+    "when",
+    "during",
+    "since"
+   ],
+   "c": 1,
+   "cat": "Grammar",
+   "sub": "Past tenses",
+   "exp": "✅ الإجابة الصحيحة: when"
+  },
+  {
+   "id": "Q32",
+   "q": "…… the boss left his office, he had finished all his work.",
+   "o": [
+    "By the time",
+    "While",
+    "During",
+    "Since"
+   ],
+   "c": 0,
+   "cat": "Grammar",
+   "sub": "Past tenses",
+   "exp": "✅ الإجابة الصحيحة: By the time"
+  },
+  {
+   "id": "Q33",
+   "q": "The enemy retreated to the sea …… they had lost the battle.",
+   "o": [
+    "before",
+    "while",
+    "after",
+    "during"
+   ],
+   "c": 2,
+   "cat": "Grammar",
+   "sub": "Past tenses",
+   "exp": "✅ الإجابة الصحيحة: after"
+  },
+  {
+   "id": "Q34",
+   "q": "He had been speaking for an hour …… someone interrupted him.",
+   "o": [
+    "since",
+    "before",
+    "during",
+    "while"
+   ],
+   "c": 1,
+   "cat": "Grammar",
+   "sub": "Past tenses",
+   "exp": "✅ الإجابة الصحيحة: before"
+  },
+  {
+   "id": "Q35",
+   "q": "Your school team has won the final in a football competition in your area.",
+   "o": [
+    "I’m sorry about what happened.",
+    "Congratulations! We are proud of you.",
+    "You mustn’t let this depress you.",
+    "I’m sure you’ll get better soon."
+   ],
+   "c": 1,
+   "cat": "Everyday English",
+   "sub": "Situations",
+   "exp": "✅ الإجابة الصحيحة: Congratulations! We are proud of you."
+  },
+  {
+   "id": "Q36",
+   "q": "You are in hospital visiting a friend who has broken his leg.",
+   "o": [
+    "Very well done! Keep it up.",
+    "You really deserve this honour.",
+    "I have no doubt that you’ll do much better next time.",
+    "I’m sorry about what happened. You mustn’t let this depress you. I’m sure you’ll get better soon."
+   ],
+   "c": 3,
+   "cat": "Everyday English",
+   "sub": "Situations",
+   "exp": "✅ الإجابة الصحيحة: I’m sorry about what happened. You mustn’t let this depress you. I’m sure you’ll get better soon."
+  },
+  {
+   "id": "Q37",
+   "q": "Your little brother has got low marks in the exam.",
+   "o": [
+    "You mustn’t let this depress you. I have no doubt that you’ll do much better next time.",
+    "Congratulations! We are proud of you.",
+    "Very well done! Keep it up.",
+    "You really deserve this honour."
+   ],
+   "c": 0,
+   "cat": "Everyday English",
+   "sub": "Situations",
+   "exp": "✅ الإجابة الصحيحة: You mustn’t let this depress you. I have no doubt that you’ll do much better next time."
+  },
+  {
+   "id": "Q38",
+   "q": "Your father has got a new promotion at work.",
+   "o": [
+    "I’m sorry about what happened.",
+    "I’m sure you’ll get better soon.",
+    "Congratulations! We are proud of you. You really deserve this honour. Very well done! Keep it up.",
+    "You mustn’t let this depress you."
+   ],
+   "c": 2,
+   "cat": "Everyday English",
+   "sub": "Situations",
+   "exp": "✅ الإجابة الصحيحة: Congratulations! We are proud of you. You really deserve this honour. Very well done! Keep it up."
+  },
+  {
+   "id": "Q39",
    "q": "If you study hard enough, you will be able to …… with no troubles.",
    "o": [
     "back the wrong horse",
-    "join the ranks",
+    "join the ranks of",
     "ace a test",
     "be dead in the water"
    ],
@@ -85,12 +547,12 @@
    "exp": "✅ الإجابة الصحيحة: ace a test"
   },
   {
-   "id": "Q7",
+   "id": "Q40",
    "q": "You really …… when you picked that swimmer to win the race.",
    "o": [
     "backed the wrong horse",
     "aced a test",
-    "joined the ranks",
+    "joined the ranks of",
     "were on a roll"
    ],
    "c": 0,
@@ -99,12 +561,12 @@
    "exp": "✅ الإجابة الصحيحة: backed the wrong horse"
   },
   {
-   "id": "Q8",
+   "id": "Q41",
    "q": "I didn’t get the results I was hoping for in my exams. My dream of going to Cambridge University …… .",
    "o": [
     "is on a roll",
-    "has joined the ranks",
-    "has backed the wrong horse",
+    "has aced a test",
+    "has joined the ranks of",
     "is dead in the water"
    ],
    "c": 3,
@@ -113,10 +575,10 @@
    "exp": "✅ الإجابة الصحيحة: is dead in the water"
   },
   {
-   "id": "Q9",
+   "id": "Q42",
    "q": "In a few years our company should be able to …… the world’s most developed nations.",
    "o": [
-    "ace",
+    "ace a test",
     "join the ranks of",
     "back the wrong horse",
     "be dead in the water"
@@ -127,13 +589,13 @@
    "exp": "✅ الإجابة الصحيحة: join the ranks of"
   },
   {
-   "id": "Q10",
-   "q": "This is our fifth win in the game! We are …… .",
+   "id": "Q43",
+   "q": "This is our fifth win in the game! We are ……. If we keep this up, we are sure to make it to the state championship game!",
    "o": [
     "dead in the water",
     "backing the wrong horse",
     "on a roll",
-    "joining the ranks"
+    "joining the ranks of"
    ],
    "c": 2,
    "cat": "Vocabulary",
@@ -141,133 +603,343 @@
    "exp": "✅ الإجابة الصحيحة: on a roll"
   },
   {
-   "id": "Q11",
-   "q": "I …… a wonderful biology teacher, Mrs. Wilson.",
+   "id": "Q44",
+   "q": "The -ed in talked is pronounced as …… .",
    "o": [
-    "have",
-    "was having",
-    "had",
-    "had had"
+    "/d/",
+    "/ɪd/",
+    "/t/",
+    "/z/"
    ],
    "c": 2,
+   "cat": "Pronunciation",
+   "sub": "-ed",
+   "exp": "✅ الإجابة الصحيحة: /t/"
+  },
+  {
+   "id": "Q45",
+   "q": "The -ed in believed is pronounced as …… .",
+   "o": [
+    "/t/",
+    "/d/",
+    "/ɪd/",
+    "/s/"
+   ],
+   "c": 1,
+   "cat": "Pronunciation",
+   "sub": "-ed",
+   "exp": "✅ الإجابة الصحيحة: /d/"
+  },
+  {
+   "id": "Q46",
+   "q": "The sound /ɪd/ is found in …… .",
+   "o": [
+    "talked",
+    "dressed",
+    "reminded",
+    "believed"
+   ],
+   "c": 2,
+   "cat": "Pronunciation",
+   "sub": "-ed",
+   "exp": "✅ الإجابة الصحيحة: reminded"
+  },
+  {
+   "id": "Q47",
+   "q": "The -ed in dressed is pronounced as …… .",
+   "o": [
+    "/d/",
+    "/ɪd/",
+    "/s/",
+    "/t/"
+   ],
+   "c": 3,
+   "cat": "Pronunciation",
+   "sub": "-ed",
+   "exp": "✅ الإجابة الصحيحة: /t/"
+  },
+  {
+   "id": "Q48",
+   "q": "The sound /d/ is found in …… .",
+   "o": [
+    "started",
+    "ordered",
+    "recorded",
+    "connected"
+   ],
+   "c": 1,
+   "cat": "Pronunciation",
+   "sub": "-ed",
+   "exp": "✅ الإجابة الصحيحة: ordered"
+  },
+  {
+   "id": "Q49",
+   "q": "The -ed in started is pronounced as …… .",
+   "o": [
+    "/d/",
+    "/t/",
+    "/ɪd/",
+    "/z/"
+   ],
+   "c": 2,
+   "cat": "Pronunciation",
+   "sub": "-ed",
+   "exp": "✅ الإجابة الصحيحة: /ɪd/"
+  },
+  {
+   "id": "Q50",
+   "q": "The sound /t/ is found in …… .",
+   "o": [
+    "matched",
+    "screamed",
+    "phoned",
+    "improved"
+   ],
+   "c": 0,
+   "cat": "Pronunciation",
+   "sub": "-ed",
+   "exp": "✅ الإجابة الصحيحة: matched"
+  },
+  {
+   "id": "Q51",
+   "q": "The -ed in screamed is pronounced as …… .",
+   "o": [
+    "/ɪd/",
+    "/d/",
+    "/t/",
+    "/s/"
+   ],
+   "c": 1,
+   "cat": "Pronunciation",
+   "sub": "-ed",
+   "exp": "✅ الإجابة الصحيحة: /d/"
+  },
+  {
+   "id": "Q52",
+   "q": "The sound /ɪd/ is found in …… .",
+   "o": [
+    "passed",
+    "asked",
+    "painted",
+    "phoned"
+   ],
+   "c": 2,
+   "cat": "Pronunciation",
+   "sub": "-ed",
+   "exp": "✅ الإجابة الصحيحة: painted"
+  },
+  {
+   "id": "Q53",
+   "q": "The -ed in passed is pronounced as …… .",
+   "o": [
+    "/d/",
+    "/ɪd/",
+    "/t/",
+    "/z/"
+   ],
+   "c": 2,
+   "cat": "Pronunciation",
+   "sub": "-ed",
+   "exp": "✅ الإجابة الصحيحة: /t/"
+  },
+  {
+   "id": "Q54",
+   "q": "The sound /d/ is found in …… .",
+   "o": [
+    "improved",
+    "connected",
+    "reminded",
+    "dressed"
+   ],
+   "c": 0,
+   "cat": "Pronunciation",
+   "sub": "-ed",
+   "exp": "✅ الإجابة الصحيحة: improved"
+  },
+  {
+   "id": "Q55",
+   "q": "The -ed in painted is pronounced as …… .",
+   "o": [
+    "/d/",
+    "/s/",
+    "/t/",
+    "/ɪd/"
+   ],
+   "c": 3,
+   "cat": "Pronunciation",
+   "sub": "-ed",
+   "exp": "✅ الإجابة الصحيحة: /ɪd/"
+  },
+  {
+   "id": "Q56",
+   "q": "The sound /t/ is found in …… .",
+   "o": [
+    "phoned",
+    "asked",
+    "ordered",
+    "believed"
+   ],
+   "c": 1,
+   "cat": "Pronunciation",
+   "sub": "-ed",
+   "exp": "✅ الإجابة الصحيحة: asked"
+  },
+  {
+   "id": "Q57",
+   "q": "The -ed in phoned is pronounced as …… .",
+   "o": [
+    "/d/",
+    "/t/",
+    "/ɪd/",
+    "/s/"
+   ],
+   "c": 0,
+   "cat": "Pronunciation",
+   "sub": "-ed",
+   "exp": "✅ الإجابة الصحيحة: /d/"
+  },
+  {
+   "id": "Q58",
+   "q": "The sound /ɪd/ is found in …… .",
+   "o": [
+    "screamed",
+    "matched",
+    "connected",
+    "passed"
+   ],
+   "c": 2,
+   "cat": "Pronunciation",
+   "sub": "-ed",
+   "exp": "✅ الإجابة الصحيحة: connected"
+  },
+  {
+   "id": "Q59",
+   "q": "I …… a wonderful biology teacher, Mrs. Wilson.",
+   "o": [
+    "was having",
+    "had",
+    "had had",
+    "have"
+   ],
+   "c": 1,
    "cat": "Grammar",
-   "sub": "Past Simple and Past Continuous",
+   "sub": "Revision of Tenses 2",
    "exp": "✅ الإجابة الصحيحة: had"
   },
   {
-   "id": "Q12",
+   "id": "Q60",
    "q": "She …… us excited about the subject because she was so interested herself.",
    "o": [
-    "made",
     "was making",
-    "makes",
-    "had made"
+    "had made",
+    "made",
+    "makes"
    ],
-   "c": 0,
+   "c": 2,
    "cat": "Grammar",
-   "sub": "Past Simple and Past Continuous",
+   "sub": "Revision of Tenses 2",
    "exp": "✅ الإجابة الصحيحة: made"
   },
   {
-   "id": "Q13",
+   "id": "Q61",
    "q": "I remember one lesson in particular; we …… different types of plants.",
    "o": [
     "studied",
     "had studied",
-    "study",
-    "were studying"
+    "were studying",
+    "had been studying"
    ],
-   "c": 3,
+   "c": 2,
    "cat": "Grammar",
-   "sub": "Past Simple and Past Continuous",
+   "sub": "Revision of Tenses 2",
    "exp": "✅ الإجابة الصحيحة: were studying"
   },
   {
-   "id": "Q14",
+   "id": "Q62",
    "q": "Mrs. Wilson …… the types of the flower.",
    "o": [
     "was describing",
     "described",
     "had described",
-    "describes"
+    "had been describing"
    ],
-   "c": 0,
+   "c": 1,
    "cat": "Grammar",
-   "sub": "Past Simple and Past Continuous",
-   "exp": "✅ الإجابة الصحيحة: was describing"
+   "sub": "Revision of Tenses 2",
+   "exp": "✅ الإجابة الصحيحة: described"
   },
   {
-   "id": "Q15",
+   "id": "Q63",
    "q": "She …… a white flower, which was tulip.",
    "o": [
-    "picked up",
     "was picking up",
     "had picked up",
-    "picks up"
+    "picked up",
+    "had been picking up"
    ],
-   "c": 0,
+   "c": 2,
    "cat": "Grammar",
-   "sub": "Past Simple and Past Continuous",
+   "sub": "Revision of Tenses 2",
    "exp": "✅ الإجابة الصحيحة: picked up"
   },
   {
-   "id": "Q16",
+   "id": "Q64",
    "q": "Suddenly, we …… that she was crying!",
    "o": [
     "were noticing",
     "had noticed",
     "noticed",
-    "notice"
+    "had been noticing"
    ],
    "c": 2,
    "cat": "Grammar",
-   "sub": "Past Simple and Past Continuous",
+   "sub": "Revision of Tenses 2",
    "exp": "✅ الإجابة الصحيحة: noticed"
   },
   {
-   "id": "Q17",
+   "id": "Q65",
    "q": "We noticed that she ……!",
    "o": [
     "cried",
+    "was crying",
     "had cried",
-    "cries",
-    "was crying"
-   ],
-   "c": 3,
-   "cat": "Grammar",
-   "sub": "Past Simple and Past Continuous",
-   "exp": "✅ الإجابة الصحيحة: was crying"
-  },
-  {
-   "id": "Q18",
-   "q": "She …… and said that sometimes nature was so beautiful that it just made her cry!",
-   "o": [
-    "was apologising",
-    "apologised",
-    "had apologised",
-    "apologises"
+    "had been cried"
    ],
    "c": 1,
    "cat": "Grammar",
-   "sub": "Past Simple and Past Continuous",
-   "exp": "✅ الإجابة الصحيحة: apologised"
+   "sub": "Revision of Tenses 2",
+   "exp": "✅ الإجابة الصحيحة: was crying"
   },
   {
-   "id": "Q19",
-   "q": "She apologised and …… that sometimes nature was so beautiful that it just made her cry!",
+   "id": "Q66",
+   "q": "She …… and said that sometimes nature was so beautiful.",
    "o": [
-    "said",
-    "was saying",
-    "says",
-    "had said"
+    "apologised",
+    "was apologising",
+    "had apologised",
+    "apologises"
    ],
    "c": 0,
    "cat": "Grammar",
-   "sub": "Past Simple and Past Continuous",
+   "sub": "Revision of Tenses 2",
+   "exp": "✅ الإجابة الصحيحة: apologised"
+  },
+  {
+   "id": "Q67",
+   "q": "She apologised and …… that sometimes nature was so beautiful.",
+   "o": [
+    "was saying",
+    "had said",
+    "says",
+    "said"
+   ],
+   "c": 3,
+   "cat": "Grammar",
+   "sub": "Revision of Tenses 2",
    "exp": "✅ الإجابة الصحيحة: said"
   },
   {
-   "id": "Q20",
+   "id": "Q68",
    "q": "We …… what to do at first.",
    "o": [
     "weren't knowing",
@@ -277,427 +949,483 @@
    ],
    "c": 2,
    "cat": "Grammar",
-   "sub": "Past Simple and Past Continuous",
+   "sub": "Revision of Tenses 2",
    "exp": "✅ الإجابة الصحيحة: didn't know"
   },
   {
-   "id": "Q21",
+   "id": "Q69",
    "q": "Somehow her enthusiasm …… me.",
    "o": [
     "was inspiring",
-    "had inspired",
-    "inspires",
-    "inspired"
+    "inspired",
+    "had been inspiring",
+    "inspires"
    ],
-   "c": 3,
+   "c": 1,
    "cat": "Grammar",
-   "sub": "Past Simple and Past Continuous",
+   "sub": "Revision of Tenses 2",
    "exp": "✅ الإجابة الصحيحة: inspired"
   },
   {
-   "id": "Q22",
+   "id": "Q70",
    "q": "I …… to like biology.",
    "o": [
     "was starting",
-    "started",
     "had started",
-    "start"
-   ],
-   "c": 1,
-   "cat": "Grammar",
-   "sub": "Past Simple and Past Continuous",
-   "exp": "✅ الإجابة الصحيحة: started"
-  },
-  {
-   "id": "Q23",
-   "q": "The lecture …… by the time they got there.",
-   "o": [
-    "started",
-    "was starting",
-    "had started",
-    "has started"
-   ],
-   "c": 2,
-   "cat": "Grammar",
-   "sub": "Verb forms",
-   "exp": "✅ الإجابة الصحيحة: had started"
-  },
-  {
-   "id": "Q24",
-   "q": "First, they …… in London for a few days.",
-   "o": [
-    "stayed",
-    "were staying",
-    "had stayed",
-    "have stayed"
-   ],
-   "c": 0,
-   "cat": "Grammar",
-   "sub": "Verb forms",
-   "exp": "✅ الإجابة الصحيحة: stayed"
-  },
-  {
-   "id": "Q25",
-   "q": "Then they …… Cambridge.",
-   "o": [
-    "had visited",
-    "were visiting",
-    "visit",
-    "visited"
+    "start",
+    "started"
    ],
    "c": 3,
    "cat": "Grammar",
-   "sub": "Verb forms",
-   "exp": "✅ الإجابة الصحيحة: visited"
+   "sub": "Revision of Tenses 2",
+   "exp": "✅ الإجابة الصحيحة: started"
   },
   {
-   "id": "Q26",
-   "q": "They …… to Cambridge before, but they liked it so much that they decided to go back.",
+   "id": "Q71",
+   "q": "The lecture …… by the time they got there.",
    "o": [
-    "went",
-    "had been",
-    "were going",
-    "have been"
+    "had started",
+    "was starting",
+    "has started",
+    "had been starting"
+   ],
+   "c": 0,
+   "cat": "Grammar",
+   "sub": "Revision of Tenses 2",
+   "exp": "✅ الإجابة الصحيحة: had started"
+  },
+  {
+   "id": "Q72",
+   "q": "First, they …… in London for a few days.",
+   "o": [
+    "had stayed",
+    "were staying",
+    "stayed",
+    "had been staying"
+   ],
+   "c": 2,
+   "cat": "Grammar",
+   "sub": "Revision of Tenses 2",
+   "exp": "✅ الإجابة الصحيحة: stayed"
+  },
+  {
+   "id": "Q73",
+   "q": "Then they …… Cambridge.",
+   "o": [
+    "had visited",
+    "visited",
+    "were visiting",
+    "have visited"
    ],
    "c": 1,
    "cat": "Grammar",
-   "sub": "Verb forms",
+   "sub": "Revision of Tenses 2",
+   "exp": "✅ الإجابة الصحيحة: visited"
+  },
+  {
+   "id": "Q74",
+   "q": "They …… to Cambridge before, but they liked it so much that they decided to go back.",
+   "o": [
+    "went",
+    "were going",
+    "had been",
+    "have been"
+   ],
+   "c": 2,
+   "cat": "Grammar",
+   "sub": "Revision of Tenses 2",
    "exp": "✅ الإجابة الصحيحة: had been"
   },
   {
-   "id": "Q27",
+   "id": "Q75",
    "q": "They liked it so much that they …… to go back.",
    "o": [
     "had decided",
     "were deciding",
-    "decided",
-    "decide"
+    "decide",
+    "decided"
    ],
-   "c": 2,
+   "c": 3,
    "cat": "Grammar",
-   "sub": "Verb forms",
+   "sub": "Revision of Tenses 2",
    "exp": "✅ الإجابة الصحيحة: decided"
   },
   {
-   "id": "Q28",
+   "id": "Q76",
    "q": "I looked terrible when I …… Joe last night.",
    "o": [
-    "saw",
     "had seen",
+    "saw",
     "was seeing",
-    "see"
+    "have seen"
    ],
-   "c": 0,
+   "c": 1,
    "cat": "Grammar",
-   "sub": "Verb forms",
+   "sub": "Revision of Tenses 2",
    "exp": "✅ الإجابة الصحيحة: saw"
   },
   {
-   "id": "Q29",
+   "id": "Q77",
    "q": "I looked terrible because I …… for over an hour and I was exhausted.",
    "o": [
     "ran",
     "was running",
-    "have run",
-    "had been running"
+    "had been running",
+    "have been running"
    ],
-   "c": 3,
+   "c": 2,
    "cat": "Grammar",
-   "sub": "Verb forms",
+   "sub": "Revision of Tenses 2",
    "exp": "✅ الإجابة الصحيحة: had been running"
   },
   {
-   "id": "Q30",
+   "id": "Q78",
    "q": "When I …… the noise at the window, I knew that someone was trying to break into the house.",
    "o": [
-    "had heard",
     "heard",
     "was hearing",
-    "hear"
+    "had heard",
+    "have heard"
    ],
-   "c": 1,
+   "c": 0,
    "cat": "Grammar",
-   "sub": "Verb forms",
+   "sub": "Revision of Tenses 2",
    "exp": "✅ الإجابة الصحيحة: heard"
   },
   {
-   "id": "Q31",
+   "id": "Q79",
    "q": "I knew that someone …… to break into the house.",
    "o": [
     "tried",
     "had tried",
     "was trying",
-    "tries"
+    "has tried"
    ],
    "c": 2,
    "cat": "Grammar",
-   "sub": "Verb forms",
+   "sub": "Revision of Tenses 2",
    "exp": "✅ الإجابة الصحيحة: was trying"
   },
   {
-   "id": "Q32",
+   "id": "Q80",
    "q": "I knew her because I …… her several times.",
    "o": [
-    "had visited",
-    "was visiting",
     "visited",
-    "have visited"
-   ],
-   "c": 0,
-   "cat": "Grammar",
-   "sub": "Verb forms",
-   "exp": "✅ الإجابة الصحيحة: had visited"
-  },
-  {
-   "id": "Q33",
-   "q": "The program that was stopped …… well since 1945.",
-   "o": [
-    "worked",
-    "was working",
-    "has worked",
-    "had been working"
+    "was visiting",
+    "have visited",
+    "had visited"
    ],
    "c": 3,
    "cat": "Grammar",
-   "sub": "Verb forms",
+   "sub": "Revision of Tenses 2",
+   "exp": "✅ الإجابة الصحيحة: had visited"
+  },
+  {
+   "id": "Q81",
+   "q": "The program that was stopped …… well since 1945.",
+   "o": [
+    "had been working",
+    "worked",
+    "was working",
+    "has worked"
+   ],
+   "c": 0,
+   "cat": "Grammar",
+   "sub": "Revision of Tenses 2",
    "exp": "✅ الإجابة الصحيحة: had been working"
   },
   {
-   "id": "Q34",
+   "id": "Q82",
    "q": "When I arrived, …… .",
    "o": [
-    "they are leaving",
+    "they already leave",
     "they had already left",
-    "they leave",
-    "they have left"
+    "they were already leaving",
+    "they have already left"
    ],
    "c": 1,
    "cat": "Grammar",
-   "sub": "Complete the sentences",
+   "sub": "Revision of Tenses 2",
    "exp": "✅ الإجابة الصحيحة: they had already left"
   },
   {
-   "id": "Q35",
+   "id": "Q83",
    "q": "Maha was playing the guitar when …… .",
    "o": [
-    "the phone rings",
     "the phone had rung",
+    "the phone was ringing",
     "the phone rang",
-    "the phone was ringing"
+    "the phone has rung"
    ],
    "c": 2,
    "cat": "Grammar",
-   "sub": "Complete the sentences",
+   "sub": "Revision of Tenses 2",
    "exp": "✅ الإجابة الصحيحة: the phone rang"
   },
   {
-   "id": "Q36",
+   "id": "Q84",
    "q": "By the time the boss left his office, …… .",
    "o": [
     "he had finished all his work",
     "he finishes all his work",
-    "he is finishing all his work",
+    "he was finishing all his work",
     "he has finished all his work"
    ],
    "c": 0,
    "cat": "Grammar",
-   "sub": "Complete the sentences",
+   "sub": "Revision of Tenses 2",
    "exp": "✅ الإجابة الصحيحة: he had finished all his work"
   },
   {
-   "id": "Q37",
+   "id": "Q85",
    "q": "The enemy retreated to the sea after …… .",
    "o": [
     "they lose the battle",
     "they were losing the battle",
-    "they have lost the battle",
-    "they had lost the battle"
+    "they had lost the battle",
+    "they have lost the battle"
    ],
-   "c": 3,
+   "c": 2,
    "cat": "Grammar",
-   "sub": "Complete the sentences",
+   "sub": "Revision of Tenses 2",
    "exp": "✅ الإجابة الصحيحة: they had lost the battle"
   },
   {
-   "id": "Q38",
+   "id": "Q86",
    "q": "He had been speaking for an hour before …… .",
    "o": [
     "someone interrupts him",
-    "someone interrupted him",
     "someone had interrupted him",
-    "someone is interrupting him"
+    "someone was interrupting him",
+    "someone interrupted him"
    ],
-   "c": 1,
+   "c": 3,
    "cat": "Grammar",
-   "sub": "Complete the sentences",
+   "sub": "Revision of Tenses 2",
    "exp": "✅ الإجابة الصحيحة: someone interrupted him"
   },
   {
-   "id": "Q39",
-   "q": "A: I haven’t told you what happened yet, have I? B: …… .",
+   "id": "Q87",
+   "q": "What is the speaker doing? A: I haven’t told you what happened yet, have I?",
    "o": [
-    "You have no idea how happy I am for you.",
-    "I haven’t heard anything.",
-    "I appreciate that.",
-    "That’s great! Congratulations."
-   ],
-   "c": 1,
-   "cat": "Everyday English",
-   "sub": "Conversation",
-   "exp": "✅ الإجابة الصحيحة: I haven’t heard anything."
-  },
-  {
-   "id": "Q40",
-   "q": "A: My boss offered me a promotion, and I took it. B: ……?",
-   "o": [
-    "For real",
-    "Are you serious",
-    "How are you feeling",
-    "What happened"
+    "Starting the conversation",
+    "Expressing sympathy",
+    "Giving advice",
+    "Saying goodbye"
    ],
    "c": 0,
    "cat": "Everyday English",
-   "sub": "Conversation",
-   "exp": "✅ الإجابة الصحيحة: For real"
+   "sub": "Conversation functions",
+   "exp": "✅ الإجابة الصحيحة: Starting the conversation"
   },
   {
-   "id": "Q41",
-   "q": "A: For real? B: …… .",
+   "id": "Q88",
+   "q": "What is the speaker doing? B: I haven’t heard anything.",
    "o": [
-    "I haven’t heard anything.",
-    "I appreciate that.",
-    "That’s great! Congratulations.",
-    "I haven’t told you yet."
-   ],
-   "c": 2,
-   "cat": "Everyday English",
-   "sub": "Conversation",
-   "exp": "✅ الإجابة الصحيحة: That’s great! Congratulations."
-  },
-  {
-   "id": "Q42",
-   "q": "A: …… . B: Yes, I’m really excited.",
-   "o": [
-    "Are you serious?",
-    "I appreciate that.",
-    "You deserve it.",
-    "I haven’t heard anything."
-   ],
-   "c": 0,
-   "cat": "Everyday English",
-   "sub": "Conversation",
-   "exp": "✅ الإجابة الصحيحة: Are you serious?"
-  },
-  {
-   "id": "Q43",
-   "q": "B: You have no idea how happy I am for you. A: …… .",
-   "o": [
-    "Are you serious?",
-    "I appreciate that.",
-    "I haven’t heard anything.",
-    "What happened?"
-   ],
-   "c": 1,
-   "cat": "Everyday English",
-   "sub": "Conversation",
-   "exp": "✅ الإجابة الصحيحة: I appreciate that."
-  },
-  {
-   "id": "Q44",
-   "q": "B: …… . I really do.",
-   "o": [
-    "I haven’t heard anything",
-    "That’s great",
-    "I believe you really deserve it",
-    "Are you serious"
-   ],
-   "c": 2,
-   "cat": "Everyday English",
-   "sub": "Conversation",
-   "exp": "✅ الإجابة الصحيحة: I believe you really deserve it"
-  },
-  {
-   "id": "Q45",
-   "q": "Jack: …… the accident. How are you feeling now?",
-   "o": [
-    "I'm sorry about",
-    "Congratulations on",
-    "I believe in",
-    "I'm proud of"
-   ],
-   "c": 0,
-   "cat": "Everyday English",
-   "sub": "Expressing Sympathy",
-   "exp": "✅ الإجابة الصحيحة: I'm sorry about"
-  },
-  {
-   "id": "Q46",
-   "q": "Jack: Oh dear. I suppose …… if you’d landed on the motorway instead of in the trees?",
-   "o": [
-    "it would be all right",
-    "it would have been worse",
-    "you would feel better",
-    "you would be on a roll"
-   ],
-   "c": 1,
-   "cat": "Everyday English",
-   "sub": "Expressing Sympathy",
-   "exp": "✅ الإجابة الصحيحة: it would have been worse"
-  },
-  {
-   "id": "Q47",
-   "q": "Noah: It couldn’t be worse. I’m sure …… walk again.",
-   "o": [
-    "I'll be feeling better soon",
-    "it would have been worse",
-    "I'll never be able to",
-    "it won't be as bad as it seems"
-   ],
-   "c": 2,
-   "cat": "Everyday English",
-   "sub": "Expressing Sympathy",
-   "exp": "✅ الإجابة الصحيحة: I'll never be able to"
-  },
-  {
-   "id": "Q48",
-   "q": "Jack: It is bad luck. But it may not …… .",
-   "o": [
-    "ever be all right",
-    "be feeling better soon",
-    "be dead in the water",
-    "be as bad as it seems"
+    "Congratulations",
+    "Showing surprise",
+    "Asking for information",
+    "Responding to the news"
    ],
    "c": 3,
    "cat": "Everyday English",
-   "sub": "Expressing Sympathy",
-   "exp": "✅ الإجابة الصحيحة: be as bad as it seems"
+   "sub": "Conversation functions",
+   "exp": "✅ الإجابة الصحيحة: Responding to the news"
   },
   {
-   "id": "Q49",
-   "q": "Noah: I won’t …… and – if I am – I certainly won’t ever try hang-gliding again!",
+   "id": "Q89",
+   "q": "What is the speaker doing? A: My boss offered me a promotion, and I took it.",
+   "o": [
+    "Expressing disappointment",
+    "Announcing good news",
+    "Expressing sympathy",
+    "Giving advice"
+   ],
+   "c": 1,
+   "cat": "Everyday English",
+   "sub": "Conversation functions",
+   "exp": "✅ الإجابة الصحيحة: Announcing good news"
+  },
+  {
+   "id": "Q90",
+   "q": "What is the speaker doing? B: Are you serious?",
+   "o": [
+    "Showing surprise",
+    "Expressing sympathy",
+    "Offering congratulations",
+    "Asking for help"
+   ],
+   "c": 0,
+   "cat": "Everyday English",
+   "sub": "Conversation functions",
+   "exp": "✅ الإجابة الصحيحة: Showing surprise"
+  },
+  {
+   "id": "Q91",
+   "q": "What is the speaker doing? A: For real?",
+   "o": [
+    "Expressing thanks",
+    "Showing surprise",
+    "Giving advice",
+    "Expressing sadness"
+   ],
+   "c": 1,
+   "cat": "Everyday English",
+   "sub": "Conversation functions",
+   "exp": "✅ الإجابة الصحيحة: Showing surprise"
+  },
+  {
+   "id": "Q92",
+   "q": "What is the speaker doing? B: That’s great! Congratulations.",
+   "o": [
+    "Expressing sympathy",
+    "Asking for information",
+    "Offering congratulations",
+    "Showing disappointment"
+   ],
+   "c": 2,
+   "cat": "Everyday English",
+   "sub": "Conversation functions",
+   "exp": "✅ الإجابة الصحيحة: Offering congratulations"
+  },
+  {
+   "id": "Q93",
+   "q": "What is the speaker doing? A: Yes, I’m really excited.",
+   "o": [
+    "Expressing excitement",
+    "Expressing sympathy",
+    "Asking for advice",
+    "Showing sadness"
+   ],
+   "c": 0,
+   "cat": "Everyday English",
+   "sub": "Conversation functions",
+   "exp": "✅ الإجابة الصحيحة: Expressing excitement"
+  },
+  {
+   "id": "Q94",
+   "q": "What is the speaker doing? B: You have no idea how happy I am for you.",
+   "o": [
+    "Expressing anger",
+    "Expressing happiness for someone",
+    "Giving advice",
+    "Expressing sympathy"
+   ],
+   "c": 1,
+   "cat": "Everyday English",
+   "sub": "Conversation functions",
+   "exp": "✅ الإجابة الصحيحة: Expressing happiness for someone"
+  },
+  {
+   "id": "Q95",
+   "q": "What is the speaker doing? A: I appreciate that.",
+   "o": [
+    "Expressing surprise",
+    "Offering congratulations",
+    "Expressing gratitude",
+    "Asking for help"
+   ],
+   "c": 2,
+   "cat": "Everyday English",
+   "sub": "Conversation functions",
+   "exp": "✅ الإجابة الصحيحة: Expressing gratitude"
+  },
+  {
+   "id": "Q96",
+   "q": "What is the speaker doing? B: I believe you really deserve it. I really do.",
+   "o": [
+    "Expressing sympathy",
+    "Showing doubt",
+    "Expressing confidence and support",
+    "Giving a warning"
+   ],
+   "c": 2,
+   "cat": "Everyday English",
+   "sub": "Conversation functions",
+   "exp": "✅ الإجابة الصحيحة: Expressing confidence and support"
+  },
+  {
+   "id": "Q97",
+   "q": "Jack: …… the accident. How are you feeling now?",
+   "o": [
+    "I’m happy about",
+    "I’m sorry about",
+    "I’m excited about",
+    "I’m worried for"
+   ],
+   "c": 1,
+   "cat": "Everyday English",
+   "sub": "Expressing sympathy",
+   "exp": "✅ الإجابة الصحيحة: I’m sorry about"
+  },
+  {
+   "id": "Q98",
+   "q": "Jack: Oh dear. I suppose …… if you’d landed on the motorway instead of in the trees?",
+   "o": [
+    "it would have been worse",
+    "it will be better",
+    "it is as bad as it seems",
+    "you will get better soon"
+   ],
+   "c": 0,
+   "cat": "Everyday English",
+   "sub": "Expressing sympathy",
+   "exp": "✅ الإجابة الصحيحة: it would have been worse"
+  },
+  {
+   "id": "Q99",
+   "q": "Noah: It couldn’t be worse. I’m sure …… walk again.",
+   "o": [
+    "I’ll be able to",
+    "I’m ready to",
+    "I’ll never be able to",
+    "I’m going to"
+   ],
+   "c": 2,
+   "cat": "Everyday English",
+   "sub": "Expressing sympathy",
+   "exp": "✅ الإجابة الصحيحة: I’ll never be able to"
+  },
+  {
+   "id": "Q100",
+   "q": "Jack: It is bad luck. But it may not …… .",
    "o": [
     "ever be all right",
     "be as bad as it seems",
     "be feeling better soon",
-    "back the wrong horse"
-   ],
-   "c": 0,
-   "cat": "Everyday English",
-   "sub": "Expressing Sympathy",
-   "exp": "✅ الإجابة الصحيحة: ever be all right"
-  },
-  {
-   "id": "Q50",
-   "q": "Jack: You’ll …… – and ready for another try.",
-   "o": [
-    "never be able to",
-    "be feeling better soon",
-    "be dead in the water",
-    "join the ranks"
+    "have been worse"
    ],
    "c": 1,
    "cat": "Everyday English",
-   "sub": "Expressing Sympathy",
+   "sub": "Expressing sympathy",
+   "exp": "✅ الإجابة الصحيحة: be as bad as it seems"
+  },
+  {
+   "id": "Q101",
+   "q": "Noah: I won’t …… and – if I am – I certainly won’t ever try hang-gliding again!",
+   "o": [
+    "be as bad as it seems",
+    "be feeling better soon",
+    "ever be all right",
+    "be able to walk"
+   ],
+   "c": 2,
+   "cat": "Everyday English",
+   "sub": "Expressing sympathy",
+   "exp": "✅ الإجابة الصحيحة: ever be all right"
+  },
+  {
+   "id": "Q102",
+   "q": "Jack: You’ll …… – and ready for another try.",
+   "o": [
+    "be feeling better soon",
+    "never be able to",
+    "ever be all right",
+    "be as bad as it seems"
+   ],
+   "c": 0,
+   "cat": "Everyday English",
+   "sub": "Expressing sympathy",
    "exp": "✅ الإجابة الصحيحة: be feeling better soon"
   }
  ]
