@@ -1,0 +1,1858 @@
+{
+ "questions": [
+  {
+   "q": "If you ……… any trouble, just give me a call.",
+   "o": [
+    "run into",
+    "keep up with",
+    "check over",
+    "shore up"
+   ],
+   "c": 0
+  },
+  {
+   "q": "Political rights are a class of rights that ……… individual's freedom.",
+   "o": [
+    "protection",
+    "protect",
+    "protective",
+    "protectively"
+   ],
+   "c": 1
+  },
+  {
+   "q": "Houses by the sea are usually ……… faster because of moisture.",
+   "o": [
+    "fenced off",
+    "jacked up",
+    "eaten away",
+    "knocked at"
+   ],
+   "c": 2
+  },
+  {
+   "q": "The elision in this sentence 'My neighbour asked me over for dinner.' is in the word ………",
+   "o": [
+    "neighbour",
+    "dinner",
+    "over",
+    "asked"
+   ],
+   "c": 3
+  },
+  {
+   "q": "We usually ……… our food from a shop.",
+   "o": [
+    "buy",
+    "by",
+    "bye",
+    "be"
+   ],
+   "c": 0
+  },
+  {
+   "q": "The word ……… has the sound /d/.",
+   "o": [
+    "passed",
+    "climbed",
+    "stopped",
+    "ordered"
+   ],
+   "c": 1
+  },
+  {
+   "q": "Don't ……… . I think he will lose the match.",
+   "o": [
+    "ace a math test",
+    "go under the knife",
+    "back the wrong horse",
+    "take a turn for the worse"
+   ],
+   "c": 2
+  },
+  {
+   "q": "Kate: You forgot our anniversary again, Jack. I'm really disappointed.\nJack: ………",
+   "o": [
+    "You know I'd never hurt your feelings. I'm really sorry.",
+    "That isn't an excuse!",
+    "You're always coming late.",
+    "You should accept my excuse."
+   ],
+   "c": 0
+  },
+  {
+   "q": "A: My dream house would be high in the mountains.\nB: ………",
+   "o": [
+    "How much petrol do you use?",
+    "What caused the discovery?",
+    "How long have you had yours?",
+    "Don't you think you'd feel isolated?"
+   ],
+   "c": 3
+  },
+  {
+   "id": "G121_U1_N1",
+   "q": "Individuals have …… dreams in their day-to-day existence.",
+   "o": [
+    "various",
+    "variety",
+    "variably",
+    "vary"
+   ],
+   "c": 0,
+   "cat": "Vocabulary",
+   "sub": "Word formation",
+   "exp": "✅ الإجابة الصحيحة: various"
+  },
+  {
+   "id": "G121_U1_N2",
+   "q": "Everyone endeavours a great deal to make dreams a …… .",
+   "o": [
+    "really",
+    "reality",
+    "realistic",
+    "realise"
+   ],
+   "c": 1,
+   "cat": "Vocabulary",
+   "sub": "Word formation",
+   "exp": "✅ الإجابة الصحيحة: reality"
+  },
+  {
+   "id": "G121_U1_N3",
+   "q": "Future plans and …… have great importance in a person’s life.",
+   "o": [
+    "decisive",
+    "decided",
+    "decisions",
+    "deciding"
+   ],
+   "c": 2,
+   "cat": "Vocabulary",
+   "sub": "Word formation",
+   "exp": "✅ الإجابة الصحيحة: decisions"
+  },
+  {
+   "id": "G121_U1_N4",
+   "q": "Gaining your boss's confidence is really a great …… .",
+   "o": [
+    "accomplish",
+    "accomplishing",
+    "accomplished",
+    "accomplishment"
+   ],
+   "c": 3,
+   "cat": "Vocabulary",
+   "sub": "Word formation",
+   "exp": "✅ الإجابة الصحيحة: accomplishment"
+  },
+  {
+   "id": "G121_U1_N5",
+   "q": "I went to a counselor for …… on my career.",
+   "o": [
+    "guidance",
+    "guide",
+    "guided",
+    "guiding"
+   ],
+   "c": 0,
+   "cat": "Vocabulary",
+   "sub": "Word formation",
+   "exp": "✅ الإجابة الصحيحة: guidance"
+  },
+  {
+   "id": "G121_U1_N6",
+   "q": "The rich have to …… the poor.",
+   "o": [
+    "keep up with",
+    "reach out to",
+    "run into",
+    "get into"
+   ],
+   "c": 1,
+   "cat": "Vocabulary",
+   "sub": "Phrasal verbs",
+   "exp": "✅ الإجابة الصحيحة: reach out to"
+  },
+  {
+   "id": "G121_U1_N7",
+   "q": "She didn’t really …… her workmates in her previous job.",
+   "o": [
+    "follow through",
+    "reach out to",
+    "fit in with",
+    "run into"
+   ],
+   "c": 2,
+   "cat": "Vocabulary",
+   "sub": "Phrasal verbs",
+   "exp": "✅ الإجابة الصحيحة: fit in with"
+  },
+  {
+   "id": "G121_U1_N8",
+   "q": "I …… writing when I was a kid, and I just never stopped loving it.",
+   "o": [
+    "got into",
+    "kept up with",
+    "followed through",
+    "reached out to"
+   ],
+   "c": 0,
+   "cat": "Vocabulary",
+   "sub": "Phrasal verbs",
+   "exp": "✅ الإجابة الصحيحة: got into"
+  },
+  {
+   "id": "G121_U1_N9",
+   "q": "We’ve been talking about this project for a while, and it’s time to …… .",
+   "o": [
+    "run into it",
+    "get into it",
+    "fit in with it",
+    "follow it through"
+   ],
+   "c": 3,
+   "cat": "Vocabulary",
+   "sub": "Phrasal verbs",
+   "exp": "✅ الإجابة الصحيحة: follow it through"
+  },
+  {
+   "id": "G121_U1_N10",
+   "q": "A big part of my job is …… the latest research in medical technology.",
+   "o": [
+    "following through",
+    "fitting in with",
+    "keeping up with",
+    "running into"
+   ],
+   "c": 2,
+   "cat": "Vocabulary",
+   "sub": "Phrasal verbs",
+   "exp": "✅ الإجابة الصحيحة: keeping up with"
+  },
+  {
+   "id": "G121_U1_N11",
+   "q": "Which …… should we use to (way / weigh) the goods?",
+   "o": [
+    "way",
+    "weigh",
+    "weight",
+    "weighed"
+   ],
+   "c": 0,
+   "cat": "Pronunciation",
+   "sub": "Homophones",
+   "exp": "✅ الإجابة الصحيحة: way"
+  },
+  {
+   "id": "G121_U1_N12",
+   "q": "Which (way / weigh) should we use to …… the goods?",
+   "o": [
+    "way",
+    "weight",
+    "weigh",
+    "weighed"
+   ],
+   "c": 2,
+   "cat": "Pronunciation",
+   "sub": "Homophones",
+   "exp": "✅ الإجابة الصحيحة: weigh"
+  },
+  {
+   "id": "G121_U1_N13",
+   "q": "No one knows …… the (weather / whether) will be fine tomorrow.",
+   "o": [
+    "weather",
+    "whether",
+    "wether",
+    "wither"
+   ],
+   "c": 1,
+   "cat": "Pronunciation",
+   "sub": "Homophones",
+   "exp": "✅ الإجابة الصحيحة: whether"
+  },
+  {
+   "id": "G121_U1_N14",
+   "q": "No one knows (weather / whether) the …… will be fine tomorrow.",
+   "o": [
+    "whether",
+    "weather",
+    "wither",
+    "wether"
+   ],
+   "c": 1,
+   "cat": "Pronunciation",
+   "sub": "Homophones",
+   "exp": "✅ الإجابة الصحيحة: weather"
+  },
+  {
+   "id": "G121_U1_N15",
+   "q": "The cyclist …… his bike and set off quickly on the (road / rode).",
+   "o": [
+    "road",
+    "ride",
+    "rode",
+    "riding"
+   ],
+   "c": 2,
+   "cat": "Pronunciation",
+   "sub": "Homophones",
+   "exp": "✅ الإجابة الصحيحة: rode"
+  },
+  {
+   "id": "G121_U1_N16",
+   "q": "The cyclist (road / rode) his bike and set off quickly on the …… .",
+   "o": [
+    "rode",
+    "roads",
+    "ride",
+    "road"
+   ],
+   "c": 3,
+   "cat": "Pronunciation",
+   "sub": "Homophones",
+   "exp": "✅ الإجابة الصحيحة: road"
+  },
+  {
+   "id": "G121_U1_N17",
+   "q": "The man is enjoying his time with his …… on the beach under the (son / sun).",
+   "o": [
+    "sun",
+    "son",
+    "soon",
+    "sons"
+   ],
+   "c": 1,
+   "cat": "Pronunciation",
+   "sub": "Homophones",
+   "exp": "✅ الإجابة الصحيحة: son"
+  },
+  {
+   "id": "G121_U1_N18",
+   "q": "The man is enjoying his time with his (son / sun) on the beach under the …… .",
+   "o": [
+    "son",
+    "soon",
+    "sun",
+    "sons"
+   ],
+   "c": 2,
+   "cat": "Pronunciation",
+   "sub": "Homophones",
+   "exp": "✅ الإجابة الصحيحة: sun"
+  },
+  {
+   "id": "G121_U1_N19",
+   "q": "I only …… a sandwich at (eight / ate) before I went to bed.",
+   "o": [
+    "eight",
+    "eat",
+    "eaten",
+    "ate"
+   ],
+   "c": 3,
+   "cat": "Pronunciation",
+   "sub": "Homophones",
+   "exp": "✅ الإجابة الصحيحة: ate"
+  },
+  {
+   "id": "G121_U1_N20",
+   "q": "I only (eight / ate) a sandwich at …… before I went to bed.",
+   "o": [
+    "ate",
+    "eight",
+    "eat",
+    "eaten"
+   ],
+   "c": 1,
+   "cat": "Pronunciation",
+   "sub": "Homophones",
+   "exp": "✅ الإجابة الصحيحة: eight"
+  },
+  {
+   "id": "G121_U1_N21",
+   "q": "The teacher asked the students to …… down the (right / write) answer.",
+   "o": [
+    "right",
+    "writing",
+    "write",
+    "wrote"
+   ],
+   "c": 2,
+   "cat": "Pronunciation",
+   "sub": "Homophones",
+   "exp": "✅ الإجابة الصحيحة: write"
+  },
+  {
+   "id": "G121_U1_N22",
+   "q": "The teacher asked the students to (right / write) down the …… answer.",
+   "o": [
+    "write",
+    "rightly",
+    "wrote",
+    "right"
+   ],
+   "c": 3,
+   "cat": "Pronunciation",
+   "sub": "Homophones",
+   "exp": "✅ الإجابة الصحيحة: right"
+  },
+  {
+   "id": "G121_U1_N23",
+   "q": "We usually …… our food from a shop (by / buy) the corner.",
+   "o": [
+    "by",
+    "buying",
+    "bought",
+    "buy"
+   ],
+   "c": 3,
+   "cat": "Pronunciation",
+   "sub": "Homophones",
+   "exp": "✅ الإجابة الصحيحة: buy"
+  },
+  {
+   "id": "G121_U1_N24",
+   "q": "We usually (by / buy) our food from a shop …… the corner.",
+   "o": [
+    "buy",
+    "by",
+    "buying",
+    "bought"
+   ],
+   "c": 1,
+   "cat": "Pronunciation",
+   "sub": "Homophones",
+   "exp": "✅ الإجابة الصحيحة: by"
+  },
+  {
+   "id": "G121_U1_N25",
+   "q": "I wanted to sit …… to be able to (here / hear) the speech well.",
+   "o": [
+    "hear",
+    "heard",
+    "here",
+    "hearing"
+   ],
+   "c": 2,
+   "cat": "Pronunciation",
+   "sub": "Homophones",
+   "exp": "✅ الإجابة الصحيحة: here"
+  },
+  {
+   "id": "G121_U1_N26",
+   "q": "I wanted to sit (here / hear) to be able to …… the speech well.",
+   "o": [
+    "here",
+    "hearing",
+    "heard",
+    "hear"
+   ],
+   "c": 3,
+   "cat": "Pronunciation",
+   "sub": "Homophones",
+   "exp": "✅ الإجابة الصحيحة: hear"
+  },
+  {
+   "id": "G121_U1_N27",
+   "q": "How are you …… on, Simon, while we are away on holiday?",
+   "o": [
+    "geting",
+    "getting",
+    "gets",
+    "got"
+   ],
+   "c": 1,
+   "cat": "Grammar",
+   "sub": "Present Simple and Present Continuous",
+   "exp": "✅ الإجابة الصحيحة: getting"
+  },
+  {
+   "id": "G121_U1_N28",
+   "q": "We …… it’s great here during our holiday.",
+   "o": [
+    "are thinking",
+    "thinks",
+    "think",
+    "thinking"
+   ],
+   "c": 2,
+   "cat": "Grammar",
+   "sub": "Present Simple and Present Continuous",
+   "exp": "✅ الإجابة الصحيحة: think"
+  },
+  {
+   "id": "G121_U1_N29",
+   "q": "Everyone …… a good time here at the moment.",
+   "o": [
+    "is having",
+    "have",
+    "has having",
+    "are have"
+   ],
+   "c": 0,
+   "cat": "Grammar",
+   "sub": "Present Simple and Present Continuous",
+   "exp": "✅ الإجابة الصحيحة: is having"
+  },
+  {
+   "id": "G121_U1_N30",
+   "q": "I’m …… in the Nile Hotel right now.",
+   "o": [
+    "siting",
+    "sits",
+    "sitting",
+    "sit"
+   ],
+   "c": 2,
+   "cat": "Grammar",
+   "sub": "Present Simple and Present Continuous",
+   "exp": "✅ الإجابة الصحيحة: sitting"
+  },
+  {
+   "id": "G121_U1_N31",
+   "q": "John …… in the pool at the moment.",
+   "o": [
+    "is swimming",
+    "swims",
+    "swimming",
+    "swim"
+   ],
+   "c": 0,
+   "cat": "Grammar",
+   "sub": "Present Simple and Present Continuous",
+   "exp": "✅ الإجابة الصحيحة: is swimming"
+  },
+  {
+   "id": "G121_U1_N32",
+   "q": "Sally …… in the sun right now.",
+   "o": [
+    "is lying",
+    "lies",
+    "lieing",
+    "is lieing"
+   ],
+   "c": 0,
+   "cat": "Grammar",
+   "sub": "Present Simple and Present Continuous",
+   "exp": "✅ الإجابة الصحيحة: is lying"
+  },
+  {
+   "id": "G121_U1_N33",
+   "q": "Jane …… at the shops now.",
+   "o": [
+    "shop",
+    "shops",
+    "is shopping",
+    "shopping"
+   ],
+   "c": 2,
+   "cat": "Grammar",
+   "sub": "Present Simple and Present Continuous",
+   "exp": "✅ الإجابة الصحيحة: is shopping"
+  },
+  {
+   "id": "G121_U1_N34",
+   "q": "We …… Egypt very much.",
+   "o": [
+    "are liking",
+    "likes",
+    "like",
+    "liking"
+   ],
+   "c": 2,
+   "cat": "Grammar",
+   "sub": "Present Simple and Present Continuous",
+   "exp": "✅ الإجابة الصحيحة: like"
+  },
+  {
+   "id": "G121_U1_N35",
+   "q": "We …… on holiday this week.",
+   "o": [
+    "relax",
+    "are relaxing",
+    "relaxes",
+    "is relaxing"
+   ],
+   "c": 1,
+   "cat": "Grammar",
+   "sub": "Present Simple and Present Continuous",
+   "exp": "✅ الإجابة الصحيحة: are relaxing"
+  },
+  {
+   "id": "G121_U1_N36",
+   "q": "What …… at the moment, Simon?",
+   "o": [
+    "you are doing",
+    "do you doing",
+    "are you doing",
+    "you do"
+   ],
+   "c": 2,
+   "cat": "Grammar",
+   "sub": "Present Simple and Present Continuous",
+   "exp": "✅ الإجابة الصحيحة: are you doing"
+  },
+  {
+   "id": "G121_U1_N37",
+   "q": "…… hard for your exams these days?",
+   "o": [
+    "Are you working",
+    "Do you working",
+    "You are work",
+    "Is you working"
+   ],
+   "c": 0,
+   "cat": "Grammar",
+   "sub": "Present Simple and Present Continuous",
+   "exp": "✅ الإجابة الصحيحة: Are you working"
+  },
+  {
+   "id": "G121_U1_N38",
+   "q": "I …… your exams start tomorrow.",
+   "o": [
+    "am knowing",
+    "know",
+    "knowing",
+    "knows"
+   ],
+   "c": 1,
+   "cat": "Grammar",
+   "sub": "Present Simple and Present Continuous",
+   "exp": "✅ الإجابة الصحيحة: know"
+  },
+  {
+   "id": "G121_U1_N39",
+   "q": "…… in England today?",
+   "o": [
+    "Is it raining",
+    "Does it raining",
+    "It raining",
+    "Are it raining"
+   ],
+   "c": 0,
+   "cat": "Grammar",
+   "sub": "Present Simple and Present Continuous",
+   "exp": "✅ الإجابة الصحيحة: Is it raining"
+  },
+  {
+   "id": "G121_U1_N40",
+   "q": "The sun …… brightly here today.",
+   "o": [
+    "shine",
+    "is shining",
+    "shines",
+    "shining"
+   ],
+   "c": 1,
+   "cat": "Grammar",
+   "sub": "Present Simple and Present Continuous",
+   "exp": "✅ الإجابة الصحيحة: is shining"
+  },
+  {
+   "id": "G121_U1_N41",
+   "q": "I …… a bit of Arabic these days.",
+   "o": [
+    "am learning",
+    "learns",
+    "learn",
+    "learning"
+   ],
+   "c": 0,
+   "cat": "Grammar",
+   "sub": "Present Simple and Present Continuous",
+   "exp": "✅ الإجابة الصحيحة: am learning"
+  },
+  {
+   "id": "G121_U1_N42",
+   "q": "I …… some of the things that people say.",
+   "o": [
+    "am understanding",
+    "understand",
+    "understands",
+    "understanding"
+   ],
+   "c": 1,
+   "cat": "Grammar",
+   "sub": "Present Simple and Present Continuous",
+   "exp": "✅ الإجابة الصحيحة: understand"
+  },
+  {
+   "id": "G121_U1_N43",
+   "q": "Rachel's hands are very soft because she …… the washing-up for the last hour.",
+   "o": [
+    "has done",
+    "did",
+    "has been doing",
+    "does"
+   ],
+   "c": 2,
+   "cat": "Grammar",
+   "sub": "Present Perfect Simple and Continuous",
+   "exp": "✅ الإجابة الصحيحة: has been doing"
+  },
+  {
+   "id": "G121_U1_N44",
+   "q": "Are the onions ready for the pan? Yes, Mike …… them already.",
+   "o": [
+    "has peeled",
+    "has been peeling",
+    "peeled",
+    "peels"
+   ],
+   "c": 0,
+   "cat": "Grammar",
+   "sub": "Present Perfect Simple and Continuous",
+   "exp": "✅ الإجابة الصحيحة: has peeled"
+  },
+  {
+   "id": "G121_U1_N45",
+   "q": "George looks tired because he …… the grass all morning.",
+   "o": [
+    "has cut",
+    "cuts",
+    "cut",
+    "has been cutting"
+   ],
+   "c": 3,
+   "cat": "Grammar",
+   "sub": "Present Perfect Simple and Continuous",
+   "exp": "✅ الإجابة الصحيحة: has been cutting"
+  },
+  {
+   "id": "G121_U1_N46",
+   "q": "Tom's hands are very cold because he …… the fridge for the last twenty minutes.",
+   "o": [
+    "has defrosted",
+    "has been defrosting",
+    "defrosted",
+    "defrosts"
+   ],
+   "c": 1,
+   "cat": "Grammar",
+   "sub": "Present Perfect Simple and Continuous",
+   "exp": "✅ الإجابة الصحيحة: has been defrosting"
+  },
+  {
+   "id": "G121_U1_N47",
+   "q": "Are the floors clean? Yes, Jane …… them already.",
+   "o": [
+    "has been sweeping",
+    "swept",
+    "has swept",
+    "sweeps"
+   ],
+   "c": 2,
+   "cat": "Grammar",
+   "sub": "Present Perfect Simple and Continuous",
+   "exp": "✅ الإجابة الصحيحة: has swept"
+  },
+  {
+   "id": "G121_U1_N48",
+   "q": "Mike's eyes are red because he …… onions for the last ten minutes.",
+   "o": [
+    "has peeled",
+    "peels",
+    "peeled",
+    "has been peeling"
+   ],
+   "c": 3,
+   "cat": "Grammar",
+   "sub": "Present Perfect Simple and Continuous",
+   "exp": "✅ الإجابة الصحيحة: has been peeling"
+  },
+  {
+   "id": "G121_U1_N49",
+   "q": "Are the plates clean? Yes, Rachel …… them already.",
+   "o": [
+    "has washed",
+    "has been washing",
+    "washed",
+    "washes"
+   ],
+   "c": 0,
+   "cat": "Grammar",
+   "sub": "Present Perfect Simple and Continuous",
+   "exp": "✅ الإجابة الصحيحة: has washed"
+  },
+  {
+   "id": "G121_U1_N50",
+   "q": "Is the fridge all right now? Yes, Tom …… it.",
+   "o": [
+    "has been defrosting",
+    "defrosted",
+    "has defrosted",
+    "defrosts"
+   ],
+   "c": 2,
+   "cat": "Grammar",
+   "sub": "Present Perfect Simple and Continuous",
+   "exp": "✅ الإجابة الصحيحة: has defrosted"
+  },
+  {
+   "id": "G121_U1_N51",
+   "q": "I saw Jack last night. Oh really! I …… him for months.",
+   "o": [
+    "didn't see",
+    "haven't seen",
+    "hadn't seen",
+    "don't see"
+   ],
+   "c": 1,
+   "cat": "Grammar",
+   "sub": "Present Perfect and Past Simple",
+   "exp": "✅ الإجابة الصحيحة: haven't seen"
+  },
+  {
+   "id": "G121_U1_N52",
+   "q": "…… a competition in your life?",
+   "o": [
+    "Did you ever win",
+    "Have you ever won",
+    "Do you ever win",
+    "Are you ever winning"
+   ],
+   "c": 1,
+   "cat": "Grammar",
+   "sub": "Present Perfect and Past Simple",
+   "exp": "✅ الإجابة الصحيحة: Have you ever won"
+  },
+  {
+   "id": "G121_U1_N53",
+   "q": "I …… a writing competition in 2006.",
+   "o": [
+    "have won",
+    "win",
+    "won",
+    "have been winning"
+   ],
+   "c": 2,
+   "cat": "Grammar",
+   "sub": "Present Perfect and Past Simple",
+   "exp": "✅ الإجابة الصحيحة: won"
+  },
+  {
+   "id": "G121_U1_N54",
+   "q": "I …… a new tablet recently.",
+   "o": [
+    "just bought",
+    "have just bought",
+    "have been just buying",
+    "buy"
+   ],
+   "c": 1,
+   "cat": "Grammar",
+   "sub": "Present Perfect and Past Simple",
+   "exp": "✅ الإجابة الصحيحة: have just bought"
+  },
+  {
+   "id": "G121_U1_N55",
+   "q": "How long …… a computer?",
+   "o": [
+    "did you use",
+    "have you been using",
+    "are you using",
+    "do you use"
+   ],
+   "c": 1,
+   "cat": "Grammar",
+   "sub": "Present Perfect and Past Simple",
+   "exp": "✅ الإجابة الصحيحة: have you been using"
+  },
+  {
+   "id": "G121_U1_N56",
+   "q": "…… Jack when you were at university?",
+   "o": [
+    "Have you met",
+    "Do you meet",
+    "Did you meet",
+    "Have you been meeting"
+   ],
+   "c": 2,
+   "cat": "Grammar",
+   "sub": "Present Perfect and Past Simple",
+   "exp": "✅ الإجابة الصحيحة: Did you meet"
+  },
+  {
+   "id": "G121_U1_N57",
+   "q": "We …… friends since 2015.",
+   "o": [
+    "were",
+    "have been",
+    "are",
+    "had been"
+   ],
+   "c": 1,
+   "cat": "Grammar",
+   "sub": "Present Perfect and Past Simple",
+   "exp": "✅ الإجابة الصحيحة: have been"
+  },
+  {
+   "id": "G121_U1_N58",
+   "q": "A: I'm really worried about your health because you smoke heavily every day. What should you do?",
+   "o": [
+    "That’s true. I haven't thought about that before.",
+    "If I were you, I'd try to quit smoking completely.",
+    "OK. I can do that.",
+    "Maybe you're right, but quitting is difficult."
+   ],
+   "c": 1,
+   "cat": "Grammar",
+   "sub": "Giving advice",
+   "exp": "✅ الإجابة الصحيحة: If I were you, I'd try to quit smoking completely."
+  },
+  {
+   "id": "G121_U1_N59",
+   "q": "A: My cousin is travelling to England next month, but he doesn't speak English well. What do you suggest?",
+   "o": [
+    "You should listen to English podcasts and watch English programmes.",
+    "Of course! I should've thought about that.",
+    "Maybe you're right, but he doesn't have enough time.",
+    "That's true. I haven't thought about that before."
+   ],
+   "c": 0,
+   "cat": "Grammar",
+   "sub": "Giving advice",
+   "exp": "✅ الإجابة الصحيحة: You should listen to English podcasts and watch English programmes."
+  },
+  {
+   "id": "G121_U1_N60",
+   "q": "A: My sister has an important event during the next holiday, but she can't miss her classes or work. What should she do?",
+   "o": [
+    "Yes, you're right. I'll do that.",
+    "Well, you see, she has a lot of responsibilities.",
+    "If I were her, I'd talk to her teacher or manager and explain the situation.",
+    "I'm not sure if this is the best thing to do now."
+   ],
+   "c": 2,
+   "cat": "Grammar",
+   "sub": "Giving advice",
+   "exp": "✅ الإجابة الصحيحة: If I were her, I'd talk to her teacher or manager and explain the situation."
+  },
+  {
+   "id": "G121_U1_N61",
+   "q": "We need to …… people so that they understand the importance of a good and healthy diet.",
+   "o": [
+    "education",
+    "educated",
+    "educate",
+    "educational"
+   ],
+   "c": 2,
+   "cat": "Vocabulary",
+   "sub": "Word formation",
+   "exp": "✅ الإجابة الصحيحة: educate"
+  },
+  {
+   "id": "G121_U1_N62",
+   "q": "She hated to say the words for fear of causing …… to him.",
+   "o": [
+    "painful",
+    "pain",
+    "painfully",
+    "painless"
+   ],
+   "c": 1,
+   "cat": "Vocabulary",
+   "sub": "Word formation",
+   "exp": "✅ الإجابة الصحيحة: pain"
+  },
+  {
+   "id": "G121_U1_N63",
+   "q": "The situation is so uncertain that it is hard to make a confident …… .",
+   "o": [
+    "predictable",
+    "predict",
+    "prediction",
+    "predictably"
+   ],
+   "c": 2,
+   "cat": "Vocabulary",
+   "sub": "Word formation",
+   "exp": "✅ الإجابة الصحيحة: prediction"
+  },
+  {
+   "id": "G121_U1_N64",
+   "q": "The airline company …… to passengers for the delay.",
+   "o": [
+    "apology",
+    "apologetic",
+    "apologised",
+    "apologising"
+   ],
+   "c": 2,
+   "cat": "Vocabulary",
+   "sub": "Word formation",
+   "exp": "✅ الإجابة الصحيحة: apologised"
+  },
+  {
+   "id": "G121_U1_N65",
+   "q": "In recent years, Syria has undergone a lot of economic …… .",
+   "o": [
+    "prosperous",
+    "prosper",
+    "prosperously",
+    "prosperity"
+   ],
+   "c": 3,
+   "cat": "Vocabulary",
+   "sub": "Word formation",
+   "exp": "✅ الإجابة الصحيحة: prosperity"
+  },
+  {
+   "id": "G121_U1_N66",
+   "q": "Many old people have more …… than others when dealing with the young generation.",
+   "o": [
+    "tolerant",
+    "tolerate",
+    "tolerance",
+    "tolerantly"
+   ],
+   "c": 2,
+   "cat": "Vocabulary",
+   "sub": "Word formation",
+   "exp": "✅ الإجابة الصحيحة: tolerance"
+  },
+  {
+   "id": "G121_U1_N67",
+   "q": "I can always …… you if you feel tired with your schoolwork.",
+   "o": [
+    "get into",
+    "reach out to",
+    "run into",
+    "keep up with"
+   ],
+   "c": 1,
+   "cat": "Vocabulary",
+   "sub": "Phrasal verbs",
+   "exp": "✅ الإجابة الصحيحة: reach out to"
+  },
+  {
+   "id": "G121_U1_N68",
+   "q": "When I travelled to Spain, I tried hard to …… with the locals.",
+   "o": [
+    "run into",
+    "follow through",
+    "fit in",
+    "get into"
+   ],
+   "c": 2,
+   "cat": "Vocabulary",
+   "sub": "Phrasal verbs",
+   "exp": "✅ الإجابة الصحيحة: fit in"
+  },
+  {
+   "id": "G121_U1_N69",
+   "q": "The group had one successful song but failed to …… with another hit record.",
+   "o": [
+    "keep up",
+    "get into",
+    "follow through",
+    "reach out"
+   ],
+   "c": 2,
+   "cat": "Vocabulary",
+   "sub": "Phrasal verbs",
+   "exp": "✅ الإجابة الصحيحة: follow through"
+  },
+  {
+   "id": "G121_U1_N70",
+   "q": "Nowadays, students can …… the latest news by using the Internet.",
+   "o": [
+    "run into",
+    "keep up with",
+    "fit in",
+    "get into"
+   ],
+   "c": 1,
+   "cat": "Vocabulary",
+   "sub": "Phrasal verbs",
+   "exp": "✅ الإجابة الصحيحة: keep up with"
+  },
+  {
+   "id": "G121_U1_N71",
+   "q": "She has been …… yoga recently.",
+   "o": [
+    "running into",
+    "reaching out to",
+    "getting into",
+    "following through"
+   ],
+   "c": 2,
+   "cat": "Vocabulary",
+   "sub": "Phrasal verbs",
+   "exp": "✅ الإجابة الصحيحة: getting into"
+  },
+  {
+   "id": "G121_U1_N72",
+   "q": "Our company has …… financial difficulties this month.",
+   "o": [
+    "kept up with",
+    "fitted in",
+    "followed through",
+    "run into"
+   ],
+   "c": 3,
+   "cat": "Vocabulary",
+   "sub": "Phrasal verbs",
+   "exp": "✅ الإجابة الصحيحة: run into"
+  },
+  {
+   "id": "G121_U1_N73",
+   "q": "When teaching my daughter how to drive, I told her if she didn’t hit the …… in time, she would break the car’s side mirror.",
+   "o": [
+    "break",
+    "brake",
+    "breaks",
+    "braking"
+   ],
+   "c": 1,
+   "cat": "Pronunciation",
+   "sub": "Homophones",
+   "exp": "✅ الإجابة الصحيحة: brake"
+  },
+  {
+   "id": "G121_U1_N74",
+   "q": "When teaching my daughter how to drive, I told her if she didn’t hit the brake in time, she would …… the car’s side mirror.",
+   "o": [
+    "brake",
+    "broken",
+    "breaking",
+    "break"
+   ],
+   "c": 3,
+   "cat": "Pronunciation",
+   "sub": "Homophones",
+   "exp": "✅ الإجابة الصحيحة: break"
+  },
+  {
+   "id": "G121_U1_N75",
+   "q": "If you …… rotten food, you will get arrested and end up in a prison cell.",
+   "o": [
+    "cell",
+    "selling",
+    "sell",
+    "sold"
+   ],
+   "c": 2,
+   "cat": "Pronunciation",
+   "sub": "Homophones",
+   "exp": "✅ الإجابة الصحيحة: sell"
+  },
+  {
+   "id": "G121_U1_N76",
+   "q": "If you sell rotten food, you will get arrested and end up in a prison …… .",
+   "o": [
+    "sell",
+    "cell",
+    "selling",
+    "cells"
+   ],
+   "c": 1,
+   "cat": "Pronunciation",
+   "sub": "Homophones",
+   "exp": "✅ الإجابة الصحيحة: cell"
+  },
+  {
+   "id": "G121_U1_N77",
+   "q": "To bake a ……-shaped cake, you’ll need some flour.",
+   "o": [
+    "flour",
+    "flower",
+    "lower",
+    "lour"
+   ],
+   "c": 1,
+   "cat": "Pronunciation",
+   "sub": "Homophones",
+   "exp": "✅ الإجابة الصحيحة: flower"
+  },
+  {
+   "id": "G121_U1_N78",
+   "q": "To bake a flower-shaped cake, you’ll need some …… .",
+   "o": [
+    "flower",
+    "flour",
+    "floury",
+    "flowers"
+   ],
+   "c": 1,
+   "cat": "Pronunciation",
+   "sub": "Homophones",
+   "exp": "✅ الإجابة الصحيحة: flour"
+  },
+  {
+   "id": "G121_U1_N79",
+   "q": "I wanted to sit ……, so I could hear the singer performing without any distractions.",
+   "o": [
+    "hear",
+    "here",
+    "hearing",
+    "heard"
+   ],
+   "c": 1,
+   "cat": "Pronunciation",
+   "sub": "Homophones",
+   "exp": "✅ الإجابة الصحيحة: here"
+  },
+  {
+   "id": "G121_U1_N80",
+   "q": "I wanted to sit here, so I could …… the singer performing without any distractions.",
+   "o": [
+    "here",
+    "hearing",
+    "heard",
+    "hear"
+   ],
+   "c": 3,
+   "cat": "Pronunciation",
+   "sub": "Homophones",
+   "exp": "✅ الإجابة الصحيحة: hear"
+  },
+  {
+   "id": "G121_U1_N81",
+   "q": "We have one …… before our appointment with the real estate agent.",
+   "o": [
+    "our",
+    "hour",
+    "hours",
+    "hourly"
+   ],
+   "c": 1,
+   "cat": "Pronunciation",
+   "sub": "Homophones",
+   "exp": "✅ الإجابة الصحيحة: hour"
+  },
+  {
+   "id": "G121_U1_N82",
+   "q": "We have one hour before …… appointment with the real estate agent.",
+   "o": [
+    "hour",
+    "ours",
+    "our",
+    "hourly"
+   ],
+   "c": 2,
+   "cat": "Pronunciation",
+   "sub": "Homophones",
+   "exp": "✅ الإجابة الصحيحة: our"
+  },
+  {
+   "id": "G121_U1_N83",
+   "q": "The …… is on his way to the castle, but travelling at night is very dangerous.",
+   "o": [
+    "night",
+    "knight",
+    "nights",
+    "nightly"
+   ],
+   "c": 1,
+   "cat": "Pronunciation",
+   "sub": "Homophones",
+   "exp": "✅ الإجابة الصحيحة: knight"
+  },
+  {
+   "id": "G121_U1_N84",
+   "q": "The knight is on his way to the castle, but travelling at …… is very dangerous.",
+   "o": [
+    "knight",
+    "nightly",
+    "night",
+    "nights"
+   ],
+   "c": 2,
+   "cat": "Pronunciation",
+   "sub": "Homophones",
+   "exp": "✅ الإجابة الصحيحة: night"
+  },
+  {
+   "id": "G121_U1_N85",
+   "q": "My little brother feels excited every time he …… a sea turtle.",
+   "o": [
+    "seas",
+    "seeing",
+    "see",
+    "sees"
+   ],
+   "c": 3,
+   "cat": "Pronunciation",
+   "sub": "Homophones",
+   "exp": "✅ الإجابة الصحيحة: sees"
+  },
+  {
+   "id": "G121_U1_N86",
+   "q": "My little brother feels excited every time he sees a …… turtle.",
+   "o": [
+    "see",
+    "sea",
+    "seeing",
+    "seas"
+   ],
+   "c": 1,
+   "cat": "Pronunciation",
+   "sub": "Homophones",
+   "exp": "✅ الإجابة الصحيحة: sea"
+  },
+  {
+   "id": "G121_U1_N87",
+   "q": "My …… is 13 years old. He likes to spend time outside in the sun.",
+   "o": [
+    "sun",
+    "sunny",
+    "son",
+    "sons"
+   ],
+   "c": 2,
+   "cat": "Pronunciation",
+   "sub": "Homophones",
+   "exp": "✅ الإجابة الصحيحة: son"
+  },
+  {
+   "id": "G121_U1_N88",
+   "q": "My son is 13 years old. He likes to spend time outside in the …… .",
+   "o": [
+    "son",
+    "sunny",
+    "suns",
+    "sun"
+   ],
+   "c": 3,
+   "cat": "Pronunciation",
+   "sub": "Homophones",
+   "exp": "✅ الإجابة الصحيحة: sun"
+  },
+  {
+   "id": "G121_U1_N89",
+   "q": "I don’t know …… to bring a jacket or not. The weather looks unpredictable today.",
+   "o": [
+    "weather",
+    "whether",
+    "wither",
+    "wether"
+   ],
+   "c": 1,
+   "cat": "Pronunciation",
+   "sub": "Homophones",
+   "exp": "✅ الإجابة الصحيحة: whether"
+  },
+  {
+   "id": "G121_U1_N90",
+   "q": "I don’t know whether to bring a jacket or not. The …… looks unpredictable today.",
+   "o": [
+    "whether",
+    "wether",
+    "weather",
+    "wither"
+   ],
+   "c": 2,
+   "cat": "Pronunciation",
+   "sub": "Homophones",
+   "exp": "✅ الإجابة الصحيحة: weather"
+  },
+  {
+   "id": "G121_U1_N91",
+   "q": "I …… in a large flat in Madrid.",
+   "o": [
+    "am living",
+    "live",
+    "lived",
+    "have lived"
+   ],
+   "c": 1,
+   "cat": "Grammar",
+   "sub": "Present Simple and Present Continuous",
+   "exp": "✅ الإجابة الصحيحة: live"
+  },
+  {
+   "id": "G121_U1_N92",
+   "q": "I …… two sisters.",
+   "o": [
+    "am having",
+    "have",
+    "has",
+    "had"
+   ],
+   "c": 1,
+   "cat": "Grammar",
+   "sub": "Present Simple and Present Continuous",
+   "exp": "✅ الإجابة الصحيحة: have"
+  },
+  {
+   "id": "G121_U1_N93",
+   "q": "We …… at seven o’clock every morning.",
+   "o": [
+    "are getting up",
+    "got up",
+    "get up",
+    "have got up"
+   ],
+   "c": 2,
+   "cat": "Grammar",
+   "sub": "Present Simple and Present Continuous",
+   "exp": "✅ الإجابة الصحيحة: get up"
+  },
+  {
+   "id": "G121_U1_N94",
+   "q": "We …… coffee every morning before going to university.",
+   "o": [
+    "are having",
+    "have",
+    "had",
+    "have had"
+   ],
+   "c": 1,
+   "cat": "Grammar",
+   "sub": "Present Simple and Present Continuous",
+   "exp": "✅ الإجابة الصحيحة: have"
+  },
+  {
+   "id": "G121_U1_N95",
+   "q": "I …… the flat at eight o’clock every morning.",
+   "o": [
+    "am leaving",
+    "left",
+    "leave",
+    "have left"
+   ],
+   "c": 2,
+   "cat": "Grammar",
+   "sub": "Present Simple and Present Continuous",
+   "exp": "✅ الإجابة الصحيحة: leave"
+  },
+  {
+   "id": "G121_U1_N96",
+   "q": "I …… my classes at five o’clock every afternoon.",
+   "o": [
+    "am finishing",
+    "finish",
+    "finished",
+    "have finished"
+   ],
+   "c": 1,
+   "cat": "Grammar",
+   "sub": "Present Simple and Present Continuous",
+   "exp": "✅ الإجابة الصحيحة: finish"
+  },
+  {
+   "id": "G121_U1_N97",
+   "q": "I …… home at six every evening.",
+   "o": [
+    "arrive",
+    "am arriving",
+    "arrived",
+    "have arrived"
+   ],
+   "c": 0,
+   "cat": "Grammar",
+   "sub": "Present Simple and Present Continuous",
+   "exp": "✅ الإجابة الصحيحة: arrive"
+  },
+  {
+   "id": "G121_U1_N98",
+   "q": "This month, I …… very hard for my first exams.",
+   "o": [
+    "work",
+    "worked",
+    "am working",
+    "have worked"
+   ],
+   "c": 2,
+   "cat": "Grammar",
+   "sub": "Present Simple and Present Continuous",
+   "exp": "✅ الإجابة الصحيحة: am working"
+  },
+  {
+   "id": "G121_U1_N99",
+   "q": "At the moment, I …… breakfast in the kitchen.",
+   "o": [
+    "eat",
+    "am eating",
+    "have eaten",
+    "ate"
+   ],
+   "c": 1,
+   "cat": "Grammar",
+   "sub": "Present Simple and Present Continuous",
+   "exp": "✅ الإجابة الصحيحة: am eating"
+  },
+  {
+   "id": "G121_U1_N100",
+   "q": "My mother …… coffee every morning.",
+   "o": [
+    "is drinking",
+    "drink",
+    "drinks",
+    "drank"
+   ],
+   "c": 2,
+   "cat": "Grammar",
+   "sub": "Present Simple and Present Continuous",
+   "exp": "✅ الإجابة الصحيحة: drinks"
+  },
+  {
+   "id": "G121_U1_N101",
+   "q": "My sisters …… magazines right now.",
+   "o": [
+    "read",
+    "are reading",
+    "reads",
+    "have read"
+   ],
+   "c": 1,
+   "cat": "Grammar",
+   "sub": "Present Simple and Present Continuous",
+   "exp": "✅ الإجابة الصحيحة: are reading"
+  },
+  {
+   "id": "G121_U1_N102",
+   "q": "On Saturday afternoons, I …… tennis with my friends.",
+   "o": [
+    "am playing",
+    "played",
+    "play",
+    "have played"
+   ],
+   "c": 2,
+   "cat": "Grammar",
+   "sub": "Present Simple and Present Continuous",
+   "exp": "✅ الإجابة الصحيحة: play"
+  },
+  {
+   "id": "G121_U1_N103",
+   "q": "Sometimes, I …… to the cinema at weekends.",
+   "o": [
+    "am going",
+    "go",
+    "went",
+    "have gone"
+   ],
+   "c": 1,
+   "cat": "Grammar",
+   "sub": "Present Simple and Present Continuous",
+   "exp": "✅ الإجابة الصحيحة: go"
+  },
+  {
+   "id": "G121_U1_N104",
+   "q": "I …… American films on TV sometimes.",
+   "o": [
+    "watch",
+    "am watching",
+    "watched",
+    "have watched"
+   ],
+   "c": 0,
+   "cat": "Grammar",
+   "sub": "Present Simple and Present Continuous",
+   "exp": "✅ الإجابة الصحيحة: watch"
+  },
+  {
+   "id": "G121_U1_N105",
+   "q": "I …… the words in some English films.",
+   "o": [
+    "am not understanding",
+    "don't understand",
+    "didn't understand",
+    "haven't understood"
+   ],
+   "c": 1,
+   "cat": "Grammar",
+   "sub": "Present Simple and Present Continuous",
+   "exp": "✅ الإجابة الصحيحة: don't understand"
+  },
+  {
+   "id": "G121_U1_N106",
+   "q": "…… films in your free time?",
+   "o": [
+    "Are you liking",
+    "Do you like",
+    "Did you like",
+    "Have you liked"
+   ],
+   "c": 1,
+   "cat": "Grammar",
+   "sub": "Present Simple and Present Continuous",
+   "exp": "✅ الإجابة الصحيحة: Do you like"
+  },
+  {
+   "id": "G121_U1_N107",
+   "q": "…… to Canada before?",
+   "o": [
+    "Did you ever go",
+    "Have you ever been",
+    "Do you ever go",
+    "Are you ever going"
+   ],
+   "c": 1,
+   "cat": "Grammar",
+   "sub": "Past Simple and Present Perfect Simple",
+   "exp": "✅ الإجابة الصحيحة: Have you ever been"
+  },
+  {
+   "id": "G121_U1_N108",
+   "q": "Yes, I …… there last year.",
+   "o": [
+    "have gone",
+    "go",
+    "went",
+    "have been"
+   ],
+   "c": 2,
+   "cat": "Grammar",
+   "sub": "Past Simple and Present Perfect Simple",
+   "exp": "✅ الإجابة الصحيحة: went"
+  },
+  {
+   "id": "G121_U1_N109",
+   "q": "…… your holiday in Canada last year?",
+   "o": [
+    "Have you liked",
+    "Do you like",
+    "Did you like",
+    "Are you liking"
+   ],
+   "c": 2,
+   "cat": "Grammar",
+   "sub": "Past Simple and Present Perfect Simple",
+   "exp": "✅ الإجابة الصحيحة: Did you like"
+  },
+  {
+   "id": "G121_U1_N110",
+   "q": "Yes, I …… the trip a lot last summer.",
+   "o": [
+    "enjoy",
+    "have enjoyed",
+    "enjoyed",
+    "am enjoying"
+   ],
+   "c": 2,
+   "cat": "Grammar",
+   "sub": "Past Simple and Present Perfect Simple",
+   "exp": "✅ الإجابة الصحيحة: enjoyed"
+  },
+  {
+   "id": "G121_U1_N111",
+   "q": "What …… during your holiday last year?",
+   "o": [
+    "have you done",
+    "did you do",
+    "do you do",
+    "are you doing"
+   ],
+   "c": 1,
+   "cat": "Grammar",
+   "sub": "Past Simple and Present Perfect Simple",
+   "exp": "✅ الإجابة الصحيحة: did you do"
+  },
+  {
+   "id": "G121_U1_N112",
+   "q": "I …… Niagara Falls and Stanley Park during my visit.",
+   "o": [
+    "have visited",
+    "visit",
+    "visited",
+    "am visiting"
+   ],
+   "c": 2,
+   "cat": "Grammar",
+   "sub": "Past Simple and Present Perfect Simple",
+   "exp": "✅ الإجابة الصحيحة: visited"
+  },
+  {
+   "id": "G121_U1_N113",
+   "q": "…… to Canada before, Lucy?",
+   "o": [
+    "Have you been",
+    "Did you go",
+    "Do you go",
+    "Are you going"
+   ],
+   "c": 0,
+   "cat": "Grammar",
+   "sub": "Past Simple and Present Perfect Simple",
+   "exp": "✅ الإجابة الصحيحة: Have you been"
+  },
+  {
+   "id": "G121_U1_N114",
+   "q": "No, but I …… a holiday there recently.",
+   "o": [
+    "booked",
+    "have booked",
+    "book",
+    "am booking"
+   ],
+   "c": 1,
+   "cat": "Grammar",
+   "sub": "Past Simple and Present Perfect Simple",
+   "exp": "✅ الإجابة الصحيحة: have booked"
+  },
+  {
+   "id": "G121_U1_N115",
+   "q": "We …… about where to live for weeks, but we haven't decided anything yet.",
+   "o": [
+    "have talked",
+    "talked",
+    "have been talking",
+    "are talking"
+   ],
+   "c": 2,
+   "cat": "Grammar",
+   "sub": "Present Perfect Simple and Continuous",
+   "exp": "✅ الإجابة الصحيحة: have been talking"
+  },
+  {
+   "id": "G121_U1_N116",
+   "q": "We …… anything yet.",
+   "o": [
+    "haven't decided",
+    "didn't decide",
+    "aren't deciding",
+    "haven't been deciding"
+   ],
+   "c": 0,
+   "cat": "Grammar",
+   "sub": "Present Perfect Simple and Continuous",
+   "exp": "✅ الإجابة الصحيحة: haven't decided"
+  },
+  {
+   "id": "G121_U1_N117",
+   "q": "…… this mobile here recently?",
+   "o": [
+    "Did someone leave",
+    "Has someone left",
+    "Is someone leaving",
+    "Does someone leave"
+   ],
+   "c": 1,
+   "cat": "Grammar",
+   "sub": "Present Perfect Simple and Continuous",
+   "exp": "✅ الإجابة الصحيحة: Has someone left"
+  },
+  {
+   "id": "G121_U1_N118",
+   "q": "I …… here all afternoon, but I haven't noticed it until now.",
+   "o": [
+    "sat",
+    "have sat",
+    "have been sitting",
+    "am sitting"
+   ],
+   "c": 2,
+   "cat": "Grammar",
+   "sub": "Present Perfect Simple and Continuous",
+   "exp": "✅ الإجابة الصحيحة: have been sitting"
+  },
+  {
+   "id": "G121_U1_N119",
+   "q": "…… in this queue for a long time?",
+   "o": [
+    "Did you stand",
+    "Have you been standing",
+    "Are you standing",
+    "Do you stand"
+   ],
+   "c": 1,
+   "cat": "Grammar",
+   "sub": "Present Perfect Simple and Continuous",
+   "exp": "✅ الإجابة الصحيحة: Have you been standing"
+  },
+  {
+   "id": "G121_U1_N120",
+   "q": "Yes, I …… for almost an hour.",
+   "o": [
+    "have queued",
+    "queued",
+    "am queuing",
+    "have been queuing"
+   ],
+   "c": 3,
+   "cat": "Grammar",
+   "sub": "Present Perfect Simple and Continuous",
+   "exp": "✅ الإجابة الصحيحة: have been queuing"
+  },
+  {
+   "id": "G121_U1_N121",
+   "q": "Why are you crying? My brother …… an accident recently.",
+   "o": [
+    "had",
+    "has had",
+    "is having",
+    "has been having"
+   ],
+   "c": 1,
+   "cat": "Grammar",
+   "sub": "Present Perfect Simple and Continuous",
+   "exp": "✅ الإجابة الصحيحة: has had"
+  },
+  {
+   "id": "G121_U1_N122",
+   "q": "He …… both of his legs in the accident.",
+   "o": [
+    "has broken",
+    "breaks",
+    "broke",
+    "is breaking"
+   ],
+   "c": 2,
+   "cat": "Grammar",
+   "sub": "Present Perfect Simple and Continuous",
+   "exp": "✅ الإجابة الصحيحة: broke"
+  },
+  {
+   "id": "G121_U1_N123",
+   "q": "A student is frightened of failing the final exams and thinks of leaving university. Friend: “…… leave the university. If you’ve studied hard, you probably have nothing to worry about.”",
+   "o": [
+    "I think it's a good idea to",
+    "I don't think it's a good idea to",
+    "You'd better",
+    "Why don't you"
+   ],
+   "c": 1,
+   "cat": "Grammar",
+   "sub": "Giving advice",
+   "exp": "✅ الإجابة الصحيحة: I don't think it's a good idea to"
+  },
+  {
+   "id": "G121_U1_N124",
+   "q": "A student is frightened of failing the final exams. Friend: “…… talking to your university professor? He can probably help.”",
+   "o": [
+    "You should try",
+    "Why don't you try",
+    "I think you should",
+    "It's a good idea to"
+   ],
+   "c": 1,
+   "cat": "Grammar",
+   "sub": "Giving advice",
+   "exp": "✅ الإجابة الصحيحة: Why don't you try"
+  },
+  {
+   "id": "G121_U1_N125",
+   "q": "A student is stressed about the final exams. Friend: “…… try some relaxation techniques to help you with the exam stress.”",
+   "o": [
+    "I don't think you should",
+    "Why don't you",
+    "I think you should",
+    "It's a bad idea to"
+   ],
+   "c": 2,
+   "cat": "Grammar",
+   "sub": "Giving advice",
+   "exp": "✅ الإجابة الصحيحة: I think you should"
+  },
+  {
+   "id": "G121_U1_N126",
+   "q": "A student is sure of failing the exams. Friend: “…… go to the exams even if you feel like you won't pass them. You should at least try.”",
+   "o": [
+    "It's a bad idea to",
+    "You shouldn't",
+    "I don't think it's a good idea to",
+    "It's a good idea to"
+   ],
+   "c": 3,
+   "cat": "Grammar",
+   "sub": "Giving advice",
+   "exp": "✅ الإجابة الصحيحة: It's a good idea to"
+  }
+ ]
+}
