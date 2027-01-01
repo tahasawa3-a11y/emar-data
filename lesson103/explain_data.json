@@ -1,0 +1,290 @@
+{
+ "vocabulary": [
+  {
+   "word": "beholder",
+   "translation": "الناظر",
+   "level": "C2"
+  },
+  {
+   "word": "invalid",
+   "translation": "غير صالح",
+   "level": "C1"
+  },
+  {
+   "word": "volcanic",
+   "translation": "بركاني",
+   "level": "C1"
+  },
+  {
+   "word": "non-verbal",
+   "translation": "غير لفظي",
+   "level": "C1"
+  },
+  {
+   "word": "facial",
+   "translation": "متعلق بالوجه",
+   "level": "C1"
+  },
+  {
+   "word": "favourable",
+   "translation": "مستحسن، مؤاتٍ",
+   "level": "C1"
+  },
+  {
+   "word": "interpret",
+   "translation": "يفسّر",
+   "level": "C1"
+  },
+  {
+   "word": "communicator",
+   "translation": "المُجيد للتواصل",
+   "level": "C1"
+  },
+  {
+   "word": "motion",
+   "translation": "حركة، إيماءة",
+   "level": "C1"
+  },
+  {
+   "word": "justification",
+   "translation": "تبرير",
+   "level": "C1"
+  },
+  {
+   "word": "extinction",
+   "translation": "انقراض",
+   "level": "B2"
+  },
+  {
+   "word": "koala",
+   "translation": "الكوالا",
+   "level": "B2"
+  },
+  {
+   "word": "renewable",
+   "translation": "متجدد",
+   "level": "B2"
+  },
+  {
+   "word": "dramatic",
+   "translation": "مثير، درامي",
+   "level": "B2"
+  },
+  {
+   "word": "verbal",
+   "translation": "لفظي",
+   "level": "B2"
+  },
+  {
+   "word": "handshake",
+   "translation": "مصافحة",
+   "level": "B2"
+  },
+  {
+   "word": "instance",
+   "translation": "مثال",
+   "level": "B2"
+  },
+  {
+   "word": "disgust",
+   "translation": "اشمئزاز",
+   "level": "B2"
+  },
+  {
+   "word": "sensitive",
+   "translation": "حسّاس، مراعٍ",
+   "level": "B2"
+  },
+  {
+   "word": "feast",
+   "translation": "وليمة",
+   "level": "B2"
+  },
+  {
+   "word": "preference",
+   "translation": "تفضيل",
+   "level": "B2"
+  },
+  {
+   "word": "forbidden",
+   "translation": "ممنوع",
+   "level": "B1"
+  },
+  {
+   "word": "panda",
+   "translation": "الباندا",
+   "level": "B1"
+  },
+  {
+   "word": "capital",
+   "translation": "حرف كبير، عاصمة",
+   "level": "B1"
+  },
+  {
+   "word": "shake",
+   "translation": "يهزّ، يصافح",
+   "level": "B1"
+  },
+  {
+   "word": "documentary",
+   "translation": "فيلم وثائقي",
+   "level": "B1"
+  },
+  {
+   "word": "guard",
+   "translation": "حارس",
+   "level": "B1"
+  },
+  {
+   "word": "hunter",
+   "translation": "صيّاد",
+   "level": "B1"
+  },
+  {
+   "word": "unpack",
+   "translation": "يفرغ الحقائب",
+   "level": "B1"
+  },
+  {
+   "word": "waterfall",
+   "translation": "شلال",
+   "level": "B1"
+  },
+  {
+   "word": "northern",
+   "translation": "شمالي",
+   "level": "B1"
+  },
+  {
+   "word": "beauty",
+   "translation": "جمال",
+   "level": "B1"
+  },
+  {
+   "word": "round",
+   "translation": "مستدير",
+   "level": "A2"
+  },
+  {
+   "word": "wet",
+   "translation": "مبلل",
+   "level": "A2"
+  },
+  {
+   "word": "dry",
+   "translation": "جاف",
+   "level": "A2"
+  },
+  {
+   "word": "jumper",
+   "translation": "كنزة",
+   "level": "A2"
+  },
+  {
+   "word": "tiger",
+   "translation": "نمر",
+   "level": "A2"
+  },
+  {
+   "word": "island",
+   "translation": "جزيرة",
+   "level": "A1"
+  },
+  {
+   "word": "telephone",
+   "translation": "هاتف",
+   "level": "A1"
+  },
+  {
+   "word": "elephant",
+   "translation": "فيل",
+   "level": "A1"
+  },
+  {
+   "word": "get off",
+   "translation": "ينزل من وسيلة النقل",
+   "level": "Phrasal verb"
+  },
+  {
+   "word": "look away",
+   "translation": "ينظر بعيداً",
+   "level": "Phrasal verb"
+  },
+  {
+   "word": "put off",
+   "translation": "يؤجل",
+   "level": "Phrasal verb"
+  },
+  {
+   "word": "body language",
+   "translation": "لغة الجسد",
+   "level": "Term"
+  },
+  {
+   "word": "facial expressions",
+   "translation": "تعابير الوجه",
+   "level": "Term"
+  },
+  {
+   "word": "eye contact",
+   "translation": "التواصل البصري",
+   "level": "Term"
+  },
+  {
+   "word": "shake hands",
+   "translation": "يصافح",
+   "level": "Term"
+  },
+  {
+   "word": "for instance",
+   "translation": "على سبيل المثال",
+   "level": "Term"
+  },
+  {
+   "word": "the Far East",
+   "translation": "الشرق الأقصى",
+   "level": "Term"
+  },
+  {
+   "word": "top-rate",
+   "translation": "من الدرجة الأولى",
+   "level": "Term"
+  },
+  {
+   "word": "no longer",
+   "translation": "لم يعد",
+   "level": "Term"
+  },
+  {
+   "word": "reserve guards",
+   "translation": "حرّاس المحمية",
+   "level": "Term"
+  },
+  {
+   "word": "health insurance",
+   "translation": "التأمين الصحي",
+   "level": "Term"
+  },
+  {
+   "word": "wind power",
+   "translation": "طاقة الرياح",
+   "level": "Term"
+  },
+  {
+   "word": "solar power",
+   "translation": "الطاقة الشمسية",
+   "level": "Term"
+  },
+  {
+   "word": "full mark",
+   "translation": "العلامة الكاملة",
+   "level": "Term"
+  },
+  {
+   "word": "Beauty is in the eye of the beholder",
+   "translation": "الجمال في عين من يراه",
+   "level": "Term"
+  }
+ ],
+ "tables": []
+}
