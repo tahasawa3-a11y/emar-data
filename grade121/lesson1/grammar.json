@@ -1,14 +1,15 @@
 {
  "questions": [
   {
-   "q": "If you ……… any trouble, just give me a call.",
+   "q": "If you …… any trouble, just give me a call.",
    "o": [
-    "run into",
     "keep up with",
-    "check over",
-    "shore up"
+    "run into",
+    "reach out to",
+    "get into"
    ],
-   "c": 0
+   "c": 1,
+   "exp": "✅ الإجابة الصحيحة: run into"
   },
   {
    "q": "Political rights are a class of rights that ……… individual's freedom.",
@@ -890,7 +891,7 @@
   },
   {
    "id": "G121_U1_N58",
-   "q": "A: I'm really worried about your health because you smoke heavily every day. What should you do?",
+   "q": "Your friend is a heavy smoker. Try to give him advice to quit smoking.\nA: I'm really worried about your health because you smoke heavily every day. What should you do?",
    "o": [
     "That’s true. I haven't thought about that before.",
     "If I were you, I'd try to quit smoking completely.",
@@ -904,7 +905,7 @@
   },
   {
    "id": "G121_U1_N59",
-   "q": "A: My cousin is travelling to England next month, but he doesn't speak English well. What do you suggest?",
+   "q": "Your cousin is travelling to England to study there, but he doesn't speak English well. Give him some advice to improve his English.\nA: My cousin is travelling to England next month, but he doesn't speak English well. What do you suggest?",
    "o": [
     "You should listen to English podcasts and watch English programmes.",
     "Of course! I should've thought about that.",
@@ -918,7 +919,7 @@
   },
   {
    "id": "G121_U1_N60",
-   "q": "A: My sister has an important event during the next holiday, but she can't miss her classes or work. What should she do?",
+   "q": "Your sister has an important event to attend during the next holiday, but she can't miss her class or work. Give her some advice.\nA: My sister has an important event during the next holiday, but she can't miss her classes or work. What should she do?",
    "o": [
     "Yes, you're right. I'll do that.",
     "Well, you see, she has a lot of responsibilities.",
@@ -1800,7 +1801,7 @@
   },
   {
    "id": "G121_U1_N123",
-   "q": "A student is frightened of failing the final exams and thinks of leaving university. Friend: “…… leave the university. If you’ve studied hard, you probably have nothing to worry about.”",
+   "q": "Student: I have my end-of-university exams next month. I’m so frightened that I’m not going to pass them, so I’m thinking of not sitting the exams and leaving university. I have studied hard for three years, but now I feel like I don’t know anything.\nFriend 1: …… leave the university. If you’ve studied hard, you probably have nothing to worry about.",
    "o": [
     "I think it's a good idea to",
     "I don't think it's a good idea to",
@@ -1814,7 +1815,7 @@
   },
   {
    "id": "G121_U1_N124",
-   "q": "A student is frightened of failing the final exams. Friend: “…… talking to your university professor? He can probably help.”",
+   "q": "Friend 2: …… talking to your university professor? He can probably help.",
    "o": [
     "You should try",
     "Why don't you try",
@@ -1828,7 +1829,7 @@
   },
   {
    "id": "G121_U1_N125",
-   "q": "A student is stressed about the final exams. Friend: “…… try some relaxation techniques to help you with the exam stress.”",
+   "q": "Friend 3: …… try some relaxation techniques to help you with the exam stress.",
    "o": [
     "I don't think you should",
     "Why don't you",
@@ -1842,7 +1843,7 @@
   },
   {
    "id": "G121_U1_N126",
-   "q": "A student is sure of failing the exams. Friend: “…… go to the exams even if you feel like you won't pass them. You should at least try.”",
+   "q": "Friend 4: …… go to the exams even if you feel like you won't pass them. You should at least try. Good luck!",
    "o": [
     "It's a bad idea to",
     "You shouldn't",
